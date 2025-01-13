@@ -104,13 +104,25 @@ OPTIONAL
 
 # 12. Test Personnel
 
-| Person | Role | Assignment | Availability
-|--|--|--|--
-|  |  |  | 
+| Person | Role | 
+|--|--
+| Chris Krupiarz | Task Manager 
+| Brian Sipos | Task Cognizant Engineer 
+| Bill Van Besien | Other
 
 # 13. Test Effort Rationale
 
-TODO: Assign each test some period of time and multiply it by some multiplier to get estimate for test effort amount.
+| Milestone | Estimated Date
+|--|--
+| TRR |  1/16/2025
+| BSL SW delivered | 1/30/2025
+| Begin test execution | 3/3/2025
+| End test execution | 5/8/2025
+| Test Closure Report | 5/21/2025
+
+For test effort amount, we estimate that each test will likely take a minimal amount of time per test execution, e.g. 5 minutes, and there are 87 tests to complete for a total effort of 435 minutes or 72.5 staff hours. 
+
+There are no external organization dependencies.
 
 # 14. Test Constraint And Risks
 
