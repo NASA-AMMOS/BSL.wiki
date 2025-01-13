@@ -23,7 +23,7 @@
 |--|--
 | Review Board Chair | Jamie Seung Shin
 | MGSS Chief Engineer | Michele Vogt
-| <GSS Deputy Chief Engineer | Kyran Owen-Mankovich
+| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
 | MGSS Assurance Engineer | Eva Bokor, Korwin Anderson (Alternate)
 | MGSS Cybersecurity Engineer | Mike Pajevski
 | MGSS Customer Support Lead | Scott Markham
@@ -37,9 +37,9 @@
 
 # 3. Software Overview
 
-The BPSec Library (BSL) is a software library (v1.0) and an implementation of Bundle Protocol Security (BPSec), which is the standardized mechanism for BPv7 bundle-layer security as specified in the IETF RFC 9172. The BPv7 transport protocol was developed as part of an overall Delay-Tolerant Networking (DTN) architecture for data exchange in challenging communications environments. BPv7 has been baselined for use in a variety of NASA and other space agency missions such as NASA’s LunaNet and ESA’s Moonlight  projects, and recommended for a variety of other IOAG and CCSDS space-networked architectures and functions. 
+The BPSec Library (BSL) is a software library (v1.0) and an implementation of Bundle Protocol Security (BPSec), which is the standardized mechanism for BPv7 bundle-layer security as specified in the IETF RFC 9172. The BPv7 transport protocol was developed as part of an overall Delay-Tolerant Networking (DTN) architecture for data exchange in challenging communications environments. BPv7 has been baselined for use in a variety of NASA and other space agency missions such as NASA’s LunaNet and ESA’s Moonlight  projects, and has been recommended for a variety of other IOAG and CCSDS space-networked architectures and functions. 
 
-The BPv7 protocol data unit is the Bundle and bundles are comprised of multiple Blocks  of information. An application that produces, processes, and/or delivers bundles in compliance with the BPv7 specification is called a Bundle Protocol Agent (BPA). BPSec defines special extension blocks that carry cryptographic information related to other blocks in the same bundle. All standards-compliant BPAs must be able to process BPSec blocks in a received bundle if required by the security policy of the BPA. This project will create a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
+The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple Blocks of information. An application that produces, processes, and/or delivers bundles in compliance with the BPv7 specification is called a Bundle Protocol Agent (BPA). BPSec defines special extension blocks that carry cryptographic information related to other blocks in the same bundle. All standards-compliant BPAs must be able to process BPSec blocks in a received bundle if required by the security policy of the BPA. This project will create a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
 
 A link to the Release Information Page for the Software Overview: 
 
