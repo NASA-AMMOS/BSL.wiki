@@ -41,7 +41,7 @@ The BPSec Library (BSL) is a software library (v1.0) and an implementation of Bu
 
 The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple Blocks of information. An application that produces, processes, and/or delivers bundles in compliance with the BPv7 specification is called a Bundle Protocol Agent (BPA). BPSec defines special extension blocks that carry cryptographic information related to other blocks in the same bundle. All standards-compliant BPAs must be able to process BPSec blocks in a received bundle if required by the security policy of the BPA. This project will create a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
 
-A link to the Release Information Page for the Software Overview: 
+Release information for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
 
 # 4. Requirements
 
@@ -53,7 +53,7 @@ The following table is the sections of requirements and how many requirements pe
 |--|--|
 | GEN | 20
 | SFF | 9
-| ERR | 10 *need to update Test Plan here*
+| ERR | 10
 | BIN | 13
 | CIN | 5
 | PIN | 6
@@ -96,13 +96,11 @@ The overall purpose is to make test results reproducible for the users. All test
 - Must have SE Linux enabled
 - Since the BSL software will be configuration managed as rpm packages, the test executor must interact with tests via command prompt/terminal
 
+Note that we describe in more detail the Test Environment in the Acceptance Test Plan. 
+
 # 11. Key/New Test Cases
 
 OPTIONAL
-
-| Test Case ID | Test Title | Test Description
-|--|--|--
-|  |
 
 # 12. Test Personnel
 
@@ -125,14 +123,3 @@ This is the initial release so there are no action items from previous release.
 # 16. Deviations
 
 This is the initial release so there are no deviations from previous release. We are treating the need for an architecture description as being fulfilled by PDR presentation. Design specifications will be fulfilled by CDR. 
-
-Documents needed:
-(a) A task implementation plan;
-(b) An operational concept;
-(c) An architecture description;
-(d) A requirement document;
-(e) Design specifications;
-(f) A software interface specification for each software interface;
-(g) A release plan for each release;
-(h) A test plan for each release;
-(i) A test procedures document for each release;
