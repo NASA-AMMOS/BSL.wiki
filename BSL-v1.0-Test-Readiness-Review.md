@@ -128,7 +128,7 @@ There are no requirements or expectations about integrating with any particular 
 | Person | Role | Expected Testing Time
 |--|--
 | Chris Krupiarz | Task Manager | 40 hours
-| Brian Sipos | Task Cognizant Engineer / Test Lead | 40 hours
+| Brian Sipos | Task Cognizant Engineer and Test Lead | 40 hours
 | Bill Van Besien | BSL Developer | 20 hours
 
 # 14. Test Effort Rationale
