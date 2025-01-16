@@ -48,18 +48,18 @@ The following table is the sections of requirements and how many requirements pe
 | Area | Number of Requirements
 |--|--|
 | [General (GEN)](BSL-GEN-Requirements) | 20
-| [SSF](BSL-SSF-Requirements) | 9
-| [ERR](BSL-ERR-Requirements) | 10
-| [BIN](BSL-BIN-Requirements) | 13
-| [CIN](BSL-CIN-Requirements) | 5
-| [PIN](BSL-PIN-Requirements) | 6
-| [TIN](BSL-TIN-Requirements) | 1
-| [LIN](BSL-LIN-Requirements) | 4
-| [SVC](BSL-SVC-Requirements) | 4
-| [CFG](BSL-CFG-Requirements) | 7
-| [PFR](BSL-PFR-Requirements) | 2
-| [SEC](BSL-SEC-Requirements) | 2
-| [ADP](BSL-ADP-Requirements) | 4
+| [Security Service (SSF)](BSL-SSF-Requirements) | 9
+| [Error and Safety (ERR)](BSL-ERR-Requirements) | 10
+| [BPA Interface (BIN)](BSL-BIN-Requirements) | 13
+| [Crypto Interface (CIN)](BSL-CIN-Requirements) | 5
+| [Policy Interface (PIN)](BSL-PIN-Requirements) | 6
+| [Telemetry Interface (TIN)](BSL-TIN-Requirements) | 1
+| [Logging Interface (LIN)](BSL-LIN-Requirements) | 4
+| [Service (SVC)](BSL-SVC-Requirements) | 4
+| [Configuration (CFG)](BSL-CFG-Requirements) | 7
+| [Performance (PFR)](BSL-PFR-Requirements) | 2
+| [Security (SEC)](BSL-SEC-Requirements) | 2
+| [Adaptability (ADP)](BSL-ADP-Requirements) | 4
 
 # 5. Improvements
 
