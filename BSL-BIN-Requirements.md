@@ -1,5 +1,5 @@
-Rqmt ID | Title | Description | Rationale
--- | -- | -- | --
+Rqmt ID | Title | Description | Rationale | Verification
+-- | -- | -- | -- | --
 BSL-BIN-1-0 | Obtaining   BPA Configuration | The   BSL shall use a BPA interface to query node-specific BPA configuration items. | There   are some pieces of information which are already part of a BPA configuration   or state that the BSL needs for its normal operations. | Test
 BSL-BIN-2-0 | BPA   Side Processing | The   BSL shall use a BPA interface to query specific processing activities which   are executed as part of processing a security operation. | During   the processing of a single security operation, there are steps before,   during, and after the BSL processing at which the BPA and the policy provider   needs to be able to influence the operation. Rather than attempting to handle   all possible current and future needs, the BSL delegates these behaviors to   the BPA and/or policy providers which have more complete information about   what needs to be done. | Test
 BSL-BIN-3-0 | Deleting   a Bundle | The   BSL shall use a BPA interface to request the BPA to remove a bundle. | The   BPA has control of bundle operations for specific failure conditions. Bundle   deletion has side effects in the BPA, including external status reporting and   bookkeeping.          Dropping a bundle for security purposes removes retention constraints from   a BPA without performing any of the normal deletion side effects. | Test
