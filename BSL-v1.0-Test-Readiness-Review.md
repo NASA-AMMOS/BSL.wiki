@@ -47,7 +47,7 @@ The following table is the sections of requirements and how many requirements pe
 
 | Area | Number of Requirements
 |--|--|
-| [GEN](BSL-GEN-Requirements) | 20
+| [General (GEN)](BSL-GEN-Requirements) | 20
 | [SSF](BSL-SSF-Requirements) | 9
 | [ERR](BSL-ERR-Requirements) | 10
 | [BIN](BSL-BIN-Requirements) | 13
