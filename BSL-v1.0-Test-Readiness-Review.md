@@ -51,7 +51,7 @@ BSL SIS | DOC-005835
 BSL Test Plan | DOC-TBD
 BSL Test Specification Document | DOC-TBD
 
-# 4. Requirements
+# 5. Requirements
 
 This section has no updates because this is the initial release, and there have been no changes from the baseline as of yet. 
 
@@ -73,29 +73,29 @@ The following table is the sections of requirements and how many requirements pe
 | [Security (SEC)](BSL-SEC-Requirements) | 2
 | [Adaptability (ADP)](BSL-ADP-Requirements) | 4
 
-# 5. Improvements
+# 6. Improvements
 
 This section has no updates because this is the initial release, and there have been no changes from the baseline as of yet. 
 
-# 6. Defect Corrections
+# 7. Defect Corrections
 
 This section has no updates because this is the initial release, and there have been no changes from the baseline as of yet. 
 
-# 7. Sustaining Activities
+# 8. Sustaining Activities
 
 This section has no updates because this is the initial release and there have been no changes from the baseline as of yet. 
 
-# 8. Other
+# 9. Other
 
 | ID | Title | Status | Test Case ID(s)
 |--|--|--|--
 | N/A | N/A
 
-# 9. Test Objectives
+# 10. Test Objectives
 
 The BSL is a library and the objective of testing is to ensure the library performs its expected behaviors in accordance with the requirements. 
 
-# 10. Test Environment
+# 11. Test Environment
 
 The overall purpose is to make test results reproducible for the users. All testing happens as a single library instance on a single "mock BPA" node. There are no requirements or expectations about integrating with any particular real BPA or any multiple node test cases. Certain requirements for the overall environment are as follows:
 
@@ -106,11 +106,11 @@ The overall purpose is to make test results reproducible for the users. All test
 
 Note that we describe in more detail the Test Environment in the Acceptance Test Plan. 
 
-# 11. Key/New Test Cases
+# 12. Key/New Test Cases
 
 OPTIONAL
 
-# 12. Test Personnel
+# 13. Test Personnel
 
 | Person | Role | 
 |--|--
@@ -118,7 +118,7 @@ OPTIONAL
 | Brian Sipos | Task Cognizant Engineer 
 | Bill Van Besien | Other
 
-# 13. Test Effort Rationale
+# 14. Test Effort Rationale
 
 | Milestone | Estimated Date
 |--|--
@@ -132,14 +132,14 @@ For test effort amount, we estimate that each test will likely take a minimal am
 
 There are no external organization dependencies.
 
-# 14. Test Constraint And Risks
+# 15. Test Constraint And Risks
 
 Because the BSL is a library and its Mock BPA can operate in isolation, testing doesn't require external systems or resources. The lack of constraints means there are no risks to being able to execute the tests. 
 
-# 15. Action Item Status
+# 16. Action Item Status
 
 This is the initial release so there are no action items from previous release. 
 
-# 16. Deviations
+# 17. Deviations
 
 This is the initial release so there are no deviations from previous release. We are treating the need for an architecture description as being fulfilled by PDR presentation. Design specifications will be fulfilled by CDR. 
