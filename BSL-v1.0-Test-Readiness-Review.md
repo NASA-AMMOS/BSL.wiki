@@ -133,7 +133,7 @@ There are no requirements or expectations about integrating with any particular 
 | Brian Sipos | Task Cognizant Engineer and Test Lead | 50 hours
 | Bill Van Besien | BSL Developer | 30 hours
 
-This adds up to more than the 72.5 staff hours below as that is test execution time. Additional staff time is allocated here to identify the bundles that are needed for the Mock BPA input, dry runs, bug fixes, and review of unit tests. Sufficient budget remains for conducting the testing.
+This adds up to more than the 72.5 staff hours below as that is test execution time. Additional staff time is allocated here to identify the bundles that are needed for the Mock BPA input, dry runs, bug fixes, and review of unit tests. Sufficient budget remains for conducting the testing. All three testers are allocated in the current BSL staff plan for working on this project.
 
 # 14. Test Effort Rationale
 
@@ -146,7 +146,7 @@ This adds up to more than the 72.5 staff hours below as that is test execution t
 | Test Closure Report | 5/21/2025
 | DDR | 5/29/2024 
 
-For test effort amount, we estimate that each test will likely take a minimal amount of time per test execution, e.g. 5 minutes, and there are 87 tests to complete for a total effort of 435 minutes or 72.5 staff hours. 
+For test effort amount, the estimate is that each test will likely take a minimal amount of time per test execution, e.g. 5 minutes, and there are 87 tests to complete for a total effort of 435 minutes or 72.5 staff hours. 
 
 There are no external organization dependencies.
 
