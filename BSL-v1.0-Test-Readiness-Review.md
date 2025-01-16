@@ -22,18 +22,14 @@
 |  |  | 
 |--|--
 | Review Board Chair | Jamie Seung Shin
-| MGSS Chief Engineer | Michele Vogt
+| (Optional) MGSS Chief Engineer | Michele Vogt
 | MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
-| MGSS Assurance Engineer | Eva Bokor, Korwin Anderson (Alternate)
+| MGSS Assurance Engineer | Eva Bokor
 | MGSS Cybersecurity Engineer | Mike Pajevski
-| MGSS Customer Support Lead | Scott Markham
-| AMMOS Architect | Mike Pajevski
-| MGSS System Test lead | Dipak Achnnani
-| MGSS Schedulers | Kristin Drucker (Lead), RJ Mariano 
-| MGSS Mission Assurance MGR | Patricia Lock (Invite DDRs only)
+| ASEC/ASIS SE|Ken Gieselman
 | Task Manager | Chris Krupiarz
-| Task Cognizant Engineer | Brian Sipos
-| Other Stakeholders | N/A
+| Task Lead | Brian Sipos
+
 
 # 3. Software Overview
 
