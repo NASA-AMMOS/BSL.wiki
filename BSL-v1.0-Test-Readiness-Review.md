@@ -129,11 +129,11 @@ There are no requirements or expectations about integrating with any particular 
 
 | Person | Role | Expected Testing Time
 |--|--|--
-| Chris Krupiarz | Task Manager | 40 hours
-| Brian Sipos | Task Cognizant Engineer and Test Lead | 40 hours
-| Bill Van Besien | BSL Developer | 20 hours
+| Chris Krupiarz | Task Manager | 60 hours
+| Brian Sipos | Task Cognizant Engineer and Test Lead | 50 hours
+| Bill Van Besien | BSL Developer | 30 hours
 
-This adds up to more than the 72.5 staff hours below as that is test execution time. Additional staff time is allocated here to identify the bundles that are needed for the Mock BPA input and review of unit tests.
+This adds up to more than the 72.5 staff hours below as that is test execution time. Additional staff time is allocated here to identify the bundles that are needed for the Mock BPA input, dry runs, bug fixes, and review of unit tests. Sufficient budget remains for conducting the testing.
 
 # 14. Test Effort Rationale
 
