@@ -106,17 +106,30 @@ The overall purpose is to make test results reproducible for the users. All test
 
 Note that we describe in more detail the Test Environment in the Acceptance Test Plan. 
 
+The source code for testing is currently in the [BSL private repository](https://github.com/NASA-AMMOS/BSL-private). This repository will become public at a TBD date.
+
 # 12. Key/New Test Cases
 
-OPTIONAL
+BSL requirements are verified via two Key Test Cases/Types:
+
+* Mock BPA
+* Unit Test
+
+## Mock BPA
+The test team performs black box testing through a simulated Bundle Protocol Agent called the Mock BPA. Testers input a predefined bundle hex string into the Mock BPA and observe the resultant bundle modified by the BSL and outputted by the BPA. An example case for such usage is when a block needs to be removed from a bundle.
+
+## Unit Tests
+Since BSL is a library it contains some functionality that is not visible using the Mock BPA only. For those tests, the test teams reuses unit tests created by the software developers. These unit tests are independently reviewed by the test team to ensure that the tests operate as defined
+
+There are no requirements or expectations about integrating with any particular real BPA or any multiple node test cases.
 
 # 13. Test Personnel
 
-| Person | Role | 
+| Person | Role | Expected Testing Time
 |--|--
-| Chris Krupiarz | Task Manager 
-| Brian Sipos | Task Cognizant Engineer 
-| Bill Van Besien | Other
+| Chris Krupiarz | Task Manager | 40 hours
+| Brian Sipos | Task Cognizant Engineer / Test Lead | 40 hours
+| Bill Van Besien | BSL Developer | 20 hours
 
 # 14. Test Effort Rationale
 
@@ -127,6 +140,7 @@ OPTIONAL
 | Begin test execution | 3/3/2025
 | End test execution | 5/8/2025
 | Test Closure Report | 5/21/2025
+| DDR | 5/29/2024 
 
 For test effort amount, we estimate that each test will likely take a minimal amount of time per test execution, e.g. 5 minutes, and there are 87 tests to complete for a total effort of 435 minutes or 72.5 staff hours. 
 
