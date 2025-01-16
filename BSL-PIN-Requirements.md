@@ -1,5 +1,5 @@
 Rqmt ID | Title | Description | Rationale | Verification
--- | -- | -- | --
+-- | -- | -- | -- | --
 BSL-PIN-1-0 | Security   Operation Determination | The   BSL policy interface shall determine the security operations to be performed   by the local BPA for a given set of blocks in a bundle. | The   main entry point for the BSL on a bundle is to figure out what, if anything,   needs to be processed in the bundle. | Test
 BSL-PIN-1-1 | Security   Role Determination | The   BSL policy interface shall determine what security roles are performed by the   local BPA for a given security operation. | The   main entry point for the BSL on a bundle is to figure out what, if anything,   needs to be processed in the bundle. | Test
 BSL-PIN-1-2 | Security   Operation Comparison | The   BSL policy interface shall determine what security operations are expected to   exist in a given bundle. | Policy   at nodes identifies expected security operations in a bundle, and the absence   of a required security operation is an error that may be handled through   error handling and processing action. | Test
