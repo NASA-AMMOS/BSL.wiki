@@ -48,18 +48,18 @@ The following table is the sections of requirements and how many requirements pe
 | Area | Number of Requirements
 |--|--|
 | [GEN](BSL-GEN-Requirements) | 20
-| SFF | 9
-| ERR | 10
-| BIN | 13
-| CIN | 5
-| PIN | 6
-| TIN | 1
-| LIN | 4
-| SVC | 4
-| CFG | 7
-| PFR | 2
-| SEC | 2
-| ADP | 4
+| [SSF](BSL-SSF-Requirements) | 9
+| [ERR](BSL-ERR-Requirements) | 10
+| [BIN](BSL-BIN-Requirements) | 13
+| [CIN](BSL-CIN-Requirements) | 5
+| [PIN](BSL-PIN-Requirements) | 6
+| [TIN](BSL-TIN-Requirements) | 1
+| [LIN](BSL-LIN-Requirements) | 4
+| [SVC](BSL-SVC-Requirements) | 4
+| [CFG](BSL-CFG-Requirements) | 7
+| [PFR](BSL-PFR-Requirements) | 2
+| [SEC](BSL-SEC-Requirements) | 2
+| [ADP](BSL-ADP-Requirements) | 4
 
 # 5. Improvements
 
