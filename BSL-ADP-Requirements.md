@@ -1,4 +1,4 @@
-Rqmt ID | Title | Description | Rationale | Verfication
+Rqmt ID | Title | Description | Rationale | Verification
 -- | -- | -- | -- | --
 BSL-ADP-1-0 | Security Context Additions | The BSL shall provide an API to   register security contexts. | The factory-provided default   security contexts will use this API internally to register with the BSL. The   API will allow third party security contexts to be registered without   modifying the BSL.| Test
 BSL-ADP-2-0 | Policy Provider Additions | The BSL shall provide an API to   register policy providers. | The factory-provided default   policy database will use this API internally to register with the BSL. The   API will allow third party policy providers to be registered without   modifying the BSL.| Test
