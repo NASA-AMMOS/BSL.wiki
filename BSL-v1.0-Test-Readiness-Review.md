@@ -73,6 +73,8 @@ The following table is the sections of requirements and how many requirements pe
 | [Security (SEC)](BSL-SEC-Requirements) | 2
 | [Adaptability (ADP)](BSL-ADP-Requirements) | 4
 
+All requirements are mapped to a specific test case via the [BSL Test Matrix](BSL-Test-Matrix). This matrix shows the requirement, the description, the verification procedure, the verification type, and the test type. The test types are described in further detail below.
+
 # 6. Improvements
 
 This section has no updates because this is the initial release, and there have been no changes from the baseline as of yet. 
