@@ -37,7 +37,7 @@ Release information for the software can be found in the [BSL docs repository](h
 Rqmt ID | Description | Verification   Procedure ID | Test Status
 -- | -- | -- | --
 BSL-GEN-1-0 | The BSL shall be compliant with RFC 9172. | BSL_1   (RFC Compliance) |  |
-BSL-GEN-1-1 | The BSL shall impose a deterministic processing order for all security blocks. | BSL_2   (Deterministic Processing Order) |  Pass |
+BSL-GEN-1-1 | The BSL shall impose a deterministic processing order for all security blocks. | BSL_2   (Deterministic Processing Order) | Pass |
 BSL-GEN-2-0 | The BSL shall construct security blocks for inclusion in a bundle. | BSL_3   (Security Block Inclusion) | Pass |
 BSL-GEN-2-1 | The BSL shall add security operations to a security block. | BSL_4   (Security Operations) | Pass |
 BSL-GEN-2-2 | The BSL shall determine whether a new security block can be added to the bundle   when adding a security operation to a bundle. | BSL_5   (Adding Block to Bundle) |  Pass |
