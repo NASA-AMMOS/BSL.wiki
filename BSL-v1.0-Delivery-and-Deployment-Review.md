@@ -25,9 +25,7 @@
 | ASEC/ASIS SE|Ken Gieselman
 | Task Manager | Chris Krupiarz
 | Task Lead | Brian Sipos
-..........
-Fill in the table for the Review Board. Include at least one representative from each Project that you believe will be taking this software release. This is the
-minimal review board - feel free to include other people you think would be appropriate.
+
 # 3. Software Overview
 Include a link here to the Release Information Page for the Software Overview. Optionally, you can add a few sentences here about release plan
 deviations, e.g. "The work planned to move to Python 3.5 (JRA-1045) was dropped in this release due to the unexpected loss of a team member who left
