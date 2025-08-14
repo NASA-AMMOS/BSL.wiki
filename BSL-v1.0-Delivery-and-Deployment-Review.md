@@ -27,9 +27,11 @@
 | Task Lead | Brian Sipos
 
 # 3. Software Overview
-Include a link here to the Release Information Page for the Software Overview. Optionally, you can add a few sentences here about release plan
-deviations, e.g. "The work planned to move to Python 3.5 (JRA-1045) was dropped in this release due to the unexpected loss of a team member who left
-JPL".
+The BPSec Library (BSL) is a software library (v1.0) and an implementation of Bundle Protocol Security (BPSec), which is the standardized mechanism for BPv7 bundle-layer security as specified in the IETF RFC 9172. The BPv7 transport protocol was developed as part of an overall Delay-Tolerant Networking (DTN) architecture for data exchange in challenging communications environments. BPv7 has been baselined for use in a variety of NASA and other space agency missions such as NASA’s LunaNet and ESA’s Moonlight  projects, and has been recommended for a variety of other IOAG and CCSDS space-networked architectures and functions. 
+
+The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple Blocks of information. An application that produces, processes, and/or delivers bundles in compliance with the BPv7 specification is called a Bundle Protocol Agent (BPA). BPSec defines special extension blocks that carry cryptographic information related to other blocks in the same bundle. All standards-compliant BPAs must be able to process BPSec blocks in a received bundle if required by the security policy of the BPA. This project will create a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
+
+Release information for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
 # 4. Requirements
 ID Title Requirement ID Test Case ID(s) Test Status
 Specify one row in the above table for each of your Requirements completed. If there were no Requirements completed for this release, say "None".
