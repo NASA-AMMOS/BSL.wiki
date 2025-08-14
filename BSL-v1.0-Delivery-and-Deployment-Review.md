@@ -13,7 +13,7 @@
 12. Open Defect Summary
 13. Action Item Status
 14. Deviations
-14. Deviations
+
 # 2. Review Board
 |  |  | 
 |--|--
