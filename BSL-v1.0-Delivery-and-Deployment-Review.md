@@ -148,6 +148,7 @@ None
 | -- | -- |
 
 | Package | ICA ID |
+| -- | -- |
 | Binary Release | |
 | Source Release | |
 
@@ -155,18 +156,13 @@ None
 
 | Rating | Definition | Previous Release | Current Release |
 | -- | -- | -- | -- |
-| Critical | Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal
-operations.| |
-| Major | Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or
-cumbersome. Workaround available is arduous. | |
-| Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded
-but workable. | |
-Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered
-software. | |
+| Critical | Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal operations.| |
+| Major | Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or cumbersome. Workaround available is arduous. | |
+| Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded but workable. | |
+Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software. | |
 # 13. Action Item Status
-List all Review related
-Action Items for this task and their status
-Include all open AI
-Include all AI since last milestone review
+| AI | Description |
+| -- | -- |
+|   | |
 # 14. Deviations
-Include a URL to the deviation section of the task's release plan
+None
