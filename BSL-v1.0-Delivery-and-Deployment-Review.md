@@ -125,26 +125,15 @@ BSL-ADP-3-0 | The   BSL shall use an abstraction layer to avoid OS-specific oper
 BSL-ADP-4-0 | The   BSL crypto function interface shall be stateless. | BSL_87   (Stateless Crypto Function) |  
 
 # 5. Improvements
-ID Title Test Case ID(s) Test Status
-Specify one row in the above table for each of your Improvement Release Line Items completed. If there were no completed Improvements for this
-release, say "None".
+None
 # 6. Defect Corrections
-ID Title Test Case ID(s) Test Status
-Specify one row in the above table for each of your Defect Release Line Items completed. If there were no completed defect corrections for this release,
-say "None".
+None
 # 7. Sustaining Activities
-ID Title Status
-List all sustaining activities from your release plan and indicate whether they are complete
+None
 # 8. Other
-ID Title Status
-List all activities from the "Other" category in your release plan including documents and indicate whether they are complete
+None
 # 9. Additional Testing
-Optional. You may be running tests in addition to the ones specified above - you may list them in this section. You can list a group of tests together on a
-single line as long as the results were the same - consult with the Board Chair if you are unsure what a good presentation to all stakeholders would
-include. Remember there are only 2 possible choices for test results:
-Pass The test completed as expected
-Fail The test did not completed as expected
-Test Case ID Test Title Result
+None
 # 10. Test Case Explanations
 did not Pass
 For each test case run for a Release Line Item that , fill in a row in the following table
