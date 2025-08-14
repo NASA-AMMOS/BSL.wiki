@@ -34,7 +34,7 @@ The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple
 Release information for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
 # 4. Requirements
 Rqmt ID|Description|Verification Procedure ID|Test Status
---|--|--|--
+--|--|--|:-:
 BSL-GEN-1-0|The BSL shall be compliant with RFC 9172.|BSL_1 (RFC Compliance)|Fail|
 BSL-GEN-1-1|The BSL shall impose a deterministic processing order for all security blocks.|BSL_2 (Deterministic Processing Order)|Pass|
 BSL-GEN-2-0|The BSL shall construct security blocks for inclusion in a bundle.|BSL_3 (Security Block Inclusion)|Pass|
