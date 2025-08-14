@@ -135,47 +135,34 @@ None
 # 9. Additional Testing
 None
 # 10. Test Case Explanations
-did not Pass
-For each test case run for a Release Line Item that , fill in a row in the following table
-ID RLI
-Type
-Title Test Case
-ID
-Test Result Explanation
-For test cases that did not Pass that were not part of a Release Line Item
-, fill in a row in the following table.
-Test
-Case ID
-SW Tested Test Result Explanation
+
+| ID | RLI Type | Title | Test Case ID | Test Result | Explanation |
+| -- | -- | -- | -- | -- | -- | 
+| a | b | c | d | e | f |
+
 # 11. Software Status
-Complete a row in the following table for all SW Components included in this release.
-Component Code Size SLOC
-Added
-SLOC
-Deleted
-SLOC
-Changed
-Code
-Coverage
-CM Tool CM Repository
-Package Binary Release
-Source Release
-ICA ID
+|Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed | Code Coverage |
+| -- | -- | -- | -- | -- | -- |
+
+| CM Tool | CM Repository |
+| -- | -- |
+
+| Package | ICA ID |
+| Binary Release | |
+| Source Release | |
+
 # 12. Open Defect Summary
-Summarize all defects that you are aware of in the current release and previous release. Note that you may have bugs in your previous release that you
-were not aware of at the last DDR - include those in the "Previous Release" column.
-Rating Definition Previous
-Release
-Current
-Release
-Critical Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal
-operations.
-Major Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or
-cumbersome. Workaround available is arduous.
-Moderate Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded
-but workable.
-Minor Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered
-software.
+
+| Rating | Definition | Previous Release | Current Release |
+| -- | -- | -- | -- |
+| Critical | Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal
+operations.| |
+| Major | Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or
+cumbersome. Workaround available is arduous. | |
+| Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded
+but workable. | |
+Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered
+software. | |
 # 13. Action Item Status
 List all Review related
 Action Items for this task and their status
