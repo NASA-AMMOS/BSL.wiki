@@ -15,16 +15,16 @@
 14. Deviations
 14. Deviations
 # 2. Review Board
-Please Refer to AMMOS Release Roles and Review Guidelines
-for the latest information on who chairs DDRs and who should be invited to them.
-Review Board Chair
-MGSS Chief Engineer
-MGSS Assurance Engineer
-MGSS Cybersecurity Engineer
-Task Manager
-Task Cognizant Engineer
-MGSS System Test Lead
-Other Stakeholders
+|  |  | 
+|--|--
+| Review Board Chair | Jamie Seung Shin
+| (Optional) MGSS Chief Engineer | Michele Vogt
+| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
+| MGSS Assurance Engineer | Eva Bokor
+| MGSS Cybersecurity Engineer | Mike Pajevski
+| ASEC/ASIS SE|Ken Gieselman
+| Task Manager | Chris Krupiarz
+| Task Lead | Brian Sipos
 ..........
 Fill in the table for the Review Board. Include at least one representative from each Project that you believe will be taking this software release. This is the
 minimal review board - feel free to include other people you think would be appropriate.
