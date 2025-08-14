@@ -34,7 +34,13 @@ The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple
 Release information for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
 # 4. Requirements
 ID Title Requirement ID Test Case ID(s) Test Status
-Specify one row in the above table for each of your Requirements completed. If there were no Requirements completed for this release, say "None".
+Rqmt ID | Title | Description | Rationale | Verification
+-- | -- | -- | -- | --
+BSL-ADP-1-0 | Security Context Additions | The BSL shall provide an API to   register security contexts. | The factory-provided default   security contexts will use this API internally to register with the BSL. The   API will allow third party security contexts to be registered without   modifying the BSL.| Test
+BSL-ADP-2-0 | Policy Provider Additions | The BSL shall provide an API to   register policy providers. | The factory-provided default   policy database will use this API internally to register with the BSL. The   API will allow third party policy providers to be registered without   modifying the BSL.| Test
+BSL-ADP-3-0 | Use of OS Abstraction Layer | The BSL shall use an abstraction   layer to avoid OS-specific operations. | File system operations,   synchronization primitives, and other must use an interface layer as a bridge   to the host OS to support the BSL being OS-agnostic.| Test
+BSL-ADP-4-0 | Stateless Functions | The BSL crypto function   interface shall be stateless. | In order to comply with the goal   of allowing parallelization, the external interfaces used by the BSL need to   also be reentrant and relevant state must be captured externally.| Test
+
 # 5. Improvements
 ID Title Test Case ID(s) Test Status
 Specify one row in the above table for each of your Improvement Release Line Items completed. If there were no completed Improvements for this
