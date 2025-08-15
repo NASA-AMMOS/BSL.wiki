@@ -161,8 +161,14 @@ None
 | Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded but workable. | |
 Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software. | |
 # 13. Action Item Status
-| AI | Description |
-| -- | -- |
-|   | |
+| AI | Description | Status |
+| -- | -- | -- |
+| TRR 1 | Minor Action Item: Action for Christoper Krupiarz to provide PDF of TRR presentation for archival purpose | Complete |
+| TRR 2 | Minor Action Item: Action for Christoper Krupiarz to make a plan to provide User Guide | Complete |
+| TRR 3 | Minor Action Item: Action for Christoper Krupiarz to set up a meeting to go over software classification and required documentations | Open |
+
 # 14. Deviations
-None
+The following are deviations from the MIMTaR:
+
+ * Release Plan was waived
+ * The CDR material serves as the Design Document
