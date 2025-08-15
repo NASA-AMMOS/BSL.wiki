@@ -156,7 +156,7 @@ None
 
 | Rating | Definition | Previous Release | Current Release |
 | -- | -- | -- | -- |
-| Critical | Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal operations.| |
+| Critical | Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal operations.| | N/A | |
 | Major | Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or cumbersome. Workaround available is arduous. | N/A | |
 Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded but workable. | N/A | |
 Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software. | N/A | |
