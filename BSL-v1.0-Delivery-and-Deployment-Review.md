@@ -150,11 +150,9 @@ None
 | 11 | Defect | The BSL telemetry interfaces shall   support asynchronous operation. | BSL-PFR-2-0 | Fail | Issue #65, the tlm is being kept   within BSL, but not exposed properly to the BPA. |
 | 12 | Defect | The BSL shall delegate the   handling and storage of all cryptographic key material to external libraries. | BSL-SEC-2-0 | Fail | Issue #22, Some key handling   exposes key-bytes to backend. |
 
-
-
 # 11. Software Status
 |Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
-| -- | -- | -- | -- | -- |
+| :-: | :-: | :-: | :-: | :-: |
 | BSL | 7151 | 7151 | 0 | 0 |
 
 |Code Coverage |
@@ -172,14 +170,14 @@ None
 # 12. Open Defect Summary
 
 | Rating | Definition | Previous Release | Current Release |
-| -- | -- | -- | -- |
+| -- | -- | :-: | :-: |
 | Critical | Defect makes the SW unusable for mission operations. Major functions do not work or fail over the course of normal operations.|  N/A |3|
 | Major | Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or cumbersome. Workaround available is arduous. | N/A |4|
 Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded but workable. | N/A |3|
 Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software. | N/A |1|
 # 13. Action Item Status
 | AI | Description | Status |
-| -- | -- | -- |
+| -- | -- | :-: |
 | TRR 1 | Minor Action Item: Action for Christoper Krupiarz to provide PDF of TRR presentation for archival purpose | Complete |
 | TRR 2 | Minor Action Item: Action for Christoper Krupiarz to make a plan to provide User Guide | Complete |
 | TRR 3 | Minor Action Item: Action for Christoper Krupiarz to set up a meeting to go over software classification and required documentations | Open |
