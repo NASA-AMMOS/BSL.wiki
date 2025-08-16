@@ -141,7 +141,7 @@ None
 
 # 11. Software Status
 |Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
-| -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- |
 | BSL | 7151 | 7151 | 0 | 0 |
 
 |Code Coverage |
