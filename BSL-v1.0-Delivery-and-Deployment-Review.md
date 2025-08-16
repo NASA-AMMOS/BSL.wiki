@@ -136,23 +136,21 @@ None
 # 10. Test Case Explanations
 
 | ID | RLI Type | Title | Test Case ID | Test Result | Explanation |
-| -- | -- | -- | -- | -- | -- | 
-| a | b | c | d | e | f |
+| -- | -- | -- | -- | :-: | -- | 
+| 1 | Defect | The BSL shall be compliant with   RFC 9172. | BSL-GEN-1-0 | Fail | Since this requirement is a   compilation of all requirements, any failure of a test case results in the   failure of this requirement. |
+| 2 | Defect | The BSL shall generate a bundle   status report when required by policy. | BSL-GEN-9-5 | Fail | Issue #62, the specific reason   code is not correct. |
+| 3 | Defect | The BSL shall indicate to the BPA   the result (e.g. success, failure, or error) of each attempted security   operation. | BSL-ERR-1-0 | Fail | Issue #65, the tlm is being kept   within BSL, but not exposed properly to the BPA. |
+| 4 | Defect | The BSL shall collect metrics   indicating health and performance. | BSL-ERR-2-0 | Fail | Issue #65, the tlm is being kept   within BSL, but not exposed properly to the BPA. |
+| 5 | Defect | The BSL shall use a BPA interface   to query block-type-specific data in a piecewise, sequential manner. | BSL-BIN-5-1 | Fail | Issue #62, Sequential read/write   not utilized by BSL |
+| 6 | Defect | The BSL shall use a BPA interface   to have a provided bundle status report transmitted by the BPA. | BSL-BIN-9-0 | Fail | Issue #62, Bundle status reports   are not working correctly |
+| 7 | Not Tested | The BSL crypto interface shall   retrieve certificates. | BSL-CIN-1-2 | Not Tested | Not testable as it relates to   future security contexts |
+| 8 | Not Tested | The BSL crypto interface shall   store certificates. | BSL-CIN-1-3 | Not Tested | Not testable as it relates to   future security contexts |
+| 9 | Defect | The BSL crypto interface shall   update statistics associated with keys. | BSL-CIN-2-0 | Fail | Issue #65, the tlm is being kept   within BSL, but not exposed properly to the BPA. |
+| 10 | Defect | The BSL telemetry interface shall   allow a host to query metrics from the BSL. | BSL-TIN-1-0 | Fail | Issue #65, the tlm is being kept   within BSL, but not exposed properly to the BPA. |
+| 11 | Defect | The BSL telemetry interfaces shall   support asynchronous operation. | BSL-PFR-2-0 | Fail | Issue #65, the tlm is being kept   within BSL, but not exposed properly to the BPA. |
+| 12 | Defect | The BSL shall delegate the   handling and storage of all cryptographic key material to external libraries. | BSL-SEC-2-0 | Fail | Issue #22, Some key handling   exposes key-bytes to backend. |
 
 
-BSL-GEN-1-0 | The BSL shall be compliant with RFC 9172. | Fail: Since this requirement is a compilation of all   requirements, any failure of a test case results in the failure of this   requirement.
--- | -- | --
-BSL-GEN-9-5 | The BSL shall generate a bundle status report when   required by policy. | Fail: Issue #62, the specific reason code is not correct.
-BSL-ERR-1-0 | The BSL shall indicate to the BPA the result (e.g.   success, failure, or error) of each attempted security operation. | Fail: Issue #65, the tlm is being kept within BSL, but not   exposed properly to the BPA.
-BSL-ERR-2-0 | The BSL shall collect metrics indicating health and   performance. | Fail: Issue #65, the tlm is being kept within BSL, but not   exposed properly to the BPA.
-BSL-BIN-5-1 | The BSL shall use a BPA interface to query   block-type-specific data in a piecewise, sequential manner. | Fail:   Issue #62, Sequential read/write not utilized by BSL
-BSL-BIN-9-0 | The BSL shall use a BPA interface to have a provided   bundle status report transmitted by the BPA. | Fail: Issue #62, Bundle status reports are not working   correctly
-BSL-CIN-1-2 | The BSL crypto interface shall retrieve certificates. | Deferred: Not testable as it relates to future security   contexts
-BSL-CIN-1-3 | The BSL crypto interface shall store certificates. | Deferred: Not testable as it relates to future security   contexts
-BSL-CIN-2-0 | The BSL crypto interface shall update statistics   associated with keys. | Fail: Issue #65, the tlm is being kept within BSL, but not   exposed properly to the BPA.
-BSL-TIN-1-0 | The BSL telemetry interface shall allow a host to query   metrics from the BSL. | Fail: Issue #65, the tlm is being kept within BSL, but not   exposed properly to the BPA.
-BSL-PFR-2-0 | The BSL telemetry interfaces shall support asynchronous   operation. | Fail: Issue #65, the tlm is being kept within BSL, but not   exposed properly to the BPA.
-BSL-SEC-2-0 | The BSL shall delegate the handling and storage of all   cryptographic key material to external libraries. | Fail: Issue #22, Some key handling exposes key-bytes to   backend.
 
 # 11. Software Status
 |Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
