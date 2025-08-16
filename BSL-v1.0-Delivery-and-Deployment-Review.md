@@ -87,34 +87,34 @@ BSL-BIN-9-0|The BSL shall use a BPA interface to have a provided bundle status r
 BSL-BIN-10-0|The BSL shall use a BPA interface for encoding complex structures (such as Endpoint IDs).|BSL_51 (Encoding Complex Structures)|Pass|
 BSL-BIN-10-1|The BSL shall use a BPA interface for decoding complex structures (such as Endpoint IDs).|BSL_52 (Decoding Complex Structures)|Pass|
 BSL-CIN-1-0|The BSL crypto interface shall identify private key material indirectly.|BSL_53 (Identify Private Key)|Pass|
-BSL-CIN-1-2|The BSL crypto interface shall retrieve certificates.|BSL_54 (Crypto Retrieving Certificates)|??|
-BSL-CIN-1-3|The BSL crypto interface shall store certificates.|BSL_55 (Crypto Storing Certificates)|Pass|
-BSL-CIN-2-0|The BSL crypto interface shall update statistics associated with keys.|BSL_56 (Crypto Updating Statistics)| Fail|
-BSL-CIN-3-0|The BSL crypto interface shall process all cryptographic primitives (such as symmetric and asymmetric cipher operations, key agreement and key derivation, and random number generation).|BSL_57 (Processing Crypto Primitives)| Pass|
+BSL-CIN-1-2|The BSL crypto interface shall retrieve certificates.|BSL_54 (Crypto Retrieving Certificates)|Deferred|
+BSL-CIN-1-3|The BSL crypto interface shall store certificates.|BSL_55 (Crypto Storing Certificates)|Deferred|
+BSL-CIN-2-0|The BSL crypto interface shall update statistics associated with keys.|BSL_56 (Crypto Updating Statistics)|Fail|
+BSL-CIN-3-0|The BSL crypto interface shall process all cryptographic primitives (such as symmetric and asymmetric cipher operations, key agreement and key derivation, and random number generation).|BSL_57 (Processing Crypto Primitives)|Pass|
 BSL-PIN-1-0|The BSL policy interface shall determine the security operations to be performed by the local BPA for a given set of blocks in a bundle.|BSL_58 (Policy For Local BPA)|Pass|
 BSL-PIN-1-1|The BSL policy interface shall determine what security roles are performed by the local BPA for a given security operation.|BSL_59 (Policy Determining Security Roles)|Pass|
-BSL-PIN-1-2|The BSL policy interface shall determine what security operations are expected to exist in a given bundle.|BSL_60 (Policy Determining Security Operations)| Pass|
+BSL-PIN-1-2|The BSL policy interface shall determine what security operations are expected to exist in a given bundle.|BSL_60 (Policy Determining Security Operations)|Pass|
 BSL-PIN-2-0|The BSL policy interface shall query security context information for a given security operation. This information includes the security context identifier and parameters.|BSL_61 (Query Security Context)|Pass|
-BSL-PIN-2-1|The BSL policy interface shall query what policy-provided parameters should override parameters present in security blocks.|BSL_62 (Query Policy Parameters)| Pass|
+BSL-PIN-2-1|The BSL policy interface shall query what policy-provided parameters should override parameters present in security blocks.|BSL_62 (Query Policy Parameters)|Pass|
 BSL-PIN-3-0|The BSL policy interface shall provide specific processing activities which are executed as part of processing a security operation.|BSL_63 (Specific Processing Activities)|Pass|
 BSL-TIN-1-0|The BSL telemetry interface shall allow a host to query metrics from the BSL.|BSL_64 (Telemetry Host Query Metrics)|Fail| 
 BSL-LIN-1-0|The BSL logging interface associate logging levels with log entries, to include the levels of Critical, Error, Warning, Notification, and Debug.|BSL_65 (Logging Levels)|Pass|
-BSL-LIN-2-0|The BSL logging interface annotate log entries with metadata related to time and process doing the logging.|BSL_66 (Log Entries With Metadata)| Pass|
+BSL-LIN-2-0|The BSL logging interface annotate log entries with metadata related to time and process doing the logging.|BSL_66 (Log Entries With Metadata)|Pass|
 BSL-LIN-3-0|The BSL logging interface shall truncate the length of individual log entries to stay within configured limits.|BSL_67 (Truncate Log Entries)|Pass|
-BSL-LIN-4-0|The BSL logging interface shall determine whether an attempt to log an event succeeded.|BSL_68 (Successful Log Attempt)| Pass|
+BSL-LIN-4-0|The BSL logging interface shall determine whether an attempt to log an event succeeded.|BSL_68 (Successful Log Attempt)|Pass|
 BSL-SVC-1-0|The BSL shall request from all policy providers the specific policy associated with a bundle at the current node.|BSL_69 (Policy At Current Node)|Pass|
 BSL-SVC-1-1|The BSL shall validate and prioritize security policy statements before applying them to a bundle.|BSL_70 (Validating Policy Statements)|Pass|
-BSL-SVC-2-0|After the BSL validates security policy for a bundle, the BSL shall coordinate functions of the associated security context to apply that rule.|BSL_71 (Coordinate Functions)| Pass|
-BSL-SVC-3-0|The BSL shall perform the processing action(s) provided by a security policy rule when a security processing failure occurs.|BSL_72 (Processing Actions From Failure)| 
-BSL-CFG-1-0|The BSL shall establish a catalog of settings that users may configure at run-time.|BSL_73 (Settings Catalog)| Pass|
-BSL-CFG-2-0|The BSL shall allow parameterization via configuration files and environment variables.|BSL_74 (Parameterization Via Configuration)| Pass|
-BSL-CFG-3-0|The BSL shall embed build information into runtime artifacts|BSL_75 (Embedding Information)| Pass|
-BSL-CFG-4-0|The BSL shall embed version into the executable, and be identified when running the application.|BSL_76 (Embedding Version)| Pass|
+BSL-SVC-2-0|After the BSL validates security policy for a bundle, the BSL shall coordinate functions of the associated security context to apply that rule.|BSL_71 (Coordinate Functions)|Pass|
+BSL-SVC-3-0|The BSL shall perform the processing action(s) provided by a security policy rule when a security processing failure occurs.|BSL_72 (Processing Actions From Failure)|Pass|
+BSL-CFG-1-0|The BSL shall establish a catalog of settings that users may configure at run-time.|BSL_73 (Settings Catalog)|Pass|
+BSL-CFG-2-0|The BSL shall allow parameterization via configuration files and environment variables.|BSL_74 (Parameterization Via Configuration)|Pass|
+BSL-CFG-3-0|The BSL shall embed build information into runtime artifacts|BSL_75 (Embedding Information)|Pass|
+BSL-CFG-4-0|The BSL shall embed version into the executable, and be identified when running the application.|BSL_76 (Embedding Version)|Pass|
 BSL-CFG-5-0|The BSL shall provide a catalog of configurable compile-time items.|BSL_77 (Compile Time Catalog)|Pass|
 BSL-CFG-6-0|The BSL shall provide a catalog of configurable run-time items.|BSL_78 (Run Time Catalog)|Pass|
 BSL-CFG-7-0|The BSL shall support parameterization by compiler command line arguments and configuration files.|BSL_79 (Compiler Command Line Arguments)|Pass|
 BSL-PFR-1-0|The BSL shall compile using strict compiler flags for error and warning checks.|BSL_80 (Strict Compiler Flags)|Pass|
-BSL-PFR-2-0|The BSL telemetry interfaces shall support asynchronous operation.|BSL_81 (Supporting Asynchronous Operations)| ail|
+BSL-PFR-2-0|The BSL telemetry interfaces shall support asynchronous operation.|BSL_81 (Supporting Asynchronous Operations)|Fail|
 BSL-SEC-1-0|The BSL shall delegate all cryptographic functions to an external library accessibly only through the crypto interface.|BSL_82 (Delegate Crypto Functions)|Pass|
 BSL-SEC-2-0|The BSL shall delegate the handling and storage of all cryptographic key material to external libraries.|BSL_83 (Delegate Handling And Storage)|Fail|
 BSL-ADP-1-0|The BSL shall provide an API to register security contexts.|BSL_84 (Register Security Contexts)|Pass|
