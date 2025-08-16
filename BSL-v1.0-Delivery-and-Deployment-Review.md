@@ -53,7 +53,7 @@ BSL-GEN-9-1|The BSL shall request that a BPA remove a security block when requir
 BSL-GEN-9-2|The BSL shall request that a BPA delete a security target block when required by policy.|BSL_17 (BPA Deleting Block)|Pass| 
 BSL-GEN-9-3|The BSL shall request that the BPA delete all security operations represented by a security block when required by policy.|BSL_18 (BPA Deleting Operations)|Pass|
 BSL-GEN-9-4|The BSL shall request that the BPA delete a bundle when required by policy.|BSL_19 (BPA Deleting Bundle)|Pass|   
-BSL-GEN-9-5|The BSL shall generate a bundle status report when required by policy.|BSL_20 (Bundle Status Report)|Deferred|
+BSL-GEN-9-5|The BSL shall generate a bundle status report when required by policy.|BSL_20 (Bundle Status Report)|Not Executed|
 BSL-SSF-1-0|The BSL shall generate cryptographic materials based on bundle information and local policy.|BSL_21 (Generate Cryptographs)|Pass|
 BSL-SSF-1-1|The BSL shall determine the success or failure of any attempted cryptographic function.|BSL_22 (Success Cryptographic Function)| Pass|
 BSL-SSF-2-0|The BSL shall alter the contents of non-security blocks to incorporate cryptographic outputs in accordance with RFC 9173.|BSL_23 (RFC Compliant Cryptographs)|Pass|
@@ -87,8 +87,8 @@ BSL-BIN-9-0|The BSL shall use a BPA interface to have a provided bundle status r
 BSL-BIN-10-0|The BSL shall use a BPA interface for encoding complex structures (such as Endpoint IDs).|BSL_51 (Encoding Complex Structures)|Pass|
 BSL-BIN-10-1|The BSL shall use a BPA interface for decoding complex structures (such as Endpoint IDs).|BSL_52 (Decoding Complex Structures)|Pass|
 BSL-CIN-1-0|The BSL crypto interface shall identify private key material indirectly.|BSL_53 (Identify Private Key)|Pass|
-BSL-CIN-1-2|The BSL crypto interface shall retrieve certificates.|BSL_54 (Crypto Retrieving Certificates)|Deferred|
-BSL-CIN-1-3|The BSL crypto interface shall store certificates.|BSL_55 (Crypto Storing Certificates)|Deferred|
+BSL-CIN-1-2|The BSL crypto interface shall retrieve certificates.|BSL_54 (Crypto Retrieving Certificates)|Not Executed|
+BSL-CIN-1-3|The BSL crypto interface shall store certificates.|BSL_55 (Crypto Storing Certificates)|Not Executed|
 BSL-CIN-2-0|The BSL crypto interface shall update statistics associated with keys.|BSL_56 (Crypto Updating Statistics)|Fail|
 BSL-CIN-3-0|The BSL crypto interface shall process all cryptographic primitives (such as symmetric and asymmetric cipher operations, key agreement and key derivation, and random number generation).|BSL_57 (Processing Crypto Primitives)|Pass|
 BSL-PIN-1-0|The BSL policy interface shall determine the security operations to be performed by the local BPA for a given set of blocks in a bundle.|BSL_58 (Policy For Local BPA)|Pass|
