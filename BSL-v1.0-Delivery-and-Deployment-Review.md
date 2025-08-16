@@ -79,11 +79,11 @@ BSL-BIN-3-0|The BSL shall use a BPA interface to request the BPA to remove a bun
 BSL-BIN-4-0|The BSL shall use a BPA interface to query what block types exist in a bundle.|BSL_43 (Query Existing Block Types)|Pass|   
 BSL-BIN-4-1|The BSL shall use a BPA interface to query what block numbers are present in a bundle.|BSL_44 (Query Block Numbers)|Pass| 
 BSL-BIN-5-0|The BSL shall use a BPA interface to request, from the BPA, block contents associated with a specific block.|BSL_45 (Request BPA Block Contents)|Pass|
-BSL-BIN-5-1|The BSL shall use a BPA interface to query block-type-specific data in a piecewise, sequential manner.|BSL_46 (Query Block Specific Data)|Pass|
+BSL-BIN-5-1|The BSL shall use a BPA interface to query block-type-specific data in a piecewise, sequential manner.|BSL_46 (Query Block Specific Data)|Fail|
 BSL-BIN-6-0|The BSL shall use a BPA interface to have the BPA add new blocks to a bundle.|BSL_47 (Add New BPA Blocks)|Pass|
 BSL-BIN-7-0|The BSL shall use a BPA interface to have the BPA remove existing blocks from a bundle.|BSL_48 (Remove BPA Blocks)|Pass|
 BSL-BIN-8-0|The BSL shall use a BPA interface to modify the block-type-specific data of non-security, non-primary blocks.|BSL_49 (Modify Block Specific Data)|Pass|
-BSL-BIN-9-0|The BSL shall use a BPA interface to have a provided bundle status report transmitted by the BPA.|BSL_50 (Transmitting Bundle Report)|Pass|
+BSL-BIN-9-0|The BSL shall use a BPA interface to have a provided bundle status report transmitted by the BPA.|BSL_50 (Transmitting Bundle Report)|Fail|
 BSL-BIN-10-0|The BSL shall use a BPA interface for encoding complex structures (such as Endpoint IDs).|BSL_51 (Encoding Complex Structures)|Pass|
 BSL-BIN-10-1|The BSL shall use a BPA interface for decoding complex structures (such as Endpoint IDs).|BSL_52 (Decoding Complex Structures)|Pass|
 BSL-CIN-1-0|The BSL crypto interface shall identify private key material indirectly.|BSL_53 (Identify Private Key)|Pass|
