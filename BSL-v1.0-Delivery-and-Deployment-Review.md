@@ -175,6 +175,9 @@ None
 | Major | Defect has significant impact on usability of delivered software for mission operations. User experience is difficult and/or cumbersome. Workaround available is arduous. | N/A |4|
 Moderate | Defect has moderate to mild impact on usability of delivered software for mission operations. User experience is degraded but workable. | N/A |3|
 Minor | Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software. | N/A |1|
+
+The Git ticket list can be found here: https://github.com/orgs/NASA-AMMOS/projects/12/views/2
+
 # 13. Action Item Status
 | AI | Description | Status |
 | -- | -- | :-: |
