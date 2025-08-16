@@ -140,16 +140,21 @@ None
 | a | b | c | d | e | f |
 
 # 11. Software Status
-|Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed | Code Coverage |
+|Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
 | -- | -- | -- | -- | -- | -- |
+| BSL | 7151 | 7151 | 0 | 0 |
+
+|Code Coverage |
+| -- |
+|Source backend coverage: 86.1%|
+|Source crypto coverage: 87.3%|
+|Source policy_provider coverage: 94.3%|
+|Source security_context coverage: 70.9%|
+|Source mock_bpa coverage: 50.5%|
 
 | CM Tool | CM Repository |
 | -- | -- |
-
-| Package | ICA ID |
-| -- | -- |
-| Binary Release | |
-| Source Release | |
+| Git | https://github.com/NASA-AMMOS/BSL/ | 
 
 # 12. Open Defect Summary
 
