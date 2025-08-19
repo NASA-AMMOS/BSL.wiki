@@ -18,7 +18,7 @@
 |  |  | 
 |--|--
 | Review Board Chair | Jamie Seung Shin
-| (Optional) MGSS Chief Engineer | Michele Vogt
+| MGSS Chief Engineer | Michele Vogt
 | MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
 | MGSS Assurance Engineer | Eva Bokor
 | MGSS Cybersecurity Engineer | Mike Pajevski
