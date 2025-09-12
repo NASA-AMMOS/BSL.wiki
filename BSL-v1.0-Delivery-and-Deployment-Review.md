@@ -33,6 +33,14 @@ The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple
 
 Release information for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
 # 4. Requirements
+
+Note: During testing, BSL-GEN-2-3 was determined to violate the model for BPSpec where the Policy Provider should be the one telling the BSL what to do and the BSL should simply respond. Therefore, it was not tested and is removed from the SRD. The text of BSL-GEN-2-3 is shown here:
+
+Rqmt ID | Title | Description
+-- | -- | --
+BSL-GEN-2-3 | Validate SOP Uniqueness | The BSL   shall ensure that security operations in a bundle are unique.
+
+
 Rqmt ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
 BSL-GEN-1-0|The BSL shall be compliant with RFC 9172.|BSL_1 (RFC Compliance)|Pass|
