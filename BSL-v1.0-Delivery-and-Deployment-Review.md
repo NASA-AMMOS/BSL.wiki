@@ -15,7 +15,7 @@
 14. Deviations
 
 # 2. Review Board
-|  |  | 
+| Role |  | 
 |--|--
 | Review Board Chair | Jamie Seung Shin
 | MGSS Chief Engineer | Michele Vogt
