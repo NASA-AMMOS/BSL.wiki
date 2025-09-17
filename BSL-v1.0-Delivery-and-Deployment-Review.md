@@ -170,7 +170,7 @@ SonarCloud Analysis (all Security, Reliability, and Blocker-severity issues clos
 
 No open defects
 
-The GitHub ticket list can be found here that shows bugs that were found and closed since TRR (24 in total): https://github.com/orgs/NASA-AMMOS/projects/12/views/2
+The GitHub ticket list can be found here that shows bugs that were found and closed since TRR (23 in total): https://github.com/orgs/NASA-AMMOS/projects/12/views/2
 
 # 13. Action Item Status
 | AI | Description | Status |
