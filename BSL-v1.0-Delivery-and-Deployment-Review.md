@@ -161,18 +161,26 @@ All tests passed.
 | -- | -- |
 | Git | https://github.com/NASA-AMMOS/BSL/ | 
 
+Static Analysis results:
+
+CodeQL (all issues closed): https://github.com/NASA-AMMOS/BSL/security/code-scanning
+SonarCloud Analysis (all Security, Reliability, and Blocker-severity issues closed) https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_BSL
+
 # 12. Open Defect Summary
 
 No open defects
 
-The Git ticket list can be found here: https://github.com/orgs/NASA-AMMOS/projects/12/views/2
+The GitHub ticket list can be found here that shows bugs that were found and closed since TRR (24 in total): https://github.com/orgs/NASA-AMMOS/projects/12/views/2
 
 # 13. Action Item Status
 | AI | Description | Status |
 | -- | -- | :-: |
-| TRR 1 | Minor Action Item: Action for Christoper Krupiarz to provide PDF of TRR presentation for archival purpose | Complete |
-| TRR 2 | Minor Action Item: Action for Christoper Krupiarz to make a plan to provide User Guide | Complete |
-| TRR 3 | Minor Action Item: Action for Christoper Krupiarz to set up a meeting to go over software classification and required documentations | Open |
+| MGSSAITS-1892 | SQA BPSec 1.0 TRR: review and release the test documents | Closed on 09.16.2025 |
+
+Note: two additional requests from the TRR are not complete:
+
+* Set up a meeting to go over software classification and required documentations 
+* GSFC to perform testing with initial BSL code
 
 # 14. Deviations
 The following are deviations from the MIMTaR:
