@@ -32,6 +32,21 @@ The BPSec Library (BSL) is a software library (v1.0) and an implementation of Bu
 The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple Blocks of information. An application that produces, processes, and/or delivers bundles in compliance with the BPv7 specification is called a Bundle Protocol Agent (BPA). BPSec defines special extension blocks that carry cryptographic information related to other blocks in the same bundle. All standards-compliant BPAs must be able to process BPSec blocks in a received bundle if required by the security policy of the BPA. This project will create a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
 
 Release information for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
+
+Title | Document Number | Status
+-- | -- | --
+BPSec Task Implementation Plan | DOC-005726 | Released
+BPSec Concept of Operations | DOC-005727 | Released
+BPSec Software Requirements Document | DOC-005735 | Released
+BPSec Software Design Document | DOC-005734 | Released
+BPSec Software Interface Specifications | DOC-005735 | Released
+BPSec 1.0 Test Specification | DOC-005849 | Released
+BPSec 1.0 Test Plan | DOC-005848 | Released
+BPSec 1.0 Test Report | DOC-005850 | In Review
+BPSec 1.0 RDD | DOC-005923 | In Review
+BPSec Product Guide | DOC-005922 | In Review
+BPSec User Guide | DOC-005921 | In Review
+
 # 4. Requirements
 
 Note: During testing, BSL-GEN-2-3 was determined to violate the model for BPSpec where the Policy Provider should be the one telling the BSL what to do and the BSL should simply respond. Therefore, it was not tested and is removed from the SRD. The text of BSL-GEN-2-3 is shown here:
