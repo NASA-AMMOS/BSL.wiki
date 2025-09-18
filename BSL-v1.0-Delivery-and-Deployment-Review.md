@@ -181,6 +181,8 @@ Static Analysis results:
 CodeQL (all issues closed): https://github.com/NASA-AMMOS/BSL/security/code-scanning
 SonarCloud Analysis (all Security, Reliability, and Blocker-severity issues closed) https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_BSL
 
+ICA-48244: https://jira.jpl.nasa.gov/browse/ICA-48244
+
 # 12. Open Defect Summary
 
 No open defects
