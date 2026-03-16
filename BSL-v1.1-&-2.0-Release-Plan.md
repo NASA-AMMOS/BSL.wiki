@@ -9,7 +9,7 @@
 
 This release includes the following categories of changes:
 
-* Updates to support integration of ION v4.2a?  
+* Updates to support integration of ION 4.2.0-a.1  
 * CRIT-2 bug fixes 
 * MockBPA test fixture updates for testing purposes 
 * Addition of the BPSec COSE context
@@ -67,12 +67,12 @@ Specific issues with `enhancement` label:
 | Ticket | Customer | Security-related | Release
 |--|--|--|--|
 | [#33 Bind BPA HostDescriptors to a BSL Context](../issues/33) |  | no | v2.0
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | no | v1.1
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | no | v1.1
 | [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) |  | no | v2.0 
 | [#37 Many index-based walking of linked lists](../issues/37) |  | no | v2.0 
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | no | v1.1
 | [#49 Optimize SecOps to combine into single Sec Blocks when possible](../issues/49) |  | no | v2.0
 | [#54 Sample Policy PRovider SecOp ordering creates intermediate list before appending to Action](../issues/54) |  | no | v2.0
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | no | v1.1
 | [#66 Move function headers from Private.h to respective .h](../issues/66) |  | no | v2.0
 | [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](../issues/68) |  | no | v2.0 
 | [#69 Separate notions of "Param" vs "Options"](../issues/69) |  | no | v2.0
