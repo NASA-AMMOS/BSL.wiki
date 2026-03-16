@@ -66,6 +66,7 @@ Specific issues with `enhancement` label:
 
 | Ticket | Customer | Security-related | Release
 |--|--|--|--|
+| [#33 Bind BPA HostDescriptors to a BSL Context](../issues/33) |  | no | v2.0
 | [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | no | v1.1
 | [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | no | v1.1
 | [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) |  | no | v2.0 
@@ -85,9 +86,9 @@ Specific issues with `enhancement` label:
 | [#135 Add option for integration into ION](../issues/135) |  | no | v1.1 
 
 
-Total: 17 
+Total: 18 
 * Total for v1.1: 8
-* Total for v2.0: 9
+* Total for v2.0: 10
 
 
 ## Defect Repairs
@@ -151,7 +152,7 @@ None.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 0 | 17 | 3 | 8 | 1 | 0
+| First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 1 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
