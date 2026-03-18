@@ -3,7 +3,7 @@
 
 | AMMOS Configuration ID | Program Set Name | Program Set Version Number
 |--|--|--
-| Unknown | Bundle Protocol Security Library | Unknown
+| 681.4 | Bundle Protocol Security Library | 2.0
 
 # Release Overview
 
@@ -18,18 +18,11 @@ Note that there will be an incremental release (v1.1) for the BSL in June 2026 a
 
 # Release Customers
 
-This will affect APL internal customers and the JPL ION project who wish to use the v1.1 release of BSL.
+This will affect the APL COR (Common Overlay Router) project and the JPL ION project who both wish to use the v1.1 release of BSL.
 
 # Controlling Documents
 
-In addition to the JPL-managed [MGSS Controlling and Reference Documents](https://wiki.jpl.nasa.gov/display/MGSS/MGSS+Controlling+and+Reference+Documents), the following documents are being used for this release:
-
-| Title | Document Number
-|--|--
-| Management Plan | DOC-000175 rev A
-| Task Implementation Plan | DOC-002847
-| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev I
-| MGSS Controlling and Reference Document | version 1.3
+Please refer to the [BSL Document repository](https://github.com/NASA-AMMOS/BSL-docs) for all publicly accessible BSL documentation.
 
 # Process Deviations
 
@@ -51,7 +44,10 @@ The following ticket is our only dependency; it is dependent on QCBOR, which doe
 | Milestone | Scheduled Date
 |--|--
 | Development Period of Performance | 16 March 2026 - 12 August 2026
+| BSL v1.1 Incremental Release Available | 05 June 2026
+| TRR Documentation Freeze | 06 August 2026
 | Test Readiness Review | 13 August 2026
+| DDR Documentation Freeze | 01 October 2026
 | Delivery and Deployment Review | 08 October 2026
 
 # Current Release Line Items
@@ -71,7 +67,7 @@ Specific issues with `enhancement` label:
 | [#37 Many index-based walking of linked lists](../issues/37) |  | no | v2.0 
 | [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | no | v1.1
 | [#49 Optimize SecOps to combine into single Sec Blocks when possible](../issues/49) |  | no | v2.0
-| [#54 Sample Policy PRovider SecOp ordering creates intermediate list before appending to Action](../issues/54) |  | no | v2.0
+| [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](../issues/54) |  | no | v2.0
 | [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | no | v1.1
 | [#66 Move function headers from Private.h to respective .h](../issues/66) |  | no | v2.0
 | [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](../issues/68) |  | no | v2.0 
@@ -80,10 +76,10 @@ Specific issues with `enhancement` label:
 | [#75 Clean up initializer lists in unit tests](../issues/75) |  | no | v2.0
 | [#76 Create Init functions for structs in unit tests](../issues/76) |  | no | v1.1
 | [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) |  | no | v1.1
-| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) |  | no | v1.1
+| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | ION | no | v1.1
 | [#110 Better managing of keys in Crypto Library key registry](../issues/110) |  | no | v1.1
 | [#132 Support for BPSec COSE context](../issues/132) |  | no | v2.0 
-| [#135 Add option for integration into ION](../issues/135) |  | no | v1.1 
+| [#135 Add option for integration into ION](../issues/135) | ION | no | v1.1 
 
 
 Total: 18 
@@ -97,9 +93,9 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Security-related | Criticality | Release
 |--|--|--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](../issues/123) |  | no | CRIT-2 | v1.1 
-| [#133 Support memory management through callbacks](../issues/133) |  | no | CRIT-2 | v1.1 
-| [#134 Add ifndef checks to CHK* #defines](../issues/134) |  | no | CRIT-2 | v1.1 
+| [#123 Move log writer thread into host/Mock BPA](../issues/123) | ION | no | CRIT-2 | v1.1 
+| [#133 Support memory management through callbacks](../issues/133) | ION | no | CRIT-2 | v1.1 
+| [#134 Add ifndef checks to CHK* #defines](../issues/134) | ION | no | CRIT-2 | v1.1 
 
 Total: 3 
 
@@ -132,13 +128,15 @@ Specific issues with `documentation` label (and `documentation` label only):
 
 Total: 1
 
-
 Other documents:
-* Test Plan & Procedures
+* Software Requirements Document (SRD) (DOC-005735 Rev A)
+* Test Plan
+* Test Specifications
 * Test Report
 * RDD
 * TRR Presentation & DDR Presentation
-* Product Guide
+* Product Guide (DOC-005921 Rev A)
+* User Guide (DOC-005922 Rev A)
 
 ## Other
 
