@@ -43,7 +43,7 @@ The following ticket is our only dependency; it is dependent on QCBOR, which doe
 
 | Milestone | Scheduled Date
 |--|--
-| Development Period of Performance | 16 March 2026 - 12 August 2026
+| Development Period of Performance | 27 March 2026 - 31 July 2026
 | BSL v1.1 Incremental Release Available | 05 June 2026
 | TRR Documentation Freeze | 06 August 2026
 | Test Readiness Review | 13 August 2026
@@ -130,10 +130,6 @@ Total: 1
 
 Other documents:
 * Software Requirements Document (SRD) (DOC-005735 Rev A)
-* Test Plan
-* Test Specifications
-* Test Report
-* RDD
 * TRR Presentation & DDR Presentation
 * Product Guide (DOC-005921 Rev A)
 * User Guide (DOC-005922 Rev A)
