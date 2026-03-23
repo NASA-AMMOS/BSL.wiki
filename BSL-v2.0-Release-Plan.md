@@ -129,10 +129,10 @@ Specific issues with `documentation` label (and `documentation` label only):
 Total: 1
 
 Other documents:
-* Software Requirements Document (SRD) (DOC-005735 Rev A)
+* Software Requirements Document (SRD) 
 * TRR Presentation & DDR Presentation
-* Product Guide (DOC-005921 Rev A)
-* User Guide (DOC-005922 Rev A)
+* Product Guide 
+* User Guide 
 
 ## Other
 
