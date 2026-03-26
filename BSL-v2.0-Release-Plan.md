@@ -37,7 +37,9 @@ None.
 # Dependencies 
 
 The following ticket is our only dependency; it is dependent on QCBOR, which doesn't affect the v1.1 release but will affect the v2.0 release:
-* [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) v2.0 
+* [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) v2.0
+
+Note that Unity and mlib are also dependencies in this repository; however, Unity is a dependency for unit test fixtures (as discussed in the BSL Product Guide), not BSL proper, and neither Unity nor mlib have a change this release which would be a release dependency. 
 
 # Release Activities
 
@@ -133,6 +135,12 @@ Other documents:
 * TRR Presentation & DDR Presentation
 * Product Guide 
 * User Guide 
+
+There are additional BSL documents that will be updated this release cycle that are not found in the publicly available [bsl-docs](https://github.com/NASA-AMMOS/BSL-docs) repository, so they are not listed here. This release plan only refers to publicly available information, which is also why no document numbers have been included. Moreover, the SRD, User Guide, and TRR and DDR presentations are all listed here but do not have any tickets associated with them for the following reasons:
+
+* **SRD**: as of right now, the only change needed will be performed by the MGSS Cybersecurity Engineer, not by the BSL development team
+* **TRR and DDR presentations**: the presentation wiki pages are created and managed entirely by the BSL CogE (Task Manager) who deemed it unnecessary to track this effort via ticket
+* **User Guide**: as of right now, the only change needed is updating the version references throughout the document
 
 ## Other
 
