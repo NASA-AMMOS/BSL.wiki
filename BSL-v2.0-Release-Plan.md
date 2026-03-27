@@ -36,10 +36,28 @@ None.
 
 # Dependencies 
 
-The following ticket is our only dependency; it is dependent on QCBOR, which doesn't affect the v1.1 release but will affect the v2.0 release:
-* [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) v2.0
+The BSL strives to avoid excessive reliance on third-party libraries and a long software supply chain. A few third-party libraries are required, however, to provide dynamic data structures for this C codebase, a unit-test driver, a CODEC for CBOR-encoded Bundle blocks, and implementations of cryptographic algorithms. These third-party open-source libraries respectively are m*lib, Unity, QCBOR, and OpenSSL. The following table lists *all* BSL dependencies, as well as the associated version, and any relevant licensing information.
 
-Note that Unity and mlib are also dependencies in this repository; however, Unity is a dependency for unit test fixtures (as discussed in the BSL Product Guide), not BSL proper, and neither Unity nor mlib have a change this release which would be a release dependency. 
+| Dependency | Version | License | Purpose
+|--|--|--|--
+| QCBOR | ? | Open source | build dependency, a CODEC for CBOR-encoded Bundle blocks(required)
+| m*lib | ? | Open source | build dependency for heap-allocated data containers (required)
+| Unity | ? | Open source | build dependency for unit test fixtures (required)
+| OpenSSL | ? | Open source | build dependency for cryptographic functions (required)
+| Jansson | ? | Open source | build dependency (required)
+| cmake | ? | Open source | build dependency (required)
+| ninja-build | ? | Open source | build dependency (required)
+| ruby | ? | Open source | build dependency (required)
+| valgrind | ? | Open Source | build dependency (required)
+| doxygen | ? | Open source | generating documentation (optional)
+| graphviz | ? | Open source | generating documentation (optional)
+| plantuml | ? | Open source | generating documentation (optional)
+| bibtex | ? | Open source | generating documentation (optional)
+| asciidoctor | ? | Open source | generating documentation (optional)
+
+The following ticket is our only change involving a dependency, and it doesn't affect the v1.1 release but will affect the v2.0 release:
+
+* [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) v2.0
 
 # Release Activities
 
@@ -127,20 +145,17 @@ Specific issues with `documentation` label (and `documentation` label only):
 | Ticket | Customer | Security-related | Release |
 |--|--|--|--|
 | [#136 Product Guide Updates](../issues/136) |  | no | v1.1
+| [#146 Update SRD](../issues/146) |  | no | v2.0
+| [#147 Update User Guide](../issues/147) |  | no | v2.0
 
-Total: 1
+Total: 3
 
 Other documents:
-* Software Requirements Document (SRD) 
-* TRR Presentation & DDR Presentation
-* Product Guide 
-* User Guide 
+* TRR presentation
+* DDR presentation
 
-There are additional BSL documents that will be updated this release cycle that are not found in the publicly available [bsl-docs](https://github.com/NASA-AMMOS/BSL-docs) repository, so they are not listed here. This release plan only refers to publicly available information, which is also why no document numbers have been included. Moreover, the SRD, User Guide, and TRR and DDR presentations are all listed here but do not have any tickets associated with them for the following reasons:
 
-* **SRD**: as of right now, the only change needed will be performed by the MGSS Cybersecurity Engineer, not by the BSL development team
-* **TRR and DDR presentations**: the presentation wiki pages are created and managed entirely by the BSL CogE (Task Manager) who deemed it unnecessary to track this effort via ticket
-* **User Guide**: as of right now, the only change needed is updating the version references throughout the document
+There are additional BSL documents that will be updated this release cycle that are not found in the publicly available [bsl-docs](https://github.com/NASA-AMMOS/BSL-docs) repository, so they are not listed here. This release plan only refers to publicly available information, which is also why no document numbers have been included. Note that no tickets were created to track the effort of making new TRR and DDR presentations, as it was determined to be unnecessary.
 
 ## Other
 
@@ -154,7 +169,7 @@ None.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 1 | 0
+| First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
