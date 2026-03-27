@@ -40,20 +40,21 @@ The BSL strives to avoid excessive reliance on third-party libraries and a long 
 
 | Dependency | Version | License | Purpose
 |--|--|--|--
-| QCBOR | ? | Open source | build dependency, a CODEC for CBOR-encoded Bundle blocks(required)
-| m*lib | ? | Open source | build dependency for heap-allocated data containers (required)
-| Unity | ? | Open source | build dependency for unit test fixtures (required)
-| OpenSSL | ? | Open source | build dependency for cryptographic functions (required)
-| Jansson | ? | Open source | build dependency (required)
-| cmake | ? | Open source | build dependency (required)
-| ninja-build | ? | Open source | build dependency (required)
-| ruby | ? | Open source | build dependency (required)
-| valgrind | ? | Open Source | build dependency (required)
-| doxygen | ? | Open source | generating documentation (optional)
-| graphviz | ? | Open source | generating documentation (optional)
-| plantuml | ? | Open source | generating documentation (optional)
-| bibtex | ? | Open source | generating documentation (optional)
-| asciidoctor | ? | Open source | generating documentation (optional)
+| QCBOR | 1.5.3 | Open source | build dependency, a CODEC for CBOR-encoded Bundle blocks(required)
+| m*lib | 0.7.4 | Open source | build dependency for heap-allocated data containers (required)
+| Unity | 2.6.1 | Open source | build dependency for unit test fixtures (required)
+| OpenSSL | 3.5.5 | Open source | build dependency for cryptographic functions (required)
+| Jansson | 2.14 | Open source | build dependency (required)
+| cmake | 3.31.8 | Open source | build dependency (required)
+| ninja-build | 1.10.2 | Open source | build dependency (required)
+| ruby | 4.0.2 | Open source | build dependency (required)
+| gcc | 11.5.0 | Open source | build dependency (required)
+| valgrind | 3.26.0 | Open Source | build dependency (required)
+| doxygen | 1.16.1 | Open source | generating documentation (optional)
+| graphviz | 15.1.4 | Open source | generating documentation (optional)
+| plantuml | 1.2026.2 | Open source | generating documentation (optional)
+| bibtex | 0.99e | Open source | generating documentation (optional)
+| asciidoctor | 2.0.26 | Open source | generating documentation (optional)
 
 The following ticket is our only change involving a dependency, and it doesn't affect the v1.1 release but will affect the v2.0 release:
 
