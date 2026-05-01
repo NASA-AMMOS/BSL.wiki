@@ -21,3 +21,12 @@ Release steps:
 3. Specify the release title "BSL vX.Y.Z", generate release notes for the changelog, set it as the latest release, then publish
 4. Close the associated milestone after the release, verifying that there are no open issues or PRs
 5. Re-run the RPM-building job in the main branch [Packages workflow](https://github.com/NASA-AMMOS/BSL/actions/workflows/packages.yaml?query=branch%3Amain) to produce packages with the new version tag.
+
+Documentation updates for major or minor version releases:
+
+1. Update the titles of Product Guide and User Guide to reflect new version
+1. Update the Section 1.1 "Identification" table for both guides to reflect new version
+1. Update the Section 1.4 cross-references to other BSL docs for their new title
+1. Add a new `release` item and, if necessary, update the copyright year in the following files:
+   * [`product-guide/docinfo.xml.in`](https://github.com/NASA-AMMOS/BSL-docs/blob/main/product-guide/docinfo.xml.in)
+   * [`user-guide/docinfo.xml.in`](https://github.com/NASA-AMMOS/BSL-docs/blob/main/user-guide/docinfo.xml.in)
