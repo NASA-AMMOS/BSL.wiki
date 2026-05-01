@@ -17,7 +17,7 @@ Pre-release steps:
 Release steps:
 
 1. On the repo's main page, click on "Releases" in the right side bar
-2. Go to Draft a new release, then under "select a tag", make a new version tag (e.g. "v2.0.1") targeting the correct (main) branch
-3. Specify the release title, generate release notes for the changelog, set it as the latest release, then publish
+2. Go to Draft a new release, then under "select a tag", make a new version tag (e.g. "vX.Y.Z") targeting the correct (main) branch
+3. Specify the release title "BSL vX.Y.Z", generate release notes for the changelog, set it as the latest release, then publish
 4. Close the associated milestone after the release, verifying that there are no open issues or PRs
 5. Re-run the RPM-building job in the main branch [Packages workflow](https://github.com/NASA-AMMOS/BSL/actions/workflows/packages.yaml?query=branch%3Amain) to produce packages with the new version tag.
