@@ -10,8 +10,14 @@ Pre-release steps:
    ```sh
    ./build.sh apply-license
    ```
-   and if necessary commit the updates to the main branch.
-1. Update the RPM `bsl.spec` for the new [version number](https://github.com/NASA-AMMOS/BSL/blob/main/bsl.spec#L4) and [changelog entry](https://github.com/NASA-AMMOS/BSL/blob/main/bsl.spec#L153)
+   and if necessary commit and push the updates to the main branch.
+1. Update the RPM packaging configuration for the new release:
+   1. Update the RPM `bsl.spec` for the new [version number](https://github.com/NASA-AMMOS/BSL/blob/main/bsl.spec#L4) and "Release: 1".
+   1. Update the changelog and the tito latest version by running the following and then editing the changelog entry.
+      ```sh
+      tito tag --keep-version
+      ```
+   1. Commit and push the updates to the main branch.
 1. Verify that all issues and PRs targeting the associated milestone are completed or closed.
 
 Release steps:
