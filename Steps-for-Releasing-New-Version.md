@@ -11,19 +11,18 @@ Pre-release steps:
    ./build.sh apply-license
    ```
    and if necessary commit and push the updates to the main branch.
-1. Update the RPM packaging configuration for the new release:
-   1. Update the RPM `bsl.spec` for the new [version number](https://github.com/NASA-AMMOS/BSL/blob/main/bsl.spec#L4) and "Release: 1".
-   1. Update the changelog and the tito latest version by running the following and then editing the changelog entry.
-      ```sh
-      tito tag --keep-version
-      ```
-   1. Commit and push the updates to the main branch.
 1. Verify that all issues and PRs targeting the associated milestone are completed or closed.
 
-Release steps:
+Release steps for a new version (_e.g._, X.Y.Z):
 
+1. From a clone of the repo:
+   1. Update the RPM packaging and latest tag for the new release by running the following and then editing the changelog entry.
+      ```sh
+      tito tag --use-version=X.Y.Z
+      ```
+   1. Commit and push the updates to the main branch.
 1. On the repo's main page, click on "Releases" in the right side bar
-2. Go to Draft a new release, then under "select a tag", make a new version tag (e.g. "vX.Y.Z") targeting the correct (main) branch
+2. Go to Draft a new release, then under "select a tag", select the version tag (e.g. "vX.Y.Z") for this release
 3. Specify the release title "BSL vX.Y.Z", generate release notes for the changelog, set it as the latest release, then publish
 4. Close the associated milestone after the release, verifying that there are no open issues or PRs
 5. Re-run the RPM-building job in the main branch [Packages workflow](https://github.com/NASA-AMMOS/BSL/actions/workflows/packages.yaml?query=branch%3Amain) to produce packages with the new version tag.
