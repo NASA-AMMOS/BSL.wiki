@@ -116,25 +116,26 @@ Specific issues with `bug` label and the Test Case ID that will be used to verif
 
 | Ticket | Test Case ID | Security Related
 |--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](../issues/123) | ? | no | 
-| [#133 Support memory management through callbacks](../issues/133) | ? | no | 
-| [#134 Add ifndef checks to CHK* #defines](../issues/134) | ? | no | 
-| [#151 Fix BCB verifier role](../issues/151) | ? | no |
+| [#123 Move log writer thread into host/Mock BPA](../issues/123) | customer required | no | 
+| [#133 Support memory management through callbacks](../issues/133) | customer required | no | 
+| [#134 Add ifndef checks to CHK* #defines](../issues/134) | customer required | no | 
+| [#151 Fix BCB verifier role](../issues/151) | BSL_31 (BPA Security Verifier) | no |
+
+The RLIs marked with "customer required" are a customer need and therefore not marked by a requirement or formal test case. However, these RLIs are still vital to the release. 
 
 ## 5. Improvements
 
-Specific issues with `enhancement` label. The requirement column indicates the requirement that the improvement item improves upon. 
+Specific issues with `enhancement` label. The requirement column indicates the requirement that the improvement item improves upon. Note that these are not covered by a test case or specific requirement because they are not external; however, they are covered by a regression test. In that case, the requirement associated with each RLI is a general requirement from the RTM.  
 
 | Ticket | Test Case ID | Requirement
 |--|--|--|
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | 
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | 
-| [#71 Clean up / Remove "ResponseSet"](../issues/71) |  | 
-| [#76 Create Init functions for structs in unit tests](../issues/76) |  | 
-| [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) |  | 
-| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) |  | 
-| [#110 Better managing of keys in Crypto Library key registry](../issues/110) |  | 
-| [#135 Add option for integration into ION](../issues/135) | | 
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) | BSL_65, BSL_35 | BSL-ERR-2-1
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) | BSL_35 | BSL-ERR-2-1
+| [#76 Create Init functions for structs in unit tests](../issues/76) | BSL_69 | BSL-SVC-1-0
+| [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0
+| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0
+| [#110 Better managing of keys in Crypto Library key registry](../issues/110) | BSL_53 (Identify Private Key) | BSL-CIN-1-0
+| [#135 Add option for integration into ION](../issues/135) | BSL_86 | BSL-ADP-3-0
 
 ## 6. Sustainment
 
@@ -142,12 +143,12 @@ Specific issues with `sustainment` label:
 
 | Ticket | Test Case ID
 |--|--|
-| [#24 Remove block count limit in mock BPA](../issues/24) |  
-| [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  
-| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  
+| [#24 Remove block count limit in mock BPA](../issues/24) |  ?
+| [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  ?
+| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  ?
 | [#122 Better handling of Valgrind false-positive](../issues/122) |  N/A
-| [#125 RPM packaging discrepancies](../issues/125) |  
-| [#130 Move test keys out of source tree](../issues/130) |  
+| [#125 RPM packaging discrepancies](../issues/125) |  ?
+| [#130 Move test keys out of source tree](../issues/130) |  ?
 | [#152 BCB source should set sec block number in sec oper (backend sec ctx)](../issues/152) | ? 
 | [#153 Update MockBPA tests to send to overlayer socket; update test policy in appin loc](../issues/153) | ? 
 | [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) | ? 
