@@ -10,7 +10,7 @@
 
 ## 1. Overview
 
-This page serves as a fulfillment of the Verification Matrix requirement for the incremental release of BPSec Library (BSL) v1.1. The goal is to verify all Release Line Items (RLIs) present in the BSL v1.1 Release Plan (and any additional RLIs that will be mentioned at TRR), meaning all changes in this version are being tested. Regression testing of requirements is included to show that such changes did not break the existing code base. The tables present in this page will be included in the BSL Test Plan for the standard release (v2.0) happening later this year. 
+This page serves as a fulfillment of the Verification Matrix requirement for the incremental release of BPSec Library (BSL) version 1.1. The goal is to verify all Release Line Items (RLIs) present in the BSL v1.1 Release Plan (and any additional RLIs that will be mentioned at TRR), meaning all changes in this version are being tested. Regression testing of requirements is included to show that such changes did not break the existing code base. The tables present in this page will be included in the BSL Test Plan for the standard release (v2.0) happening later this year. 
 
 ## 2. Requirements Traceability Matrix (RTM) 
 
@@ -125,17 +125,17 @@ The RLIs marked with "customer required" are a customer need and therefore not m
 
 ## 5. Improvements
 
-Specific issues with `enhancement` label. The requirement column indicates the requirement that the improvement item improves upon. Note that these are not covered by a test case or specific requirement because they are not external; however, they are covered by a regression test. In that case, the requirement associated with each RLI is a general requirement from the RTM.  
+Specific issues with `enhancement` label. The requirement column indicates the requirement that the improvement item improves upon. Note that these are technically not covered by a test case or specific requirement because they are not external; however, they are covered by a regression test. In that case, the requirement associated with each RLI is a general requirement from the RTM.  
 
 | Ticket | Test Case ID | Requirement
 |--|--|--|
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) | BSL_65, BSL_35 | BSL-ERR-2-1
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) | BSL_35 | BSL-ERR-2-1
-| [#76 Create Init functions for structs in unit tests](../issues/76) | BSL_69 | BSL-SVC-1-0
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) | BSL_65 (Logging Levels), BSL_35 (Configurable Logging System) | BSL-ERR-2-1
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) | BSL_35 (Configurable Logging System) | BSL-ERR-2-1
+| [#76 Create Init functions for structs in unit tests](../issues/76) | BSL_69 (Policy At Current Node) | BSL-SVC-1-0
 | [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0
 | [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0
 | [#110 Better managing of keys in Crypto Library key registry](../issues/110) | BSL_53 (Identify Private Key) | BSL-CIN-1-0
-| [#135 Add option for integration into ION](../issues/135) | BSL_86 | BSL-ADP-3-0
+| [#135 Add option for integration into ION](../issues/135) | BSL_86 (Use Abstraction Layer) | BSL-ADP-3-0
 
 ## 6. Sustainment
 
@@ -157,4 +157,57 @@ Note that #122 does not have an associated Test Case ID because it is a "closed 
 
 ## 7. Regression Testing
 
-Note that there is no explicit relationship between every unit test function or mock BPA test function and a formal test case. Thus, the whole set of unit test and mock BPA test could be considered regression tests, as they all must pass for a Pull Request to be accepted and merged into the codebase. This means most formal test cases reference some in-source test function, but not all test functions are mandated by a formal test case or requirement. 
+There is no explicit relationship between every unit test function or mock BPA test function and a formal test case. Thus, the whole set of unit test and mock BPA test can be considered regression tests, as they all must pass for a change to be accepted and merged into the codebase. This means most formal test cases reference some in-source test function, but not all test functions are mandated by a formal test case or requirement. The following list is therefore all the Test Cases from the Test Specification that are a unit test or mock BPA test:
+
+* BSL_2 (Deterministic Processing 
+* BSL_3 (Security Block Inclusion)
+* BSL_5 (Adding Block To Bundle)
+* BSL_7 (Removing Security Operations)
+* BSL_9 (Inform BPA)
+* BSL_10 (Reading Non Security Block)
+* BSL_11 (Updating Block Contents)
+* BSL_12 (Encode BTSD)
+* BSL_13 (Decode BTSD)
+* BSL_14 (Node Security Role)
+* BSL_17 (BPA Deleting Block)
+* BSL_19 (BPA Deleting Bundle)
+* BSL_20 (Bundle Status Report)
+* BSL_22 (Success Cryptographic Function)
+* BSL_23 (RFC Compliant Cryptographs)
+* BSL_24 (Security Block Result Fields)
+* BSL_26 (Retrieving Key Parameters)
+* BSL_27 (Supporting Security Contents)
+* BSL_28 (Supporting BCB AES GCM)
+* BSL_29 (Supporting BIB HMAC SHA)
+* BSL_31 (BPA Security Verifier)
+* BSL_32 (Security Block Node)
+* BSL_33 (Reason Code 8)
+* BSL_36 (Abort Procedures)
+* BSL_37 (Interface Failure)
+* BSL_38 (Processing Error)
+* BSL_40 (Query BPA Items)
+* BSL_41 (Query BPA Processing Activities)
+* BSL_42 (Remove BPA Bundle)
+* BSL_43 (Query Existing Block Types)
+* BSL_44 (Query Block Numbers)
+* BSL_45 (Request BPA Block Contents)
+* BSL_47 (Add New BPA Blocks)
+* BSL_48 (Remove BPA Blocks)
+* BSL_49 (Modify Block Specific Data)
+* BSL_51 (Encoding Complex Structures)
+* BSL_52 (Decoding Complex Structures)
+* BSL_53 (Identify Private Key)
+* BSL_56 (Crypto Updating Statistics)
+* BSL_58 (Policy For Local BPA)
+* BSL_59 (Policy Determining Security Roles)
+* BSL_60 (Policy Determining Security Operations)
+* BSL_61 (Query Security Context)
+* BSL_62 (Query Policy Parameters)
+* BSL_63 (Specific Processing Activities)
+* BSL_64 (Telemetry Host Query Metrics)
+* BSL_66 (Log Entries With Metadata)
+* BSL_69 (Policy At Current Node)
+* BSL_70 (Validating Policy Statements)
+* BSL_71 (Coordinate Functions)
+* BSL_72 (Processing Actions From Failure)
+* 
