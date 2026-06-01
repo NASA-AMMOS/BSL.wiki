@@ -139,25 +139,30 @@ Specific issues with `enhancement` label. The requirement column indicates the r
 
 ## 6. Sustainment
 
-Specific issues with `sustainment` label:
+Specific issues with `sustainment` label. Note that because these are sustainment tickets, many do not have a direct test case associated with them (see notes below).
 
 | Ticket | Test Case ID
 |--|--|
-| [#24 Remove block count limit in mock BPA](../issues/24) |  ?
-| [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  ?
-| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  ?
+| [#24 Remove block count limit in mock BPA](../issues/24) |  N/A
+| [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  N/A
+| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  BSL_61 (Query Security Context)
 | [#122 Better handling of Valgrind false-positive](../issues/122) |  N/A
-| [#125 RPM packaging discrepancies](../issues/125) |  ?
-| [#130 Move test keys out of source tree](../issues/130) |  ?
-| [#152 BCB source should set sec block number in sec oper (backend sec ctx)](../issues/152) | ? 
-| [#153 Update MockBPA tests to send to overlayer socket; update test policy in appin loc](../issues/153) | ? 
-| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) | ? 
+| [#125 RPM packaging discrepancies](../issues/125) |  N/A
+| [#130 Move test keys out of source tree](../issues/130) |  All Mock BPA tests 
+| [#152 BCB source should set sec block number in sec oper (backend sec ctx)](../issues/152) | BSL_28 (Supporting BCB AES GCM)
+| [#153 Update MockBPA tests to send to overlayer socket; update test policy in appin loc](../issues/153) | customer required 
+| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) | BSL_74 (Parameterization Via Configuration)
 
-Note that #122 does not have an associated Test Case ID because it is a "closed as not planned" RLI, i.e., determined to no longer be an issue.
+* #24 involved a change in the Mock BPA to remove an upper limit on blocks allowed in a single bundle, and while the Mock BPA tests still pass, there is no direct test case exercising this
+* This is also true for #36, which involved a change in the Mock BPA to move block ordering outside of encoding function. 
+* #122 is a "closed as not planned" RLI, i.e., determined to no longer be an issue so no need to test 
+* #125 was for the switch to Tito for building the RPM package, so no direct test case
+* #130 involved moving test case encryption keys out of the `src` directory to the `mock-bpa-test` directory, so all Mock BPA tests exercise this change
+* 
 
 ## 7. Regression Testing
 
-There is no explicit relationship between every unit test function or mock BPA test function and a formal test case. Thus, the whole set of unit test and mock BPA test can be considered regression tests, as they all must pass for a change to be accepted and merged into the codebase. This means most formal test cases reference some in-source test function, but not all test functions are mandated by a formal test case or requirement. The following list is therefore all the Test Cases from the Test Specification that are a unit test or mock BPA test:
+There is no explicit relationship between every unit test function or Mock BPA test function and a formal test case. Thus, the whole set of unit test and Mock BPA test can be considered regression tests, as they all must pass for a change to be accepted and merged into the codebase. This means most formal test cases reference some in-source test function, but not all test functions are mandated by a formal test case or requirement. The following list is therefore all the Test Cases from the Test Specification that are a unit test or mock BPA test:
 
 * BSL_2 (Deterministic Processing 
 * BSL_3 (Security Block Inclusion)
@@ -210,4 +215,3 @@ There is no explicit relationship between every unit test function or mock BPA t
 * BSL_70 (Validating Policy Statements)
 * BSL_71 (Coordinate Functions)
 * BSL_72 (Processing Actions From Failure)
-* 
