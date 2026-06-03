@@ -113,14 +113,14 @@ No new requirements were implemented in this release (v1.1).
 
 ## 4. Defect Corrections
 
-Specific issues with `bug` label and the Test Case ID that will be used to verify the RLI.
+Specific issues with `bug` label and the Test Case ID that will be used to verify the RLI. Note that "Pass" for verification status implies all tests passed for that RLI.
 
-| Ticket | Test Case ID | Security Related
-|--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](../issues/123) | customer required | no | 
-| [#133 Support memory management through callbacks](../issues/133) | customer required | no | 
-| [#134 Add ifndef checks to CHK* #defines](../issues/134) | customer required | no | 
-| [#151 Fix BCB verifier role](../issues/151) | BSL_31 (BPA Security Verifier) | no |
+| Ticket | Test Case ID | Security Related | Verification Status
+|--|--|--|--|
+| [#123 Move log writer thread into host/Mock BPA](../issues/123) | customer required | no | Pass
+| [#133 Support memory management through callbacks](../issues/133) | customer required | no | Pass
+| [#134 Add ifndef checks to CHK* #defines](../issues/134) | customer required | no | Pass
+| [#151 Fix BCB verifier role](../issues/151) | BSL_31 (BPA Security Verifier) | no | Pass
 
 The RLIs marked with "customer required" are a customer need and therefore not marked by a requirement or formal test case. However, these RLIs are still vital to the release. 
 
@@ -128,32 +128,32 @@ The RLIs marked with "customer required" are a customer need and therefore not m
 
 Specific issues with `enhancement` label. The requirement column indicates the requirement that the improvement item improves upon. Note that these are technically not covered by a test case or specific requirement because they are not external; however, they are covered by a regression test. In that case, the requirement associated with each RLI is a general requirement from the RTM.  
 
-| Ticket | Test Case ID | Requirement
-|--|--|--|
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) | BSL_65 (Logging Levels), BSL_35 (Configurable Logging System) | BSL-ERR-2-1
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) | BSL_35 (Configurable Logging System) | BSL-ERR-2-1
-| [#76 Create Init functions for structs in unit tests](../issues/76) | BSL_69 (Policy At Current Node) | BSL-SVC-1-0
-| [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0
-| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0
-| [#110 Better managing of keys in Crypto Library key registry](../issues/110) | BSL_53 (Identify Private Key) | BSL-CIN-1-0
-| [#135 Add option for integration into ION](../issues/135) | BSL_86 (Use Abstraction Layer) | BSL-ADP-3-0
+| Ticket | Test Case ID | Requirement | Verification Status
+|--|--|--|--|
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) | BSL_65 (Logging Levels), BSL_35 (Configurable Logging System) | BSL-ERR-2-1 | Pass
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) | BSL_35 (Configurable Logging System) | BSL-ERR-2-1 | Pass
+| [#76 Create Init functions for structs in unit tests](../issues/76) | BSL_69 (Policy At Current Node) | BSL-SVC-1-0 | Pass
+| [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0 | Pass
+| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | BSL_74 (Parameterization Via Configuration) | BSL-CFG-2-0 | Pass
+| [#110 Better managing of keys in Crypto Library key registry](../issues/110) | BSL_53 (Identify Private Key) | BSL-CIN-1-0 | Pass
+| [#135 Add option for integration into ION](../issues/135) | BSL_86 (Use Abstraction Layer) | BSL-ADP-3-0 | Pass
 
 ## 6. Sustainment
 
 Specific issues with `sustainment` label. 
 
-| Ticket | Test Case ID
-|--|--|
-| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  BSL_61 (Query Security Context)
-| [#152 BCB source should set sec block number in sec oper (backend sec ctx)](../issues/152) | BSL_28 (Supporting BCB AES GCM)
-| [#153 Update MockBPA tests to send to overlayer socket; update test policy in appin loc](../issues/153) | customer required 
-| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) | BSL_74 (Parameterization Via Configuration)
+| Ticket | Test Case ID | Verification Status
+|--|--|--|
+| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  BSL_61 (Query Security Context) | Pass
+| [#152 BCB source should set sec block number in sec oper (backend sec ctx)](../issues/152) | BSL_28 (Supporting BCB AES GCM) | Pass
+| [#153 Update MockBPA tests to send to overlayer socket; update test policy in appin loc](../issues/153) | customer required | Pass
+| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) | BSL_74 (Parameterization Via Configuration) | Pass
 
 ## 7. Other
 
-Issues considered to be "development support", i.e., part of the Mock BPA and not BSL directly and therefore no associated test case (see ntoes below). These all have the `sustainment` label. 
+Issues considered to be "development support", i.e., part of the Mock BPA and not BSL directly and therefore no associated test case (see notes below). These all have the `sustainment` label. 
 
-| Ticket | Test Case ID
+| Ticket | Test Case ID 
 |--|--|
 | [#24 Remove block count limit in mock BPA](../issues/24) |  N/A
 | [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  N/A
