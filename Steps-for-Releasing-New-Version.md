@@ -21,6 +21,9 @@ Release steps for a new version (_e.g._, X.Y.Z):
       tito tag --use-version=X.Y.Z
       ```
    1. Commit and push the updates to the main branch.
+      ```sh
+      git push && git push --tags
+      ```
 1. On the repo's main page, click on "Releases" in the right side bar
 2. Go to Draft a new release, then under "select a tag", select the version tag (e.g. "vX.Y.Z") for this release
 3. Specify the release title "BSL vX.Y.Z", generate release notes for the changelog, set it as the latest release, then publish
