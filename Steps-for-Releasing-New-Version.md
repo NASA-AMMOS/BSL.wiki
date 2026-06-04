@@ -29,6 +29,7 @@ Release steps for a new version (_e.g._, X.Y.Z):
 3. Specify the release title "BSL vX.Y.Z", generate release notes for the changelog, set it as the latest release, then publish
 4. Close the associated milestone after the release, verifying that there are no open issues or PRs
 5. Re-run the RPM-building job in the main branch [Packages workflow](https://github.com/NASA-AMMOS/BSL/actions/workflows/packages.yaml?query=branch%3Amain) to produce packages with the new version tag.
+6. Update the main branch Sonar config [`sonar-project.properties`](https://github.com/NASA-AMMOS/BSL/blob/main/sonar-project.properties#L6) for the new version
 
 Documentation updates for major or minor version releases:
 
