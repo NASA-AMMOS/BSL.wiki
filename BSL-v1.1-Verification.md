@@ -121,6 +121,7 @@ Specific issues with `bug` label and the Test Case ID that will be used to verif
 | [#133 Support memory management through callbacks](../issues/133) | customer required | no | Pass
 | [#134 Add ifndef checks to CHK* #defines](../issues/134) | customer required | no | Pass
 | [#151 Fix BCB verifier role](../issues/151) | BSL_31 (BPA Security Verifier) | no | Pass
+| [#197 Fix finalize call in BCB decrypt](../issues/197) | BSL_28 (Supporting BCB AES GCM) | no | Pass
 
 The RLIs marked with "customer required" are a customer need and therefore not marked by a requirement or formal test case. However, these RLIs are still vital to the release. 
 
