@@ -18,7 +18,7 @@ Note that there will be an incremental release (v1.1) for the BSL in June 2026 a
 
 # Release Customers
 
-This will affect the APL COR (Common Overlay Router) project and the JPL ION project who both wish to use the v1.1 release of BSL.
+This will affect the APL COR (Common Overlay Router) project and the JPL ION project who both wish to use the v1.1 release of BSL. In terms of additional users, we also have the Unibo-BP project by the DTN research group (DEI/ARCES) at the University of Bologna. 
 
 # Controlling Documents
 
@@ -117,8 +117,9 @@ Specific issues with `bug` label:
 | [#123 Move log writer thread into host/Mock BPA](../issues/123) | ION | no | CRIT-2 | v1.1 
 | [#133 Support memory management through callbacks](../issues/133) | ION | no | CRIT-2 | v1.1 
 | [#134 Add ifndef checks to CHK* #defines](../issues/134) | ION | no | CRIT-2 | v1.1 
+| [#197 Fix finalize call in BCB decrypt](../issues/197) |  | no | CRIT-1 | v1.1 
 
-Total: 3 
+Total: 4 
 
 ## Sustaining Activities
 
@@ -171,6 +172,6 @@ None.
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
-| Second Approval |  |  |  |  |  |  |
+| Second Approval | 0 | 18 | 4 | 8 | 3 | 0 |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
