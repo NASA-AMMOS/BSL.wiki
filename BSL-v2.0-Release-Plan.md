@@ -1,3 +1,4 @@
+The associated milestones for these releases are 
 
 # Identification of Products
 
@@ -10,11 +11,11 @@
 This release includes the following categories of changes:
 
 * Updates to support integration of ION 4.2.0-a.1  
-* CRIT-2 bug fixes 
+* CRIT-3 bug fixes 
 * MockBPA test fixture updates for testing purposes 
 * Addition of the BPSec COSE context
 
-Note that there will be an incremental release (v1.1) for the BSL in June 2026 and a standard release (v2.0) in October 2026. 
+Note that there will be an incremental release (v1.1) for the BSL in June 2026 and a standard release (v2.0) in October 2026. There was also a release plan revision in June 2026 for v2.0 to de-scope certain RLIs and add in other RLIs, as per the guidelines described in the Process Deviations section below.
 
 # Release Customers
 
@@ -56,10 +57,6 @@ The BSL strives to avoid excessive reliance on third-party libraries and a long 
 | bibtex | 0.99e | Open source | generating documentation (optional)
 | asciidoctor | 2.0.26 | Open source | generating documentation (optional)
 
-The following ticket is our only change involving a dependency, and it doesn't affect the v1.1 release but will affect the v2.0 release:
-
-* [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) v2.0
-
 # Release Activities
 
 | Milestone | Scheduled Date
@@ -81,32 +78,26 @@ No specific issues.
 
 Specific issues with `enhancement` label:
 
-| Ticket | Customer | Security-related | Release
-|--|--|--|--|
-| [#33 Bind BPA HostDescriptors to a BSL Context](../issues/33) |  | no | v2.0
-| [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) |  | no | v2.0 
-| [#37 Many index-based walking of linked lists](../issues/37) |  | no | v2.0 
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | no | v1.1
-| [#49 Optimize SecOps to combine into single Sec Blocks when possible](../issues/49) |  | no | v2.0
-| [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](../issues/54) |  | no | v2.0
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | no | v1.1
-| [#66 Move function headers from Private.h to respective .h](../issues/66) |  | no | v2.0
-| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](../issues/68) |  | no | v2.0 
-| [#69 Separate notions of "Param" vs "Options"](../issues/69) |  | no | v2.0
-| [#71 Clean up / Remove "ResponseSet"](../issues/71) |  | no | v1.1
-| [#75 Clean up initializer lists in unit tests](../issues/75) |  | no | v2.0
-| [#76 Create Init functions for structs in unit tests](../issues/76) |  | no | v1.1
-| [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) |  | no | v1.1
-| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | ION | no | v1.1
-| [#110 Better managing of keys in Crypto Library key registry](../issues/110) |  | no | v1.1
-| [#132 Support for BPSec COSE context](../issues/132) |  | no | v2.0 
-| [#135 Add option for integration into ION](../issues/135) | ION | no | v1.1 
+| Ticket | Customer | Security-related | Release | Deviation
+|--|--|--|--|--|
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](https://github.com/NASA-AMMOS/BSL/issues/47) |  | no | v1.1
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](https://github.com/NASA-AMMOS/BSL/issues/61) |  | no | v1.1
+| [#69 Separate notions of "Param" vs "Options"](https://github.com/NASA-AMMOS/BSL/issues/69) |  | no | v2.0
+| [#71 Clean up / Remove "ResponseSet"](https://github.com/NASA-AMMOS/BSL/issues/71) |  | no | v2.0
+| [#75 Clean up initializer lists in unit tests](https://github.com/NASA-AMMOS/BSL/issues/75) |  | no | v2.0
+| [#76 Create Init functions for structs in unit tests](https://github.com/NASA-AMMOS/BSL/issues/76) |  | no | v1.1
+| [#81 BSLP_PolicyProvider_t Should have an Init/API](https://github.com/NASA-AMMOS/BSL/issues/81) |  | no | v1.1
+| [#109 Refactor JSON to only parse file(s) once in MockBPA](https://github.com/NASA-AMMOS/BSL/issues/109) | ION | no | v1.1
+| [#110 Better managing of keys in Crypto Library key registry](https://github.com/NASA-AMMOS/BSL/issues/110) |  | no | v1.1
+| [#132 Support for BPSec COSE context](https://github.com/NASA-AMMOS/BSL/issues/132) |  | no | v2.0 
+| [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1 
+| [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | new
 
-
-Total: 18 
+Total: 12
 * Total for v1.1: 8
-* Total for v2.0: 10
+* Total for v2.0: 4
 
+Note that if an RLI has "new" in the Deviation column, that indicates it was added during the release plan revision in June 2026. 
 
 ## Defect Repairs
 
@@ -114,10 +105,10 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Security-related | Criticality | Release
 |--|--|--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](../issues/123) | ION | no | CRIT-2 | v1.1 
-| [#133 Support memory management through callbacks](../issues/133) | ION | no | CRIT-2 | v1.1 
-| [#134 Add ifndef checks to CHK* #defines](../issues/134) | ION | no | CRIT-2 | v1.1 
-| [#197 Fix finalize call in BCB decrypt](../issues/197) |  | no | CRIT-1 | v1.1 
+| [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-2 | v1.1 
+| [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-2 | v1.1 
+| [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-2 | v1.1 
+| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | no | CRIT-1 | v1.1 
 
 Total: 4 
 
@@ -125,20 +116,21 @@ Total: 4
 
 Specific issues with `sustainment` label:
 
-| Ticket | Customer | Security-related | Release
-|--|--|--|--|
-| [#24 Remove block count limit in mock BPA](../issues/24) |  | no | v1.1
-| [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  | no | v1.1
-| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  | no | v1.1
-| [#87 The BSL decodes the ASB multiple times for the same security block](../issues/87) |  | no | v2.0
-| [#122 Better handling of Valgrind false-positive](../issues/122) |  | no | v1.1 
-| [#125 RPM packaging discrepancies](../issues/125) |  | no | v1.1
-| [#126 Improve format consistency](../issues/126) |  | no | v2.0
-| [#130 Move test keys out of source tree](../issues/130) |  | no | v1.1
+| Ticket | Customer | Security-related | Release | Deviation |
+|--|--|--|--|--|
+| [#24 Remove block count limit in mock BPA](https://github.com/NASA-AMMOS/BSL/issues/24) |  | no | v1.1
+| [#36 bsl_mock_encode_bundle() should not be sorting blocks](https://github.com/NASA-AMMOS/BSL/issues/36) |  | no | v1.1
+| [#67 SHA Variant should be uint64_t, not size_t](https://github.com/NASA-AMMOS/BSL/issues/67) |  | no | v1.1
+| [#122 Better handling of Valgrind false-positive](https://github.com/NASA-AMMOS/BSL/issues/122) |  | no | v1.1 
+| [#125 RPM packaging discrepancies](https://github.com/NASA-AMMOS/BSL/issues/125) |  | no | v1.1
+| [#126 Improve format consistency](https://github.com/NASA-AMMOS/BSL/issues/126) |  | no | v2.0
+| [#130 Move test keys out of source tree](https://github.com/NASA-AMMOS/BSL/issues/130) |  | no | v1.1
+| [#176 Tidying and Housekeeping of CryptoInterface.h](https://github.com/NASA-AMMOS/BSL/issues/176) |  | no | v2.0 | new
+| [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0 | new
 
-Total: 8
+Total: 9
 * Total for v1.1: 6
-* Total for v2.0: 2
+* Total for v2.0: 3
 
 ## Documentation
 
@@ -146,16 +138,15 @@ Specific issues with `documentation` label (and `documentation` label only):
 
 | Ticket | Customer | Security-related | Release |
 |--|--|--|--|
-| [#136 Product Guide Updates](../issues/136) |  | no | v1.1
-| [#146 Update SRD](../issues/146) |  | no | v2.0
-| [#147 Update User Guide](../issues/147) |  | no | v2.0
+| [#136 Product Guide Updates](https://github.com/NASA-AMMOS/BSL/issues/136) |  | no | v1.1
+| [#146 Update SRD](https://github.com/NASA-AMMOS/BSL/issues/146) |  | no | v2.0
+| [#147 Update User Guide](https://github.com/NASA-AMMOS/BSL/issues/147) |  | no | v2.0
 
 Total: 3
 
 Other documents:
 * TRR presentation
 * DDR presentation
-
 
 There are additional BSL documents that will be updated this release cycle that are not found in the publicly available [bsl-docs](https://github.com/NASA-AMMOS/BSL-docs) repository, so they are not listed here. This release plan only refers to publicly available information, which is also why no document numbers have been included. Note that no tickets were created to track the effort of making new TRR and DDR presentations, as it was determined to be unnecessary.
 
@@ -165,13 +156,28 @@ None.
 
 ## Deviations
 
-None. 
+The following RLIs were de-scoped as of June 2026:
+
+| Ticket | Customer | Security-related | (Intended) Release | Type |
+|--|--|--|--|--|
+| [#33 Bind BPA HostDescriptors to a BSL Context](https://github.com/NASA-AMMOS/BSL/issues/33) |  | no | v2.0 | enhancement |
+| [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](https://github.com/NASA-AMMOS/BSL/issues/35) |  | no | v2.0 | enhancement |
+| [#37 Many index-based walking of linked lists](https://github.com/NASA-AMMOS/BSL/issues/37) |  | no | v2.0 | enhancement|
+| [#49 Optimize SecOps to combine into single Sec Blocks when possible](https://github.com/NASA-AMMOS/BSL/issues/49) |  | no | v2.0 | enhancement |
+| [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](https://github.com/NASA-AMMOS/BSL/issues/54) |  | no | v2.0 | enhancement |
+| [#66 Move function headers from Private.h to respective .h](https://github.com/NASA-AMMOS/BSL/issues/66) |  | no | v2.0 | enhancement |
+| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0 | enhancement |
+| [#87 The BSL decodes the ASB multiple times for the same security block](https://github.com/NASA-AMMOS/BSL/issues/87) |  | no | v2.0 | sustainment |
+
+Total: 
+
+Aside from #37 which was closed as OBE/Not Planned, these RLIs were determined to be unnecessary for either release, and none were needed by any customer or user.
 
 # Release Plan Revision
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
-| Second Approval | 0 | 18 | 4 | 8 | 3 | 0 |
+| Second Approval | 0 | ? | 4 | 7 | 3 | 0 |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
