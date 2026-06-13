@@ -1,4 +1,4 @@
-The associated milestones for these releases are 
+The associated repository milestones are [BSL v1.1.1](https://github.com/NASA-AMMOS/BSL/milestone/5) and [BSL v2.0.0](https://github.com/NASA-AMMOS/BSL/milestone/4).
 
 # Identification of Products
 
@@ -11,7 +11,7 @@ The associated milestones for these releases are
 This release includes the following categories of changes:
 
 * Updates to support integration of ION 4.2.0-a.1  
-* CRIT-3 bug fixes 
+* CRIT-2? and CRIT-3 bug fixes 
 * MockBPA test fixture updates for testing purposes 
 * Addition of the BPSec COSE context
 
@@ -92,10 +92,11 @@ Specific issues with `enhancement` label:
 | [#132 Support for BPSec COSE context](https://github.com/NASA-AMMOS/BSL/issues/132) |  | no | v2.0 
 | [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1 
 | [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | new
+| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0 | new
 
-Total: 12
+Total: 13
 * Total for v1.1: 8
-* Total for v2.0: 4
+* Total for v2.0: 5
 
 Note that if an RLI has "new" in the Deviation column, that indicates it was added during the release plan revision in June 2026. 
 
@@ -105,10 +106,10 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Security-related | Criticality | Release
 |--|--|--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-2 | v1.1 
-| [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-2 | v1.1 
-| [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-2 | v1.1 
-| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | no | CRIT-1 | v1.1 
+| [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-3 | v1.1 
+| [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-3 | v1.1 
+| [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-3 | v1.1 
+| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | CRIT-1 | v1.1 
 
 Total: 4 
 
@@ -121,15 +122,14 @@ Specific issues with `sustainment` label:
 | [#24 Remove block count limit in mock BPA](https://github.com/NASA-AMMOS/BSL/issues/24) |  | no | v1.1
 | [#36 bsl_mock_encode_bundle() should not be sorting blocks](https://github.com/NASA-AMMOS/BSL/issues/36) |  | no | v1.1
 | [#67 SHA Variant should be uint64_t, not size_t](https://github.com/NASA-AMMOS/BSL/issues/67) |  | no | v1.1
-| [#122 Better handling of Valgrind false-positive](https://github.com/NASA-AMMOS/BSL/issues/122) |  | no | v1.1 
 | [#125 RPM packaging discrepancies](https://github.com/NASA-AMMOS/BSL/issues/125) |  | no | v1.1
 | [#126 Improve format consistency](https://github.com/NASA-AMMOS/BSL/issues/126) |  | no | v2.0
 | [#130 Move test keys out of source tree](https://github.com/NASA-AMMOS/BSL/issues/130) |  | no | v1.1
 | [#176 Tidying and Housekeeping of CryptoInterface.h](https://github.com/NASA-AMMOS/BSL/issues/176) |  | no | v2.0 | new
 | [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0 | new
 
-Total: 9
-* Total for v1.1: 6
+Total: 8
+* Total for v1.1: 5
 * Total for v2.0: 3
 
 ## Documentation
@@ -168,16 +168,17 @@ The following RLIs were de-scoped as of June 2026:
 | [#66 Move function headers from Private.h to respective .h](https://github.com/NASA-AMMOS/BSL/issues/66) |  | no | v2.0 | enhancement |
 | [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0 | enhancement |
 | [#87 The BSL decodes the ASB multiple times for the same security block](https://github.com/NASA-AMMOS/BSL/issues/87) |  | no | v2.0 | sustainment |
+| [#122 Better handling of Valgrind false-positive](https://github.com/NASA-AMMOS/BSL/issues/122) |  | no | v1.1 | sustainment
 
-Total: 
+Total: 9
 
-Aside from #37 which was closed as OBE/Not Planned, these RLIs were determined to be unnecessary for either release, and none were needed by any customer or user.
+Aside from #37 and #122 which were closed as OBE/Not Planned, these RLIs were determined to be unnecessary for either release, and none were needed by any customer or user.
 
 # Release Plan Revision
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
-| Second Approval | 0 | ? | 4 | 7 | 3 | 0 |
+| Second Approval | 0 | 13 | 4 | 8 | 3 | 0 |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
