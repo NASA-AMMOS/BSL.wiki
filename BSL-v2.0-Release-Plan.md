@@ -179,6 +179,23 @@ Total: 9
 
 Aside from #37 and #122 which were closed as OBE/Not Planned, these RLIs were determined to be unnecessary for either release, and none were needed by any customer or user.
 
+Likewise, the following table contains the RLIs that were **added** to the revised RP but not in the original, approved RP (i.e., any RLI marked as "new" in Deviation column of the previous tables):
+
+| Ticket | Customer | Security-related | Release | Type |
+|--|--|--|--|--|
+| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | v1.1 | bug (CRIT-1) |
+| [#152 BCB source should set sec block number in sec oper](https://github.com/NASA-AMMOS/BSL/issues/152) |  | no | v1.1 | sustainment
+| [#153 Update MockBPA tests to send to overlayer socket; update test policy to appin loc](https://github.com/NASA-AMMOS/BSL/issues/153) |  | no | v1.1 | sustainment 
+| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](https://github.com/NASA-AMMOS/BSL/issues/164) |  | no | v1.1 | sustainment 
+| [#176 Tidying and Housekeeping of CryptoInterface.h](https://github.com/NASA-AMMOS/BSL/issues/176) |  | no | v2.0 | sustainment
+| [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0 | sustainment
+| [#181 Consider if block should be created by inspect function or backend security context](https://github.com/NASA-AMMOS/BSL/issues/181) |  | no | v2.0 | sustainment
+| [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | enhancement
+| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | v1.1 | bug (CRIT-1)
+| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0 | enhancement
+
+Total: 10
+
 # Release Plan Revision
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
