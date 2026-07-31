@@ -11,7 +11,7 @@ The associated repository milestones are [BSL v1.1.1](https://github.com/NASA-AM
 This release includes the following categories of changes:
 
 * Updates to support integration of ION 4.2.0-a.1  
-* CRIT-1 and CRIT-3 bug fixes 
+* CRIT-2 and CRIT-3 bug fixes 
 * MockBPA test fixture updates for testing purposes 
 * Addition of the BPSec COSE context
 
@@ -109,8 +109,8 @@ Specific issues with `bug` label:
 | [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-3 | v1.1 | 
 | [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-3 | v1.1 |
 | [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-3 | v1.1 |
-| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | CRIT-1 | v1.1 | new
-| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | CRIT-1 | v1.1 | new
+| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | CRIT-2 | v1.1 | new
+| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | CRIT-2 | v1.1 | new
 
 Total: 5
 
@@ -183,7 +183,7 @@ Likewise, the following table contains the RLIs that were **added** to the revis
 
 | Ticket | Customer | Security-related | Release | Type |
 |--|--|--|--|--|
-| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | v1.1 | bug (CRIT-1) |
+| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | v1.1 | bug (CRIT-2) |
 | [#152 BCB source should set sec block number in sec oper](https://github.com/NASA-AMMOS/BSL/issues/152) |  | no | v1.1 | sustainment
 | [#153 Update MockBPA tests to send to overlayer socket; update test policy to appin loc](https://github.com/NASA-AMMOS/BSL/issues/153) |  | no | v1.1 | sustainment 
 | [#164 Move JSON policy parsing out of Mock BPA to Sample PP](https://github.com/NASA-AMMOS/BSL/issues/164) |  | no | v1.1 | sustainment 
@@ -191,7 +191,7 @@ Likewise, the following table contains the RLIs that were **added** to the revis
 | [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0 | sustainment
 | [#181 Consider if block should be created by inspect function or backend security context](https://github.com/NASA-AMMOS/BSL/issues/181) |  | no | v2.0 | sustainment
 | [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | enhancement
-| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | v1.1 | bug (CRIT-1)
+| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | v1.1 | bug (CRIT-2)
 | [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0 | enhancement
 
 Total: 10
