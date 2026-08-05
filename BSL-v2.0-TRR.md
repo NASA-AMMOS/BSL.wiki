@@ -23,9 +23,9 @@
 |  |  | 
 |--|--
 | Review Board Chair | Jamie Seung Shin
-| (Optional) MGSS Chief Engineer | Michele Vogt
+| MGSS Chief Engineer | Michele Vogt
 | MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
-| MGSS Assurance Engineer | ?
+| MGSS Assurance Engineer (SQA) | Lila Baez
 | MGSS Cybersecurity Engineer | Mike Pajevski
 | ASEC/ASIS SE | Ken Gieselman
 | Task Manager and Cognizant Engineer | Madeline Farina
@@ -47,9 +47,9 @@ Title | Document Number | Status
 BSL TIP | DOC-005726 | Unchanged
 BSL CONOPS | DOC-005727 | Unchanged
 BSL SRD | DOC-005735 | In review
-BSL SIS | DOC-005835 | ? 
-BSL Test Plan | ? | In progress
-BSL Test Specification Document | ? | in progress
+BSL SIS | DOC-005835 | In progress 
+BSL Test Plan | Unknown | In progress
+BSL Test Specification Document | Unknown | In progress
 
 # 5. Requirements
 
@@ -94,9 +94,8 @@ Specific issues with the `enhancement` label completed this release cycle:
 | [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1
 | [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0
 | [#201 Add png-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) |  | no | v2.0
-| [#207 SecOutcome allocation serves no purpose and wasted memory](https://github.com/NASA-AMMOS/BSL/issues/207) |  | no | v2.0
 
-Total: 14
+Total: 13
 
 # 7. Defect Corrections
 
@@ -141,11 +140,12 @@ Specific issues with the `sustainment` label completed this release cycle:
 | [#191 Share CMake args with dependency builds](https://github.com/NASA-AMMOS/BSL/issues/191) |  | no | v2.0
 | [#192 Remove DESTDIR from qcbor and unity - DCMAKE_INSTALL_PREFIX flag](https://github.com/NASA-AMMOS/BSL/issues/192) |  | no | v2.0
 | [#205 Constrain Mock BPA for QCBOR issue 379](https://github.com/NASA-AMMOS/BSL/issues/205) |  | no | v2.0
+| [#207 SecOutcome allocation serves no purpose and wasted memory](https://github.com/NASA-AMMOS/BSL/issues/207) |  | no | v2.0
 | [#222 All headers should have C++ extern block](https://github.com/NASA-AMMOS/BSL/issues/222) |  | no | v2.0
 | [#228 pkg-config related suggestions](https://github.com/NASA-AMMOS/BSL/issues/228) |  | no | v2.0
 | [#245 Need a SW-crypto key store interface to allow persistence](https://github.com/NASA-AMMOS/BSL/issues/245) | ION | yes | v2.0
 
-Total: 20
+Total: 21
 
 # 9. Other
 
@@ -236,7 +236,7 @@ The following table contains any RLIs that were completed this release cycle but
 | [#191 Share CMake args with dependency builds](https://github.com/NASA-AMMOS/BSL/issues/191) |  | no | v2.0 | sustainment
 | [#192 Remove DESTDIR from qcbor and unity - DCMAKE_INSTALL_PREFIX flag](https://github.com/NASA-AMMOS/BSL/issues/192) |  | no | v2.0 | sustainment
 | [#205 Constrain Mock BPA for QCBOR issue 379](https://github.com/NASA-AMMOS/BSL/issues/205) |  | no | v2.0 | sustainment
-| [#207 SecOutcome allocation serves no purpose and wasted memory](https://github.com/NASA-AMMOS/BSL/issues/207) |  | no | v2.0 | enhancement
+| [#207 SecOutcome allocation serves no purpose and wasted memory](https://github.com/NASA-AMMOS/BSL/issues/207) |  | no | v2.0 | sustainment
 | [#209 Logging at DEBUG level always filtered out](https://github.com/NASA-AMMOS/BSL/issues/209) |  | yes | v2.0 | bug (CRIT-4)
 | [#212 Security operation option injection susceptibility](https://github.com/NASA-AMMOS/BSL/issues/212) |  | no | v2.0 | bug (CRIT-4)
  [#221 BSL does not cleanly handle unknown context ID](https://github.com/NASA-AMMOS/BSL/issues/221) |  | no | v2.0 | bug (CRIT-4)
@@ -257,8 +257,8 @@ This table compares the number RLIs completed vs. the number of RLIs originally 
 
 | Type | Total # of RLIs in RP | Total # of RLIs in this TRR page
 |--|--|--|
-| Enhancement | 13 | 14
+| Enhancement | 13 | 13
 | Defect (bug) | 5 | 11
-| Sustainment | 12 | 20
+| Sustainment | 12 | 21
 | Other (documentation) | 3 | 4
 | Total | 33 | 49
