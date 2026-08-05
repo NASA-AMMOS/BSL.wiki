@@ -3,7 +3,7 @@
 1. Agenda
 2. Review Board
 3. Software Overview
-4. Work PRoduct Status (Documents)
+4. Work Product Status (Documents)
 5. Requirements
 6. Improvements
 7. Defect Corrections
@@ -48,8 +48,8 @@ BSL TIP | DOC-005726 | Unchanged
 BSL CONOPS | DOC-005727 | Unchanged
 BSL SRD | DOC-005735 | In review
 BSL SIS | DOC-005835 | In progress 
-BSL Test Plan | Unknown | In progress
-BSL Test Specification Document | Unknown | In progress
+BSL Test Plan | DOC-005849 | In progress
+BSL Test Specification Document | DOC-005848 | In progress
 
 # 5. Requirements
 
