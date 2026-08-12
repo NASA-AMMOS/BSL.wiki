@@ -18,18 +18,20 @@
 16. Action Item Status
 17. Deviations
 
-# 2. Review Board
+# 2. Review Board (and BSL team)
 
 |  |  | 
 |--|--
-| Review Board Chair | Jamie Seung Shin
-| MGSS Chief Engineer | Michele Vogt
-| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
-| MGSS Assurance Engineer (SQA) | Lila Baez
-| MGSS Cybersecurity Engineer | Mike Pajevski
-| ASEC/ASIS SE | Ken Gieselman
-| Task Manager and Cognizant Engineer | Madeline Farina
-| Task Lead | Brian Sipos
+| Review Board Chair | Jamie Shin
+| MGSS Program Chief Engineer and Task Manager | Kyran Owen-Mankovich
+| Previous Program Chief Engineer | Michele Vogt
+| SQA Engineer | Lila Baez
+| ASEC SSE & AMMOS Cybersecurity Engineer | Mike Pajevski
+| MGSS Scheduling | Kristin Drucker and Rj Mariano
+| BSL CogE | Madeline Farina
+| BSL Test Lead | Joshua Stone
+| BSL Test Engineer | Will Fei
+| BSL Developer | Brian Sipos
 
 
 # 3. Software Overview
