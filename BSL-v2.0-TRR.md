@@ -48,10 +48,10 @@ Title | Document Number | Status
 -- | -- | --
 BSL TIP | DOC-005726 | Unchanged
 BSL CONOPS | DOC-005727 | Unchanged
-BSL SRD | DOC-005735 | In review
-BSL SIS | DOC-005835 | In progress 
-BSL Test Plan | DOC-005849 | In progress
-BSL Test Specification Document | DOC-005848 | In progress
+BSL SRD | DOC-005735 Rev. A | Released
+BSL SIS | DOC-005835 | Unchanged
+BSL Test Plan | DOC-005394 | In review
+BSL Test Specification Document | DOC-005407 | In review
 
 # 5. Requirements
 
@@ -225,7 +225,7 @@ Because the BSL is a library and its Mock BPA can operate in isolation, testing 
 
 # 16. Action Item Status
 
-There are no action items from the previous release. 
+The only action item is MGSSAITS-1924 - BSL 1.0 Delivery and Deployment Review (DDR). It has been submitted for closure. All actions associated with the DDR are done. It was awaiting MGSSAITS-1935 - BSL SRD Rev. A update (released 7/13/2026).
 
 # 17. Deviations
 
