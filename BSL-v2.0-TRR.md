@@ -24,7 +24,6 @@
 |--|--
 | Review Board Chair | Jamie Shin
 | MGSS Program Chief Engineer and Task Manager | Kyran Owen-Mankovich
-| Previous Program Chief Engineer | Michele Vogt
 | SQA Engineer | Lila Baez
 | ASEC SSE & AMMOS Cybersecurity Engineer | Mike Pajevski
 | MGSS Scheduling | Kristin Drucker and Rj Mariano
@@ -75,7 +74,7 @@ The following table is the sections of requirements and how many requirements pe
 
 For additional requirement information, please refer to the [Verification wiki page](https://github.com/NASA-AMMOS/BSL/wiki/BSL-v1.1-Verification). This page was created for the incremental release of BSL (v1.1) and contains the Requirements Traceability Matrix (RTM), which lists the requirement, its description, and the verification procedure. This page also contains other information like a list of test cases that pertain to regression testing. 
 
-The [BSL Test Matrix](BSL-Test-Matrix) may also serve as a reference for additional requirement information, but be aware it is an artifact of the BSL v1.0 release and is therefore outdated in certain ways (e.g., it contains requirement BSL-GEN-2-3, which has since been removed from the SRD).
+Note that the GEN line in the table has been updated since last year to be one less requirement (i.e., 19 instead of 20) because requirement BSL-GEN-2-3 has been removed from the SRD.
 
 # 6. Improvements
 
@@ -248,16 +247,16 @@ The following table contains any RLIs that were completed this release cycle but
 | [#230 Crypto key. handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) | | yes | v2.0 | bug (CRIT-3)
 | [#243 Casting size_t * to int * in BSL_Crypto_UnwrapKey() is unsafe on Solaris SPARC](https://github.com/NASA-AMMOS/BSL/issues/243) | ION | yes | v2.0 | bug (CRIT-3)
 | [#245 Need a SW-crypto key store interface to allow persistence](https://github.com/NASA-AMMOS/BSL/issues/245) | | no | v2.0 | sustainment
-| [#248 Install public headers with fine-grained sselection](https://github.com/NASA-AMMOS/BSL/issues/248) | | no | v2.0 | bug (CRIT-4)
+| [#248 Install public headers with fine-grained selection](https://github.com/NASA-AMMOS/BSL/issues/248) | | no | v2.0 | bug (CRIT-4)
 | [#256 Fix in-source documentation for Sample Policy Provider](https://github.com/NASA-AMMOS/BSL/issues/201) | | no | v2.0 | documentation
 
 Total: 17
 
 Also note that tickets #214, #215, #216, #218, #219, and #231 were completed this release but are not listed in this document, the RP, or the official BSL Status Sheet because they are sub-tickets of #132 "Support for BPSec COSE context" and thereby follow different reporting rules. 
 
-This table compares the number RLIs completed vs. the number of RLIs originally in the RP. It illustrates how much additional development was completed this release. 
+This table compares the number of RLIs completed vs. the number of RLIs currently in the revised RP. It illustrates how much additional development was completed this release even accounting for the TPS approved deviations to the revised RP. 
 
-| Type | Total # of RLIs in RP | Total # of RLIs in this TRR page
+| Type | Total # of RLIs in revised RP | Total # of RLIs in this TRR page
 |--|--|--|
 | Enhancement | 13 | 13
 | Defect (bug) | 5 | 11
