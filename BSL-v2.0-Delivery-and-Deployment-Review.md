@@ -50,12 +50,12 @@ BSL Concept of Operations | DOC-005727 | Released
 BSL Software Requirements Document | DOC-005735 | Released
 BSL Software Design Document | DOC-005734 | Released
 BSL Software Interface Specifications | DOC-005735 | Released
-BSL 2.0 Test Plan | DOC-005848 | **TBD**
-BSL 2.0 Test Specification | DOC-005849 | **TBD**
-BSL 2.0 Test Report | DOC-005850 | **TBD**
+BSL 2.0 Test Plan | DOC-005849 rev A | **TBD**
+BSL 2.0 Test Specification | DOC-005848 rev A | **TBD**
+BSL 2.0 Test Report | DOC-005850 rev A | **TBD**
 BSL 2.0 RDD | DOC-005923 | **TBD**
-BSL Product Guide | DOC-005922 | In Review
-BSL User Guide | DOC-005921 | In Review
+BSL Product Guide | DOC-005922 rev B | In Review
+BSL User Guide | DOC-005921 rev B | In Review
 
 # 4. Requirements
 
