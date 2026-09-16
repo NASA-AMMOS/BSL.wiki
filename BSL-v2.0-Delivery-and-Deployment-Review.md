@@ -202,49 +202,25 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
-The BSL decodes the ASB multiple times for the same security block
-Improve format consistency
-Refactor internal structure to organize sec results by target
-Refactor abs sec block target list as array rather than m-list
-Tidying and Housekeeping of CryptoInterface.h
-Replace Mock BPA crc16 and crc32 functions
-Consider if block should be created by inspect function or backend security context (BIB/BCB Source functions)
-Share CMake args with dependency builds
-Remove DESTDIR from qcbor and unity -DCMAKE_INSTALL_PREFIX flag
-Constrain Mock BPA for QCBOR issue 379
-SecOutcome allocation serves no purpose and wastes memory
-All headers should have C++ extern block
-JSON policy provider: event_set parsed from "root" rather than "policyrule_set"
-pkg-config related suggestions
-Need a SW-crypto key store interface to allow persistence
-BIB attempts to verify encrypted target
-MockBPA block indexing list invalid after removal
-All uses of SeqReader need to be guarded
-Move bundle ref state into backend
-Assert macro used on external supplied data
-QCBOR FinishGetSize does not set needed encoding size on small buffers
-Many index-based walking of linked lists
-Sample Policy Provider SecOp ordering creates intermediate list before appending to Action
-Move function headers from Private.h to respective .h
-Index "Realized" SecOps & Existing Bundle SecOps in policy provider
-Bind BPA HostDescriptors to a BSL context
-Provide frontend function to search for blocks by type
-Get CCSDS Test vectors in working state
-CMake warnings about deprecated behaviors
-Current secop member leaks sample policy implementation details
-Consider ION event sets & actions
-Sample PP JSON Parsing Fixes & Cleanup
-Check postconditions in BSL_API_ApplySecurity
-Refactor BIB/BCB VerifierAcceptor functions for clarity
-Consider removing/heavily refactoring _generate_simple_bundles.py
-Verify validity of requirements test vectors BSL_17 and BSL_45
-Expose raw data from decoder om Mock BPA decode eid
-Unit test TODOs/FIXMEs
-Implement COSE_Mac use with multiple recipients
-Implement COSE_Encrypt with multiple recipients
-Support authtag appended to ciphertext
-Test too-short and too-long wrapped key cases for SC 1 and 2
-Disallow non-parameter IDs from ASB content
+87|The BSL decodes the ASB multiple times for the same security block
+126|Improve format consistency
+170|Refactor internal structure to organize sec results by target
+171|Refactor abs sec block target list as array rather than m-list
+176|Tidying and Housekeeping of CryptoInterface.h
+178|Replace Mock BPA crc16 and crc32 functions
+181|Consider if block should be created by inspect function or backend security context (BIB/BCB Source functions)
+191|Share CMake args with dependency builds
+192|Remove DESTDIR from qcbor and unity -DCMAKE_INSTALL_PREFIX flag
+205|Constrain Mock BPA for QCBOR issue 379
+207|SecOutcome allocation serves no purpose and wastes memory
+222|All headers should have C++ extern block
+223|JSON policy provider: event_set parsed from "root" rather than "policyrule_set"
+228|pkg-config related suggestions
+245|Need a SW-crypto key store interface to allow persistence
+290|BIB attempts to verify encrypted target
+291|MockBPA block indexing list invalid after removal
+318|All uses of SeqReader need to be guarded
+319|Move bundle ref state into backend
 
 # 8. Other
 
@@ -259,32 +235,57 @@ Early integration support has been provided by the ION project.
 All tests passed.
 
 # 11. Software Status
-|Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
-| :-: | :-: | :-: | :-: | :-: |
-| BSL | 14065 | **TBD** | **TBD** | **TBD** |
 
-|Component | Line Coverage |
-| -- | :-: |
-|src/bsl/front | **TBD** |
+The SLOC counts were made from a git clone using the commands:
+```sh
+cloc ./src/ '--include-lang=C,C/C++ Header'
+cloc --git --diff v1.1.0 main --match-d '/src/' '--include-lang=C,C/C++ Header'
+```
+
+| Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
+| :-: | --: | --: | --: | --: |
+| BSL | 14065 | 10420 | 6153 | 570 |
+
+Test coverage was taken from the GitHub action for SonarCloud reporting, which includes unit test and Mock BPA test execution.
+
+| Source Directory | Line Rate |
+| :-- | --: |
+| `bsl/front` | 86.6%
+| `bsl/dynamic` | 85.4%
+| `bsl/crypto` | 88.7%
+| `bsl/sample_pp` | 76.1%
+| `bsl/default_sc` | 73.8%
+| `bsl/cose_sc` | 82.1%
+| `bsl/mock_bpa` | 85.8%
 
 | CM Tool | CM Repository |
 | -- | -- |
 | Git | https://github.com/NASA-AMMOS/BSL/ | 
 
+
+# 12. Code Scanning and Disposition Status
+
 Static Analysis results:
 
-CodeQL (all issues closed): https://github.com/NASA-AMMOS/BSL/security/code-scanning
-SonarCloud Analysis (all Security, Reliability, and Blocker-severity issues closed) https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_BSL
+[CodeQL Analysis](https://github.com/NASA-AMMOS/BSL/security/code-scanning): all issues closed
+[SonarCloud Analysis](https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_BSL): all Security, Reliability, and Blocker-severity issues closed
 
-ICA-48244: https://jira.jpl.nasa.gov/browse/ICA-48244
+BSL v2.0 - Last Scanned on **TBD**
+| Category | Blocker | High | Medium | Low |
+| -- | --: | --: | --: |
+| Security Issues - To Review |  |  |  |  |
+| Security Issues - Open & Confirmed |  |  |  |  |
+| Security Issues - Accepted |  |  |  |  |
 
-# 12. Open Defect Summary
+# 13. Open Defect Summary
 
 **TBD** No open defects
 
-**TBD** The GitHub ticket list can be found here that shows bugs that were found and closed since TRR (23 in total): https://github.com/orgs/NASA-AMMOS/projects/12/views/2
+**TBD** The [GitHub ticket list](https://github.com/orgs/NASA-AMMOS/projects/12/views/2) shows bugs that were found and closed since TRR.
 
-# 13. Action Item Status
+
+# 14. Action Item Status
+
 | AI | Description | Status |
 | -- | -- | :-: |
 | MGSSAITS-1892 | SQA BPSec 1.0 TRR: review and release the test documents | Closed on 09.16.2025 |
@@ -294,7 +295,8 @@ Note: two additional requests from the TRR are not complete:
 * Set up a meeting to go over software classification and required documentations 
 * GSFC to perform testing with initial BSL code
 
-# 14. Deviations
+# 15. Deviations
+
 The following are deviations from the MIMTaR:
 
  * The CDR material serves as the Design Document
