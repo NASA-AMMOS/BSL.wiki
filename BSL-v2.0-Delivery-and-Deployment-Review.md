@@ -271,11 +271,12 @@ Static Analysis results:
 [SonarCloud Analysis](https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_BSL): all Security, Reliability, and Blocker-severity issues closed
 
 BSL v2.0 - Last Scanned on **TBD**
+
 | Category | Blocker | High | Medium | Low |
-| -- | --: | --: | --: |
-| Security Issues - To Review |  |  |  |  |
-| Security Issues - Open & Confirmed |  |  |  |  |
-| Security Issues - Accepted |  |  |  |  |
+| -- | --: | --: | --: | --: |
+| Security Issues - To Review | 0 | 0 | 0 | 0 |
+| Security Issues - Open & Confirmed | 0 | 0 | 0 | 0 |
+| Security Issues - Accepted | 0 | 0 | 0 | 0 |
 
 # 13. Open Defect Summary
 
