@@ -170,6 +170,8 @@ BSL-ADP-4-0|The BSL crypto function interface shall be stateless.|BSL_87 (Statel
 
 # 5. Improvements
 
+These sustaining activities are issues identified by the label [`enhancement`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Aenhancement) in the source repository.
+
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
 69|Separate notions of "Param" vs "Option"
@@ -181,6 +183,8 @@ Issue ID|Description|Verification Procedure ID|Test Status
 315|Change policy config mutex to rwlock
 
 # 6. Defect Corrections
+
+These sustaining activities are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
@@ -199,6 +203,8 @@ Issue ID|Description|Verification Procedure ID|Test Status
 313|Remove unused error counter
 
 # 7. Sustaining Activities
+
+These sustaining activities are issues identified by the label [`sustainment`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Asustainment) in the source repository.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
@@ -221,6 +227,8 @@ Issue ID|Description|Verification Procedure ID|Test Status
 291|MockBPA block indexing list invalid after removal
 318|All uses of SeqReader need to be guarded
 319|Move bundle ref state into backend
+337|Compiler error due to OPLIST inconsistencies in Mock BPA
+
 
 # 8. Other
 
