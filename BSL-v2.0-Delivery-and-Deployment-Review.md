@@ -188,19 +188,22 @@ These sustaining activities are issues identified by the label [`bug`](https://g
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
-209|Logging at DEBUG level always filtered out
-212|Security operation option injection susceptibility
-221|BSL does not cleanly handle unknown context ID
-230|Crypto key handles need to be reference counted
-243|Casting in BSL_Crypto_UnwrapKey() is unsafe on Solaris SPARC
-248|Install public headers with fine-grained selection
-270|Uninitialized BSL_Data_t btsd_copy used when a block's btsd_len is 0
-283|Policy options ignored for default contexts variant and IPPT/AAD scope
-295|Sample PP rule_id and desc are being conflated
-296|Sample PP unsafe unchecked uses of c-string pointers
-301|Test too-short and too-long wrapped key cases for SC 1 and 2
-302|Disallow non-parameter IDs from ASB content
-313|Remove unused error counter
+209|Logging at DEBUG level always filtered out |  | 
+212|Security operation option injection susceptibility |  | 
+221|BSL does not cleanly handle unknown context ID |  | 
+230|Crypto key handles need to be reference counted |  | 
+243|Casting in BSL_Crypto_UnwrapKey() is unsafe on Solaris SPARC |  | 
+248|Install public headers with fine-grained selection |  | 
+270|Uninitialized BSL_Data_t btsd_copy used when a block's btsd_len is 0 |  | 
+283|Policy options ignored for default contexts variant and IPPT/AAD scope |  | 
+295|Sample PP rule_id and desc are being conflated |  | 
+296|Sample PP unsafe unchecked uses of c-string pointers |  | 
+301|Test too-short and too-long wrapped key cases for SC 1 and 2 |  | 
+302|Disallow non-parameter IDs from ASB content |  | 
+313|Remove unused error counter |  | 
+335|Security context registration cannot handle negative IDs |  | 
+337|Compiler error due to OPLIST inconsistencies in Mock BPA |  | 
+
 
 # 7. Sustaining Activities
 
