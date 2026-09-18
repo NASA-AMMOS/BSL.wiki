@@ -202,7 +202,6 @@ Issue ID|Description|Verification Procedure ID|Test Status
 302|Disallow non-parameter IDs from ASB content |  | 
 313|Remove unused error counter |  | 
 335|Security context registration cannot handle negative IDs |  | 
-337|Compiler error due to OPLIST inconsistencies in Mock BPA |  | 
 
 
 # 7. Sustaining Activities
