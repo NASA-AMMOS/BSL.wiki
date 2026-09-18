@@ -290,9 +290,7 @@ BSL v2.0 - Last Scanned on **TBD**
 
 # 13. Open Defect Summary
 
-**TBD** No open defects
-
-**TBD** The [GitHub ticket list](https://github.com/orgs/NASA-AMMOS/projects/12/views/2) shows bugs that were found and closed since TRR.
+**TBD** The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3Abug) shows bugs that are still open and not assigned a milestone.
 
 
 # 14. Action Item Status
