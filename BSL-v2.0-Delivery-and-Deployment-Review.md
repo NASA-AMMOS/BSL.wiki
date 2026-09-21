@@ -29,6 +29,8 @@
 | MGSS Customer Support Lead | Scott Markham
 | Task Manager | Madeline Farina
 | Task Lead | Brian Sipos
+| Test Lead | Joshua Stone
+| Other Stakeholders | Jay Gao (ION project), Carlo Caini (Unibo-BP)
 
 # 3. Software Overview
 The BPSec Library (BSL) is a set of software libraries (in C99) and an implementation of Bundle Protocol Security (BPSec), which is the standardized mechanism for BPv7 bundle-layer security as specified in IETF RFC 9172.
