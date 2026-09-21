@@ -52,10 +52,10 @@ BSL Concept of Operations | DOC-005727 | Released
 BSL Software Requirements Document | DOC-005735 | Released
 BSL Software Design Document | DOC-005734 | Released
 BSL Software Interface Specifications | DOC-005835 | Released
-BSL 2.0 Test Plan | DOC-005849 rev A | **TBD**
-BSL 2.0 Test Specification | DOC-005848 rev A | **TBD**
-BSL 2.0 Test Report | DOC-005850 rev A | **TBD**
-BSL 2.0 Release Description Document | DOC-005923 rev B | **TBD**
+BSL 2.0 Test Plan | DOC-005849 rev A | In Review
+BSL 2.0 Test Specification | DOC-005848 rev A | In Review
+BSL 2.0 Test Report | DOC-005850 rev A | In Review
+BSL 2.0 Release Description Document | DOC-005923 rev B | In Review
 BSL Product Guide | DOC-005922 rev B | In Review
 BSL User Guide | DOC-005921 rev B | In Review
 
@@ -280,9 +280,10 @@ Test coverage was taken from the GitHub action for SonarCloud reporting, which i
 Static Analysis results:
 
 [CodeQL Analysis](https://github.com/NASA-AMMOS/BSL/security/code-scanning): all issues closed
+
 [SonarCloud Analysis](https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_BSL): all Security, Reliability, and Blocker-severity issues closed
 
-BSL v2.0 - Last Scanned on **TBD**
+BSL v2.0 - Last Scanned on 21 September 2026.
 
 | Category | Blocker | High | Medium | Low |
 | -- | --: | --: | --: | --: |
@@ -292,22 +293,26 @@ BSL v2.0 - Last Scanned on **TBD**
 
 # 13. Open Defect Summary
 
-**TBD** The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3Abug) shows bugs that are still open and not assigned a milestone.
+The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3Abug) shows bugs that are still open and not assigned a milestone.
 
+| Issue  ID | Description | Criticality
+| 217 | Implement COSE_Mac use with multiple recipients | CRIT-4
+| 254 | Do not accept/validate BIB if a different BCB is targeting that BIB | CRIT-3
+| 328 | No way to chain policy operations after some are executed | CRIT-4
+| 330 | Support authtag concatenation to ciphertext at source | CRIT-4
+
+| Criticality | Count
+| --- | :--
+| [CRIT-1](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-1) | 0
+| [CRIT-2](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-2) | 0
+| [CRIT-3](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-3) | 1
+| [CRIT-4](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | 4
 
 # 14. Action Item Status
 
 | AI | Description | Status |
 | -- | -- | :-: |
-| MGSSAITS-1892 | SQA BPSec 1.0 TRR: review and release the test documents | Closed on 09.16.2025 |
-
-Note: two additional requests from the TRR are not complete:
-
-* Set up a meeting to go over software classification and required documentations 
-* GSFC to perform testing with initial BSL code
 
 # 15. Deviations
 
-The following are deviations from the MIMTaR:
-
- * The CDR material serves as the Design Document
+Deviations during this release have been documented in the [Release Plan](BSL-v2.0-Release-Plan#deviations).
