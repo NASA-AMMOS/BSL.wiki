@@ -1,4 +1,4 @@
-The associated repository milestones are [BSL v1.1.1](https://github.com/NASA-AMMOS/BSL/milestone/5) and [BSL v2.0.0](https://github.com/NASA-AMMOS/BSL/milestone/4).
+The associated repository milestones are [BSL v1.1.1](https://github.com/NASA-AMMOS/BSL/milestone/5) [BSL v1.1.2](https://github.com/NASA-AMMOS/BSL/milestone/6) and [BSL v2.0.0](https://github.com/NASA-AMMOS/BSL/milestone/4).
 
 # Identification of Products
 
@@ -10,16 +10,21 @@ The associated repository milestones are [BSL v1.1.1](https://github.com/NASA-AM
 
 This release includes the following categories of changes:
 
-* Updates to support integration of ION 4.2.0-a.1  
-* CRIT-2 and CRIT-3 bug fixes 
-* MockBPA test fixture updates for testing purposes 
+* Updates to support integration into ION 4.2.0-a.1  
+* Updates to support integration into Unibo-BP
+* Address received security advisories
+* CRIT-2 and CRIT-3 bug fixes
+* MockBPA test fixture updates for testing purposes
 * Addition of the BPSec COSE context
+* Align with CCSDS test vectors
 
-Note that there will be an incremental release (v1.1) for the BSL in June 2026 and a standard release (v2.0) in October 2026. There was also a release plan revision in June 2026 for v2.0 to de-scope certain RLIs and add in other RLIs, as per the guidelines described in the Process Deviations section below.
+Note that there will be an incremental release (v1.1) for the BSL in June 2026 and a standard release (v2.0) in October 2026.
+There was also a release plan revision in June 2026 for v2.0 to de-scope certain RLIs and add in other RLIs, as per the guidelines described in the Process Deviations section below.
 
 # Release Customers
 
-This will affect the APL COR (Common Overlay Router) project and the JPL ION project who both wish to use the v1.1 release of BSL. In terms of additional users, we also have the Unibo-BP project by the DTN research group (DEI/ARCES) at the University of Bologna. 
+This will affect the APL COR (Common Overlay Router) project, the NASA-JPL ION project, and the Unibo-BP project by the DTN research group (DEI/ARCES) at the University of Bologna who all wish to use the v1.1 release of BSL.
+Unibo-BP are also investigating use of BSL v2.0 based on its pre-release condition. 
 
 # Controlling Documents
 
@@ -80,25 +85,28 @@ Specific issues with `enhancement` label:
 
 | Ticket | Customer | Security-related | Release | Deviation
 |--|--|--|--|--|
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](https://github.com/NASA-AMMOS/BSL/issues/47) |  | no | v1.1
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](https://github.com/NASA-AMMOS/BSL/issues/61) |  | no | v1.1
-| [#69 Separate notions of "Param" vs "Options"](https://github.com/NASA-AMMOS/BSL/issues/69) |  | no | v2.0
-| [#71 Clean up / Remove "ResponseSet"](https://github.com/NASA-AMMOS/BSL/issues/71) |  | no | v2.0
-| [#75 Clean up initializer lists in unit tests](https://github.com/NASA-AMMOS/BSL/issues/75) |  | no | v2.0
-| [#76 Create Init functions for structs in unit tests](https://github.com/NASA-AMMOS/BSL/issues/76) |  | no | v1.1
-| [#81 BSLP_PolicyProvider_t Should have an Init/API](https://github.com/NASA-AMMOS/BSL/issues/81) |  | no | v1.1
-| [#109 Refactor JSON to only parse file(s) once in MockBPA](https://github.com/NASA-AMMOS/BSL/issues/109) | ION | no | v1.1
-| [#110 Better managing of keys in Crypto Library key registry](https://github.com/NASA-AMMOS/BSL/issues/110) |  | no | v1.1
-| [#132 Support for BPSec COSE context](https://github.com/NASA-AMMOS/BSL/issues/132) |  | no | v2.0 
-| [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1 
-| [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | new
-| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0 | new
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](https://github.com/NASA-AMMOS/BSL/issues/47) |  | no | v1.1.0
+| [#49 Optimize SecOps to combine into single Sec Blocks when possible](https://github.com/NASA-AMMOS/BSL/issues/49) |  | no | v2.0.0 | new
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](https://github.com/NASA-AMMOS/BSL/issues/61) |  | no | v1.1.0
+| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0.0 | new
+| [#69 Separate notions of "Param" vs "Options"](https://github.com/NASA-AMMOS/BSL/issues/69) |  | no | v2.0.0
+| [#71 Clean up / Remove "ResponseSet"](https://github.com/NASA-AMMOS/BSL/issues/71) |  | no | v2.0.0
+| [#75 Clean up initializer lists in unit tests](https://github.com/NASA-AMMOS/BSL/issues/75) |  | no | v2.0.0
+| [#76 Create Init functions for structs in unit tests](https://github.com/NASA-AMMOS/BSL/issues/76) |  | no | v1.1.0
+| [#81 BSLP_PolicyProvider_t Should have an Init/API](https://github.com/NASA-AMMOS/BSL/issues/81) |  | no | v1.1.0
+| [#109 Refactor JSON to only parse file(s) once in MockBPA](https://github.com/NASA-AMMOS/BSL/issues/109) | ION | no | v1.1.0
+| [#110 Better managing of keys in Crypto Library key registry](https://github.com/NASA-AMMOS/BSL/issues/110) |  | no | v1.1.0
+| [#132 Support for BPSec COSE context](https://github.com/NASA-AMMOS/BSL/issues/132) |  | no | v2.0.0
+| [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1.0
+| [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0.0 | new
+| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0.0 | new
+| [#315 Change policy config mutex to rwlock](https://github.com/NASA-AMMOS/BSL/issues/315) |  | no | v2.0.0 | new
 
-Total: 13
-* Total for v1.1: 8
-* Total for v2.0: 5
+Total: 16
+* Total for v1.1: 7
+* Total for v2.0: 9
 
-Note that if an RLI has "new" in the Deviation column, that indicates it was added during the release plan revision in June 2026. 
+Note that if an RLI has "new" in the Deviation column, that indicates it was added during the release plan revision in June 2026 or during testing.
 
 ## Defect Repairs
 
@@ -106,13 +114,30 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Security-related | Criticality | Release | Deviation |
 |--|--|--|--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-3 | v1.1 | 
-| [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-3 | v1.1 |
-| [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-3 | v1.1 |
-| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | CRIT-2 | v1.1 | new
-| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | CRIT-2 | v1.1 | new
+| [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-3 | v1.1.0 | 
+| [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-3 | v1.1.0 |
+| [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-3 | v1.1.0 |
+| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | CRIT-2 | v1.1.0 | new
+| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | CRIT-2 | v1.1.1 | new
+| [#209 Logging at DEBUG level always filtered out](https://github.com/NASA-AMMOS/BSL/issues/209) |  | no | CRIT-4 | v2.0.0 | new
+| [#212 Security operation option injection susceptibility](https://github.com/NASA-AMMOS/BSL/issues/212) |  | yes | CRIT-4 | v2.0.0 | new
+| [#221 BSL does not cleanly handle unknown context ID](https://github.com/NASA-AMMOS/BSL/issues/221) |  | no | CRIT-4 | v2.0.0 | new
+| [#230 Crypto key handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) |  | no | CRIT-4 | v2.0.0 | new
+| [#243 Casting in `BSL_Crypto_UnwrapKey()` is unsafe on Solaris SPARC](https://github.com/NASA-AMMOS/BSL/issues/243) |  | yes | CRIT-3 | v2.0.0 | new
+| [#248 Install public headers with fine-grained selection](https://github.com/NASA-AMMOS/BSL/issues/248) |  | no | CRIT-4 | v2.0.0 | new
+| [#253 Security blocks cannot target bundles if 'bundle is a fragment' flag (bit 0) is set](https://github.com/NASA-AMMOS/BSL/issues/253) |  | no | CRIT-4 | v2.0.0 | new
+| [#270 Uninitialized `BSL_Data_t btsd_copy` used when a block's `btsd_len` is 0](https://github.com/NASA-AMMOS/BSL/issues/270) |  | no | CRIT-3 | v2.0.0 | new
+| [#283 Policy options ignored for default contexts variant and IPPT/AAD scope](https://github.com/NASA-AMMOS/BSL/issues/283) |  | yes | CRIT-4 | v2.0.0 | new
+| [#295 Sample PP rule_id and desc are being conflated](https://github.com/NASA-AMMOS/BSL/issues/295) |  | no | CRIT-4 | v2.0.0 | new
+| [#296 Sample PP unsafe unchecked uses of c-string pointers](https://github.com/NASA-AMMOS/BSL/issues/296) |  | no | CRIT-4 | v2.0.0 | new
+| [#301 Test too-short and too-long wrapped key cases for SC 1 and 2](https://github.com/NASA-AMMOS/BSL/issues/301) |  | yes | CRIT-3 | v1.1.2 | new
+| [#302 Disallow non-parameter IDs from ASB content](https://github.com/NASA-AMMOS/BSL/issues/302) |  | yes | CRIT-3 | v1.1.2 | new
+| [#313 Remove unused error counter](https://github.com/NASA-AMMOS/BSL/issues/313) |  | no | CRIT-4 | v2.0.0 | new
+| [#323 Support authtag appended to ciphertext at verify/accept](https://github.com/NASA-AMMOS/BSL/issues/323) |  | no | CRIT-4 | v2.0.0 | new
+| [#333 BSL was not using block processing flags to determine reaction to invalid ASB](https://github.com/NASA-AMMOS/BSL/issues/333) |  | no | CRIT-4 | v2.0.0 | new
+| [#335 Security context registration cannot handle negative IDs](https://github.com/NASA-AMMOS/BSL/issues/335) |  | no | CRIT-3 | v2.0.0 | new
 
-Total: 5
+Total: 22
 
 ## Sustaining Activities
 
@@ -203,4 +228,4 @@ Total: 10
 | First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
 | Second Approval | 0 | 13 | 5 | 12 | 3 | 0
 | TRR | 0 | 13 | 5 | 12 | 3 | 0
-| DDR | 0 | 15 | 28 | 39 | 19 | 0
+| DDR | 0 | 16 | 28 | 39 | 19 | 0
