@@ -41,7 +41,7 @@ The BPv7 protocol data unit is the Bundle, and bundles are comprised of multiple
 An application that produces, processes, and/or delivers bundles in compliance with the BPv7 specification is called a Bundle Protocol Agent (BPA).
 BPSec defines special extension blocks that carry cryptographic information related to other blocks in the same bundle.
 All standards-compliant BPAs must be able to process BPSec blocks in a received bundle if required by the security policy of the BPA.
-This project will create a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
+This project provides a BPSec Library (BSL) that implements a general-purpose BPSec security block processor.  
 
 Release documentation for the software can be found in the [BSL docs repository](https://github.com/NASA-AMMOS/BSL-docs).
 
@@ -91,7 +91,7 @@ BSL-GEN-2-2|The BSL shall determine whether a new security block can be added to
 BSL-GEN-3-0|The BSL shall remove security operations from a bundle.|BSL_7 (Removing Security Operations)|Pass|
 BSL-GEN-3-1|The BSL shall determine when a security block should be removed from a bundle.|BSL_8 (Bundle Removing Block)|Pass| 
 BSL-GEN-3-2|The BSL shall inform the BPA to discard a security block when all security operations for that block have been removed.|BSL_9 (Inform BPA)|Pass|
-BSL-GEN-4-0|The BSL shall read non-security block contents as provided by the BPA.|BLS_10 (Reading Non Security Block)|Pass|
+BSL-GEN-4-0|The BSL shall read non-security block contents as provided by the BPA.|BSL_10 (Reading Non Security Block)|Pass|
 BSL-GEN-5-0|The BSL shall provide updated block contents to the BPA.|BSL_11 (Updating Block Contents)|Pass|
 BSL-GEN-6-0|The BSL shall encode the BTSD produced for a security block in compliance with RFC9172 encodings.|BSL_12 (Encode BTSD)|Pass|
 BSL-GEN-7-0|The BSL shall decode the BTSD of a RFC9172 encoded security block.|BSL_13 (Decode BTSD)|Pass|
@@ -108,7 +108,7 @@ BSL-SSF-2-0|The BSL shall alter the contents of non-security blocks to incorpora
 BSL-SSF-2-1|The BSL shall place cryptographic material in security block security result fields in accordance with RFC 9172 and RFC 9173.|BSL_24 (Security Block Result Fields)|Pass|
 BSL-SSF-3-0|The BSL shall extract the set of bundle and block data needed to assemble security context inputs.|BSL_25 (Extracting Bundle Block Data)|Pass|
 BSL-SSF-3-1|The BSL shall retrieve key-related parameters required by key-based security contexts.|BSL_26 (Retrieving Key Parameters)|Pass|
-BSL-SSF-4-0|The BSL shall support the security contexts identified in RFC 9173.|BLS_27 (Supporting Security Contexts)|Pass|
+BSL-SSF-4-0|The BSL shall support the security contexts identified in RFC 9173.|BSL_27 (Supporting Security Contexts)|Pass|
 BSL-SSF-4-1|The BSL shall support the use of the BCB-AES-GCM default security context [RFC 9173] for BCB-confidentiality security operations.|BSL_28 (Supporting BCB AES GCM)|Pass|
 BSL-SSF-4-2|The BSL shall support the use of the BIB-HMAC-SHA default security context [RFC 9173] for bib-integrity security operations.|BSL_29 (Supporting BIB HMAC SHA)|Pass|
 BSL-ERR-1-0|The BSL shall indicate to the BPA the result (e.g. success, failure, or error) of each attempted security operation.|BSL_30 (Results of Operation)|Pass|
@@ -172,7 +172,7 @@ BSL-ADP-4-0|The BSL crypto function interface shall be stateless.|BSL_87 (Statel
 
 # 5. Improvements
 
-These sustaining activities are issues identified by the label [`enhancement`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Aenhancement) in the source repository.
+These improvements are issues identified by the label [`enhancement`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Aenhancement) in the source repository.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
@@ -186,7 +186,7 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 # 6. Defect Corrections
 
-These sustaining activities are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository.
+These defect corrections are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
