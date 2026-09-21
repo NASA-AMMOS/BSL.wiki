@@ -94,7 +94,7 @@ Specific issues with the `enhancement` label completed this release cycle:
 | [#132 Support for BPSec COSE context](https://github.com/NASA-AMMOS/BSL/issues/132) | | yes | v2.0
 | [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1
 | [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0
-| [#201 Add png-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) |  | no | v2.0
+| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) |  | no | v2.0
 
 Total: 13
 
@@ -143,10 +143,11 @@ Specific issues with the `sustainment` label completed this release cycle:
 | [#205 Constrain Mock BPA for QCBOR issue 379](https://github.com/NASA-AMMOS/BSL/issues/205) |  | no | v2.0
 | [#207 SecOutcome allocation serves no purpose and wasted memory](https://github.com/NASA-AMMOS/BSL/issues/207) |  | no | v2.0
 | [#222 All headers should have C++ extern block](https://github.com/NASA-AMMOS/BSL/issues/222) |  | no | v2.0
+| [#223 JSON policy provider: event_set parsed from “root” rather than “policyrule_set”](https://github.com/NASA-AMMOS/BSL/issues/223) |  | no | v2.0
 | [#228 pkg-config related suggestions](https://github.com/NASA-AMMOS/BSL/issues/228) |  | no | v2.0
 | [#245 Need a SW-crypto key store interface to allow persistence](https://github.com/NASA-AMMOS/BSL/issues/245) | ION | yes | v2.0
 
-Total: 21
+Total: 22
 
 # 9. Other
 
@@ -156,12 +157,9 @@ Specific issues with the `documentation` label completed this release cycle:
 |--|--|--|--
 | [#146 Update SRD](https://github.com/NASA-AMMOS/BSL/issues/146) |  | no | v2.0
 | [#147 Update User Guide](https://github.com/NASA-AMMOS/BSL/issues/147) | | no | v2.0
-| [#223 JSON policy provider: event_set parsed from “root” rather than “policyrule_set”](https://github.com/NASA-AMMOS/BSL/issues/223) |  | no | v2.0
 | [#256 Fix in-source documentation for Sample Policy Provider](https://github.com/NASA-AMMOS/BSL/issues/256) | | no | v2.0
 
-Total: 4
-
-Note: RLI #147 "Update User Guide" is still open and therefore not listed in this table because updates to the Product and User Guide are not due until 9/24/2026.
+Total: 3
 
 # 10. Test Objectives
 
@@ -189,7 +187,7 @@ BSL requirements are verified via two Key Test Cases/Types:
 The test team performs black box testing through a simulated Bundle Protocol Agent called the Mock BPA. Testers input a predefined bundle hex string into the Mock BPA and observe the resultant bundle modified by the BSL and outputted by the BPA. An example case for such usage is when a block needs to be removed from a bundle.
 
 ## Unit Tests
-Since BSL is a library it contains some functionality that is not visible using the Mock BPA only. For those tests, the test teams reuses unit tests created by the software developers. These unit tests are independently reviewed by the test team to ensure that the tests operate as defined
+Since BSL is a library it contains some functionality that is not visible using the Mock BPA only. For those tests, the test team reuses unit tests created by the software developers. These unit tests are independently reviewed by the test team to ensure that the tests operate as defined.
 
 There are no requirements or expectations about integrating with any particular real BPA or any multiple node test cases.
 
@@ -218,7 +216,7 @@ For test effort amount, the estimate is that each test will likely take a minima
 
 There are no external organization dependencies.
 
-# 15. Test Constraint And Risks
+# 15. Test Constraints And Risks
 
 Because the BSL is a library and its Mock BPA can operate in isolation, testing doesn't require external systems or resources. The lack of constraints means there are no risks to being able to execute the tests. 
 
@@ -243,8 +241,8 @@ The following table contains any RLIs that were completed this release cycle but
  [#221 BSL does not cleanly handle unknown context ID](https://github.com/NASA-AMMOS/BSL/issues/221) |  | no | v2.0 | bug (CRIT-4)
 | [#222 All headers should have C++ extern block](https://github.com/NASA-AMMOS/BSL/issues/222) |  | no | v2.0 | sustainment
 | [#223 JSON policy provider: event_set parsed from "root" rather than "policyrule_set"](https://github.com/NASA-AMMOS/BSL/issues/223) | | no | v2.0 | sustainment
-| [#228 pkg-config related suggestions](https://github.com/NASA-AMMOS/BSL/issues/228) | ION | yes | v2.0 | bug (CRIT-3)
-| [#230 Crypto key. handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) | | yes | v2.0 | bug (CRIT-3)
+| [#228 pkg-config related suggestions](https://github.com/NASA-AMMOS/BSL/issues/228) | ION | yes | v2.0 | sustainment
+| [#230 Crypto key. handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) | | yes | v2.0 | bug (CRIT-4)
 | [#243 Casting size_t * to int * in BSL_Crypto_UnwrapKey() is unsafe on Solaris SPARC](https://github.com/NASA-AMMOS/BSL/issues/243) | ION | yes | v2.0 | bug (CRIT-3)
 | [#245 Need a SW-crypto key store interface to allow persistence](https://github.com/NASA-AMMOS/BSL/issues/245) | | no | v2.0 | sustainment
 | [#248 Install public headers with fine-grained selection](https://github.com/NASA-AMMOS/BSL/issues/248) | | no | v2.0 | bug (CRIT-4)
@@ -260,6 +258,6 @@ This table compares the number of RLIs completed vs. the number of RLIs currentl
 |--|--|--|
 | Enhancement | 13 | 13
 | Defect (bug) | 5 | 11
-| Sustainment | 12 | 21
-| Other (documentation) | 3 | 4
+| Sustainment | 12 | 22
+| Other (documentation) | 3 | 3
 | Total | 33 | 49
