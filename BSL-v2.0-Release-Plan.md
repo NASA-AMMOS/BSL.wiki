@@ -201,6 +201,6 @@ Total: 10
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
-| Second Approval | 0 | 13 | 5 | 12 | 3 | 0 |
-| TRR |  |  |  |  |  |  |
-| DDR |  |  |  |  |  |  |
+| Second Approval | 0 | 13 | 5 | 12 | 3 | 0
+| TRR | 0 | 13 | 5 | 12 | 3 | 0
+| DDR | 0 | 15 | 28 | 39 | 19 | 0
