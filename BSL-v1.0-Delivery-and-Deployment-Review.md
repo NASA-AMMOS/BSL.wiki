@@ -39,7 +39,7 @@ BPSec Task Implementation Plan | DOC-005726 | Released
 BPSec Concept of Operations | DOC-005727 | Released
 BPSec Software Requirements Document | DOC-005735 | Released
 BPSec Software Design Document | DOC-005734 | Released
-BPSec Software Interface Specifications | DOC-005735 | Released
+BPSec Software Interface Specifications | DOC-005835 | Released
 BPSec 1.0 Test Specification | DOC-005849 | Released
 BPSec 1.0 Test Plan | DOC-005848 | Released
 BPSec 1.0 Test Report | DOC-005850 | In Review
