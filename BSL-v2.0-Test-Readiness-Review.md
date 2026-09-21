@@ -216,7 +216,7 @@ For test effort amount, the estimate is that each test will likely take a minima
 
 There are no external organization dependencies.
 
-# 15. Test Constraints And Risks
+# 15. Test Constraint And Risks
 
 Because the BSL is a library and its Mock BPA can operate in isolation, testing doesn't require external systems or resources. The lack of constraints means there are no risks to being able to execute the tests. 
 
