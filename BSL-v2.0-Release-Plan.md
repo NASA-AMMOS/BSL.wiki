@@ -220,7 +220,7 @@ The following RLIs were de-scoped as of DDR:
 | [#66 Move function headers from Private.h to respective .h](https://github.com/NASA-AMMOS/BSL/issues/66) |  | no | v2.0 | enhancement |
 | [#122 Better handling of Valgrind false-positive](https://github.com/NASA-AMMOS/BSL/issues/122) |  | no | v1.1 | sustainment
 
-Total: 9
+Total: 6
 
 Aside from #37 and #122 which were closed as OBE/Not Planned, these RLIs were determined to be unnecessary for either release, and none were needed by any customer or user.
 
