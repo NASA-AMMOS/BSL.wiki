@@ -241,10 +241,13 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 
 # 9. Additional Testing
-Early integration support has been provided by the ION project.
+
+Early integration support has been provided by the ION project and Unibo-BP project.
+This level of integration testing is performed outside the BSL project and communicated back via GitHub issue tickets.
 
 # 10. Test Case Explanations
-All tests passed.
+
+All tests passed, details on specific cases is given in the Test Plan document.
 
 # 11. Software Status
 
@@ -306,7 +309,7 @@ The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%2
 | [CRIT-1](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-1) | 0
 | [CRIT-2](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-2) | 0
 | [CRIT-3](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-3) | 1
-| [CRIT-4](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | 4
+| [CRIT-4](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | 3
 
 # 14. Action Item Status
 
