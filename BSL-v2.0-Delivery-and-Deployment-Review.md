@@ -186,18 +186,18 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 # 6. Defect Corrections
 
-These defect corrections are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository.
+These defect corrections are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository. Each defect correction was validated against the Regression suite, which includes specific associated verification procedure(s), if applicable.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
 209|Logging at DEBUG level always filtered out | BSL_65 | Pass
 212|Security operation option injection susceptibility | | 
-221|BSL does not cleanly handle unknown context ID |  | 
+221|BSL does not cleanly handle unknown context ID | BSL_71 | Pass
 230|Crypto key handles need to be reference counted | BSL_53 | Pass 
 243|Casting in BSL_Crypto_UnwrapKey() is unsafe on Solaris SPARC | BSL_57 | Pass | 
-248|Install public headers with fine-grained selection |  | 
-270|Uninitialized BSL_Data_t btsd_copy used when a block's btsd_len is 0 |  | 
-283|Policy options ignored for default contexts variant and IPPT/AAD scope |  | 
+248|Install public headers with fine-grained selection | Regression | Pass 
+270|Uninitialized BSL_Data_t btsd_copy used when a block's btsd_len is 0 | BSL_12 | Pass 
+283|Policy options ignored for default contexts variant and IPPT/AAD scope | BSL_62 | Pass
 295|Sample PP rule_id and desc are being conflated |  | 
 296|Sample PP unsafe unchecked uses of c-string pointers |  | 
 301|Test too-short and too-long wrapped key cases for SC 1 and 2 |  | 
