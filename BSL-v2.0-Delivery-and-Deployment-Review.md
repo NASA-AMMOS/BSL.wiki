@@ -305,13 +305,14 @@ The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%2
 | 254 | Do not accept/validate BIB if a different BCB is targeting that BIB | CRIT-3
 | 328 | No way to chain policy operations after some are executed | CRIT-4
 | 330 | Support authtag concatenation to ciphertext at source | CRIT-4
+| 345 | No ability to deterministically control some SC 1 and 2 behavior | CRIT-4
 
 | Criticality | Count
 | --- | :--
 | [CRIT-1](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-1) | 0
 | [CRIT-2](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-2) | 0
 | [CRIT-3](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-3) | 1
-| [CRIT-4](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | 4
+| [CRIT-4](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | 5
 
 # 14. Action Item Status
 
