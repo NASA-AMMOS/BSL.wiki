@@ -86,9 +86,9 @@ Specific issues with `enhancement` label:
 | Ticket | Customer | Security-related | Release | Deviation
 |--|--|--|--|--|
 | [#47 Mock BPA add warnings about transmitted or received bundle constraints](https://github.com/NASA-AMMOS/BSL/issues/47) |  | no | v1.1.0
-| [#49 Optimize SecOps to combine into single Sec Blocks when possible](https://github.com/NASA-AMMOS/BSL/issues/49) |  | no | v2.0.0 | new
+| [#49 Optimize SecOps to combine into single Sec Blocks when possible](https://github.com/NASA-AMMOS/BSL/issues/49) |  | no | v2.0.0 |
 | [#61 get_target_block_id will not work if there are multiple blocks of target type](https://github.com/NASA-AMMOS/BSL/issues/61) |  | no | v1.1.0
-| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0.0 | new
+| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0.0 |
 | [#69 Separate notions of "Param" vs "Options"](https://github.com/NASA-AMMOS/BSL/issues/69) |  | no | v2.0.0
 | [#71 Clean up / Remove "ResponseSet"](https://github.com/NASA-AMMOS/BSL/issues/71) |  | no | v2.0.0
 | [#75 Clean up initializer lists in unit tests](https://github.com/NASA-AMMOS/BSL/issues/75) |  | no | v2.0.0
@@ -182,7 +182,7 @@ Total: 28
 Specific issues with `documentation` label (and `documentation` label only):
 
 | Ticket | Customer | Security-related | Release | Deviation
-|--|--|--|--|
+|--|--|--|--|--|
 | [#146 Update SRD](https://github.com/NASA-AMMOS/BSL/issues/146) |  | no | v2.0.0
 | [#147 Update User Guide](https://github.com/NASA-AMMOS/BSL/issues/147) |  | no | v2.0.0
 | [#256 Fix in-source documentation for Sample Policy Provider]() |  | no | v2.0.0 | new
@@ -205,18 +205,15 @@ None.
 
 ## Deviations
 
-The following RLIs were de-scoped as of June 2026:
+The following RLIs were de-scoped as of DDR:
 
 | Ticket | Customer | Security-related | (Intended) Release | Type |
 |--|--|--|--|--|
 | [#33 Bind BPA HostDescriptors to a BSL Context](https://github.com/NASA-AMMOS/BSL/issues/33) |  | no | v2.0 | enhancement |
 | [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](https://github.com/NASA-AMMOS/BSL/issues/35) |  | no | v2.0 | enhancement |
 | [#37 Many index-based walking of linked lists](https://github.com/NASA-AMMOS/BSL/issues/37) |  | no | v2.0 | enhancement|
-| [#49 Optimize SecOps to combine into single Sec Blocks when possible](https://github.com/NASA-AMMOS/BSL/issues/49) |  | no | v2.0 | enhancement |
 | [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](https://github.com/NASA-AMMOS/BSL/issues/54) |  | no | v2.0 | enhancement |
 | [#66 Move function headers from Private.h to respective .h](https://github.com/NASA-AMMOS/BSL/issues/66) |  | no | v2.0 | enhancement |
-| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0 | enhancement |
-| [#87 The BSL decodes the ASB multiple times for the same security block](https://github.com/NASA-AMMOS/BSL/issues/87) |  | no | v2.0 | sustainment |
 | [#122 Better handling of Valgrind false-positive](https://github.com/NASA-AMMOS/BSL/issues/122) |  | no | v1.1 | sustainment
 
 Total: 9
@@ -237,8 +234,26 @@ Likewise, the following table contains the RLIs that were **added** to the revis
 | [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | enhancement
 | [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | v1.1 | bug (CRIT-2)
 | [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0 | enhancement
+| [#209 Logging at DEBUG level always filtered out](https://github.com/NASA-AMMOS/BSL/issues/209) |  | no | v2.0.0 | bug
+| [#212 Security operation option injection susceptibility](https://github.com/NASA-AMMOS/BSL/issues/212) |  | yes | v2.0.0 | bug
+| [#221 BSL does not cleanly handle unknown context ID](https://github.com/NASA-AMMOS/BSL/issues/221) |  | no | v2.0.0 | bug
+| [#230 Crypto key handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) |  | no | v2.0.0 | bug
+| [#243 Casting in `BSL_Crypto_UnwrapKey()` is unsafe on Solaris SPARC](https://github.com/NASA-AMMOS/BSL/issues/243) |  | yes | v2.0.0 | bug
+| [#248 Install public headers with fine-grained selection](https://github.com/NASA-AMMOS/BSL/issues/248) |  | no | v2.0.0 | bug
+| [#253 Security blocks cannot target bundles if 'bundle is a fragment' flag (bit 0) is set](https://github.com/NASA-AMMOS/BSL/issues/253) |  | no | v2.0.0 | bug
+| [#270 Uninitialized `BSL_Data_t btsd_copy` used when a block's `btsd_len` is 0](https://github.com/NASA-AMMOS/BSL/issues/270) |  | no | v2.0.0 | bug
+| [#283 Policy options ignored for default contexts variant and IPPT/AAD scope](https://github.com/NASA-AMMOS/BSL/issues/283) |  | yes | v2.0.0 | bug
+| [#295 Sample PP rule_id and desc are being conflated](https://github.com/NASA-AMMOS/BSL/issues/295) |  | no | v2.0.0 | bug
+| [#296 Sample PP unsafe unchecked uses of c-string pointers](https://github.com/NASA-AMMOS/BSL/issues/296) |  | no | v2.0.0 | bug
+| [#301 Test too-short and too-long wrapped key cases for SC 1 and 2](https://github.com/NASA-AMMOS/BSL/issues/301) |  | yes | v1.1.2 | bug
+| [#302 Disallow non-parameter IDs from ASB content](https://github.com/NASA-AMMOS/BSL/issues/302) |  | yes | v1.1.2 | bug
+| [#313 Remove unused error counter](https://github.com/NASA-AMMOS/BSL/issues/313) |  | no | v2.0.0 | bug
+| [#315 Change policy config mutex to rwlock](https://github.com/NASA-AMMOS/BSL/issues/315) |  | no | v2.0.0 | enhancement
+| [#323 Support authtag appended to ciphertext at verify/accept](https://github.com/NASA-AMMOS/BSL/issues/323) |  | no | v2.0.0 | new
+| [#333 BSL was not using block processing flags to determine reaction to invalid ASB](https://github.com/NASA-AMMOS/BSL/issues/333) |  | no | v2.0.0 | bug
+| [#335 Security context registration cannot handle negative IDs](https://github.com/NASA-AMMOS/BSL/issues/335) |  | no | v2.0.0 | bug
 
-Total: 10
+Total: 29
 
 # Release Plan Revision
 
