@@ -1,4 +1,4 @@
-The associated repository milestones are [BSL v1.0.0](https://github.com/NASA-AMMOS/BSL/milestone/3), [BSL v1.1.1](https://github.com/NASA-AMMOS/BSL/milestone/5), [BSL v1.1.2](https://github.com/NASA-AMMOS/BSL/milestone/6), and [BSL v2.0.0](https://github.com/NASA-AMMOS/BSL/milestone/4).
+The associated repository milestones are [BSL v1.1.0](https://github.com/NASA-AMMOS/BSL/milestone/3), [BSL v1.1.1](https://github.com/NASA-AMMOS/BSL/milestone/5), [BSL v1.1.2](https://github.com/NASA-AMMOS/BSL/milestone/6), and [BSL v2.0.0](https://github.com/NASA-AMMOS/BSL/milestone/4).
 
 # Identification of Products
 
