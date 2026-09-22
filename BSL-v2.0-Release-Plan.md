@@ -18,8 +18,12 @@ This release includes the following categories of changes:
 * Addition of the BPSec COSE context
 * Align with CCSDS test vectors
 
-Note that there will be an incremental release (v1.1) for the BSL in June 2026 and a standard release (v2.0) in October 2026.
-There was also a release plan revision in June 2026 for v2.0 to de-scope certain RLIs and add in other RLIs, as per the guidelines described in the Process Deviations section below.
+> [!NOTE]
+> There is an incremental release (v1.1) for the BSL in June 2026 and a standard release (v2.0) in October 2026.
+> In parallel with the v2.0.0 release is a v1.1.2 patch release to address security issues.
+
+> [!NOTE]
+> There was also a release plan revision in June 2026 for v2.0 to de-scope certain RLIs and add in other RLIs, as per the guidelines described in the Process Deviations section below.
 
 # Release Customers
 
