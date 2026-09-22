@@ -176,13 +176,13 @@ These improvements are issues identified by the label [`enhancement`](https://gi
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
-69|Separate notions of "Param" vs "Option"
-71|Clean up / Remove "ResponseSet"
-75|Clean up initializer lists in unit tests
-132|Support for BPSec COSE context
-184|Call security context validate functions in backend security context implementation
-201|Add pkg-config file to support version detection
-315|Change policy config mutex to rwlock
+69|Separate notions of "Param" vs "Option" | Regression | Pass
+71|Clean up / Remove "ResponseSet" | Regression | Pass
+75|Clean up initializer lists in unit tests | Regression | Pass
+132|Support for BPSec COSE context | Regression | Pass
+184|Call security context validate functions in backend security context implementation | Regression | Pass
+201|Add pkg-config file to support version detection | Regression | Pass
+315|Change policy config mutex to rwlock | Regression | Pass
 
 # 6. Defect Corrections
 
@@ -210,34 +210,34 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 These sustaining activities are issues identified by the label [`sustainment`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Asustainment) in the source repository.
 
-Issue ID|Description|Verification Procedure ID|Test Status
---|--|--|:-:
-87|The BSL decodes the ASB multiple times for the same security block
-126|Improve format consistency
-170|Refactor internal structure to organize sec results by target
-171|Refactor abs sec block target list as array rather than m-list
-176|Tidying and Housekeeping of CryptoInterface.h
-178|Replace Mock BPA crc16 and crc32 functions
-181|Consider if block should be created by inspect function or backend security context (BIB/BCB Source functions)
-191|Share CMake args with dependency builds
-192|Remove DESTDIR from qcbor and unity -DCMAKE_INSTALL_PREFIX flag
-205|Constrain Mock BPA for QCBOR issue 379
-207|SecOutcome allocation serves no purpose and wastes memory
-222|All headers should have C++ extern block
-223|JSON policy provider: event_set parsed from "root" rather than "policyrule_set"
-228|pkg-config related suggestions
-245|Need a SW-crypto key store interface to allow persistence
-290|BIB attempts to verify encrypted target
-291|MockBPA block indexing list invalid after removal
-318|All uses of SeqReader need to be guarded
-319|Move bundle ref state into backend
-337|Compiler error due to OPLIST inconsistencies in Mock BPA
+Issue ID|Description|Status
+--|--|--
+87|The BSL decodes the ASB multiple times for the same security block | Completed
+126|Improve format consistency | Completed
+170|Refactor internal structure to organize sec results by target | Completed
+171|Refactor abs sec block target list as array rather than m-list | Completed
+176|Tidying and Housekeeping of CryptoInterface.h | Completed
+178|Replace Mock BPA crc16 and crc32 functions | Completed
+181|Consider if block should be created by inspect function or backend security context (BIB/BCB Source functions) | Completed
+191|Share CMake args with dependency builds | Completed
+192|Remove DESTDIR from qcbor and unity -DCMAKE_INSTALL_PREFIX flag | Completed
+205|Constrain Mock BPA for QCBOR issue 379 | Completed
+207|SecOutcome allocation serves no purpose and wastes memory | Completed
+222|All headers should have C++ extern block | Completed
+223|JSON policy provider: event_set parsed from "root" rather than "policyrule_set" | Completed
+228|pkg-config related suggestions | Completed
+245|Need a SW-crypto key store interface to allow persistence | Completed
+290|BIB attempts to verify encrypted target | Completed
+291|MockBPA block indexing list invalid after removal | Completed
+318|All uses of SeqReader need to be guarded | Completed
+319|Move bundle ref state into backend | Completed
+337|Compiler error due to OPLIST inconsistencies in Mock BPA | Completed
 
 
 # 8. Other
 
-Issue ID|Description|Verification Procedure ID|Test Status
---|--|--|:-:
+Issue ID|Description|Status
+--|--|--
 
 
 # 9. Additional Testing
