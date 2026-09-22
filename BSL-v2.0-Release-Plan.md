@@ -161,7 +161,6 @@ Specific issues with `sustainment` label:
 | [#176 Tidying and Housekeeping of CryptoInterface.h](https://github.com/NASA-AMMOS/BSL/issues/176) |  | no | v2.0.0 | new
 | [#170 Refactor internal structure to organize sec results by target]() |  | no | v2.0.0 | new
 | [#171 Refactor abs sec block target list as array rather than m-list]() |  | no | v2.0.0 | new
-| [#176 Tidying and Housekeeping of CryptoInterface.h]() |  | no | v2.0.0 | new
 | [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0.0 | new
 | [#181 Consider if block should be created by inspect function or backend security context](https://github.com/NASA-AMMOS/BSL/issues/181) |  | no | v2.0.0 | new
 | [#191 Share CMake args with dependency builds]() | COR | no | v2.0.0 | new
@@ -253,7 +252,7 @@ Likewise, the following table contains the RLIs that were **added** to the revis
 | [#302 Disallow non-parameter IDs from ASB content](https://github.com/NASA-AMMOS/BSL/issues/302) |  | yes | v1.1.2 | bug
 | [#313 Remove unused error counter](https://github.com/NASA-AMMOS/BSL/issues/313) |  | no | v2.0.0 | bug
 | [#315 Change policy config mutex to rwlock](https://github.com/NASA-AMMOS/BSL/issues/315) |  | no | v2.0.0 | enhancement
-| [#323 Support authtag appended to ciphertext at verify/accept](https://github.com/NASA-AMMOS/BSL/issues/323) |  | no | v2.0.0 | new
+| [#323 Support authtag appended to ciphertext at verify/accept](https://github.com/NASA-AMMOS/BSL/issues/323) |  | no | v2.0.0 | bug
 | [#333 BSL was not using block processing flags to determine reaction to invalid ASB](https://github.com/NASA-AMMOS/BSL/issues/333) |  | no | v2.0.0 | bug
 | [#335 Security context registration cannot handle negative IDs](https://github.com/NASA-AMMOS/BSL/issues/335) |  | no | v2.0.0 | bug
 
