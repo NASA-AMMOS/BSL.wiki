@@ -299,6 +299,7 @@ BSL v2.0 - Last Scanned on 21 September 2026.
 The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3Abug) shows bugs that are still open and not assigned a milestone.
 
 | Issue  ID | Description | Criticality
+| --- | --- | ---
 | 217 | Implement COSE_Mac use with multiple recipients | CRIT-4
 | 220 | Implement COSE_Encrypt with multiple recipients | CRIT-4
 | 254 | Do not accept/validate BIB if a different BCB is targeting that BIB | CRIT-3
