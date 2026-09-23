@@ -191,7 +191,7 @@ These defect corrections are issues identified by the label [`bug`](https://gith
 Issue ID|Description|Verification Procedure ID|Test Status
 --|--|--|:-:
 209|Logging at DEBUG level always filtered out | BSL_65 | Pass
-212|Security operation option injection susceptibility | BSL_62 | Pass 
+212|Security operation option injection susceptibility | | Pass 
 221|BSL does not cleanly handle unknown context ID | BSL_71 | Pass
 230|Crypto key handles need to be reference counted | BSL_53 | Pass 
 243|Casting in BSL_Crypto_UnwrapKey() is unsafe on Solaris SPARC | BSL_57 | Pass | 
@@ -200,7 +200,7 @@ Issue ID|Description|Verification Procedure ID|Test Status
 283|Policy options ignored for default contexts variant and IPPT/AAD scope | BSL_62 | Pass
 295|Sample PP rule_id and desc are being conflated | Regression | Pass
 296|Sample PP unsafe unchecked uses of c-string pointers | Regression | Pass 
-301|Test too-short and too-long wrapped key cases for SC 1 and 2 | BSL_26 | Pass 
+301|Test too-short and too-long wrapped key cases for SC 1 and 2 | | Pass 
 302|Disallow non-parameter IDs from ASB content | BSL_25/BSL_26 | Pass
 313|Remove unused error counter | Regression | Pass
 323|Support authtag appended to ciphertext at verify/accept | BSL_28, BSL_31 | Pass
