@@ -30,7 +30,7 @@
 | Task Manager | Madeline Farina
 | Task Lead | Brian Sipos
 | Test Lead | Joshua Stone
-| Other Stakeholders | Jay Gao (ION project), Carlo Caini (Unibo-BP)
+| Other Stakeholders | Jay Gao (ION project), Carlo Caini (Unibo-BP), Lars Baumgaertner (ESA/CCSDS)
 
 # 3. Software Overview
 The BPSec Library (BSL) is a set of software libraries (in C99) and an implementation of Bundle Protocol Security (BPSec), which is the standardized mechanism for BPv7 bundle-layer security as specified in IETF RFC 9172.
@@ -175,7 +175,7 @@ BSL-ADP-4-0|The BSL crypto function interface shall be stateless.|BSL_87 (Statel
 These improvements are issues identified by the label [`enhancement`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Aenhancement) in the source repository.
 
 Issue ID|Description|Verification Procedure ID|Test Status
---|--|--|:-:
+--:|--|--|:-:
 69|Separate notions of "Param" vs "Option" | Regression | Pass
 71|Clean up / Remove "ResponseSet" | Regression | Pass
 75|Clean up initializer lists in unit tests | Regression | Pass
@@ -189,7 +189,7 @@ Issue ID|Description|Verification Procedure ID|Test Status
 These defect corrections are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository. Each defect correction was validated against the Regression suite, which includes specific associated verification procedure(s), if applicable.
 
 Issue ID|Description|Verification Procedure ID|Test Status
---|--|--|:-:
+--:|--|--|:-:
 209|Logging at DEBUG level always filtered out | BSL_65 | Pass
 212|Security operation option injection susceptibility | BSL_26 | Pass 
 221|BSL does not cleanly handle unknown context ID | BSL_71 | Pass
@@ -213,7 +213,7 @@ Issue ID|Description|Verification Procedure ID|Test Status
 These sustaining activities are issues identified by the label [`sustainment`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Asustainment) in the source repository.
 
 Issue ID|Description|Status
---|--|--
+--:|--|:-:
 87|The BSL decodes the ASB multiple times for the same security block | Completed
 126|Improve format consistency | Completed
 170|Refactor internal structure to organize sec results by target | Completed
@@ -238,14 +238,15 @@ Issue ID|Description|Status
 
 # 8. Other
 
-Issue ID|Description|Status
---|--|--
+There are no other issues for this release cycle.
 
 
 # 9. Additional Testing
 
 Early integration support has been provided by the ION project and Unibo-BP project.
 This level of integration testing is performed outside the BSL project and communicated back via GitHub issue tickets.
+
+Portions of the BSL regression testing have been derived from CCSDS-profile test vectors used to validate implementations of that profile.
 
 # 10. Test Case Explanations
 
@@ -261,19 +262,19 @@ cloc --git --diff v1.1.0 main --match-d '/src/' '--include-lang=C,C/C++ Header'
 
 | Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
 | :-: | --: | --: | --: | --: |
-| BSL | 14065 | 10420 | 6153 | 570 |
+| BSL | 14394 | 10942 | 6159 | 601 |
 
 Test coverage was taken from the GitHub action for SonarCloud reporting, which includes unit test and Mock BPA test execution.
 
 | Source Directory | Line Rate |
 | :-- | --: |
 | `bsl/front` | 86.6%
-| `bsl/dynamic` | 85.4%
+| `bsl/dynamic` | 86.3%
 | `bsl/crypto` | 88.7%
-| `bsl/sample_pp` | 76.1%
-| `bsl/default_sc` | 73.8%
+| `bsl/sample_pp` | 76.5%
+| `bsl/default_sc` | 73.3%
 | `bsl/cose_sc` | 82.1%
-| `bsl/mock_bpa` | 85.8%
+| `bsl/mock_bpa` | 86.0%
 
 | CM Tool | CM Repository |
 | -- | -- |
@@ -320,6 +321,7 @@ The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%2
 
 | AI | Description | Status |
 | -- | -- | :-: |
+| _TBD_
 
 # 15. Deviations
 
