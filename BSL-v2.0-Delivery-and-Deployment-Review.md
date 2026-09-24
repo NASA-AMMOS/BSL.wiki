@@ -238,7 +238,14 @@ Issue ID|Description|Status
 
 # 8. Other
 
-There are no other issues for this release cycle.
+These other items are issues identified by the label [`documentation`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Adocumentation) in the source repository.
+
+Issue ID|Description|Status
+--:|--|:-:
+256 | Fix in-source documentation for Sample Policy Provider | Completed
+288 | Define a schema for Sample PP config syntax | Completed
+300 | Reconcile SECURITY.md and CONTRIBUTING.md about advisory submission | Completed
+342 | Add Doc ID to the BSL SIS | Completed
 
 
 # 9. Additional Testing
