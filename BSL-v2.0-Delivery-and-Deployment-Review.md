@@ -49,7 +49,7 @@ Title | Document Number | Status
 -- | -- | --
 BSL Task Implementation Plan | DOC-005726 | Released
 BSL Concept of Operations | DOC-005727 | Released
-BSL Software Requirements Document | DOC-005735 | Released
+BSL Software Requirements Document | DOC-005735 rev A | In Review
 BSL Software Design Document | DOC-005734 | Released
 BSL Software Interface Specifications | DOC-005835 | Released
 BSL 2.0 Test Plan | DOC-005849 rev A | In Review
