@@ -56,8 +56,8 @@ BSL 2.0 Test Plan | DOC-005849 rev A | In Review
 BSL 2.0 Test Specification | DOC-005848 rev A | In Review
 BSL 2.0 Test Report | DOC-005850 rev A | In Review
 BSL 2.0 Release Description Document | DOC-005923 rev B | In Review
-BSL Product Guide | DOC-005922 rev B | In Review
-BSL User Guide | DOC-005921 rev B | In Review
+BSL Product Guide | DOC-005921 rev B | In Review
+BSL User Guide | DOC-005922 rev B | In Review
 
 # 4. Requirements
 
