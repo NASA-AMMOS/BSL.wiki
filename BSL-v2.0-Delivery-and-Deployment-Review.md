@@ -50,13 +50,13 @@ BSL Task Implementation Plan | DOC-005726 | Released
 BSL Concept of Operations | DOC-005727 | Released
 BSL Software Requirements Document | DOC-005735 rev A | Released
 BSL Software Design Document | DOC-005734 | Released
-BSL Software Interface Specifications | DOC-005835 rev B | In Review
-BSL 2.0 Test Plan | DOC-005849 rev A | In Review
-BSL 2.0 Test Specification | DOC-005848 rev A | In Review
-BSL 2.0 Test Report | DOC-005850 rev A | In Review
-BSL 2.0 Release Description Document | DOC-005923 rev B | In Review
-BSL Product Guide | DOC-005921 rev B | In Review
-BSL User Guide | DOC-005922 rev B | In Review
+BSL v2.0 Software Interface Specifications | DOC-005525 | In Review
+BSL v2.0 Test Plan | DOC-005394 | In Review
+BSL v2.0 Test Specification | DOC-005407 | In Review
+BSL v2.0 Test Report | DOC-005526 | In Review
+BSL v2.0 Release Description Document | DOC-005527 | In Review
+BSL v2.0 Product Guide | DOC-005523 | In Review
+BSL v2.0 User Guide | DOC-005524 | In Review
 
 # 4. Requirements
 
