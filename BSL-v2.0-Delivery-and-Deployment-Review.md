@@ -388,7 +388,7 @@ The [GitHub ticket list](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%2
 
 | AI | Description | Status |
 | -- | -- | :-: |
-| _TBD_
+| _N/A_
 
 # 15. Deviations
 
