@@ -209,7 +209,28 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 # 7. Sustaining Activities
 
-These sustaining activities are issues identified by the label [`sustainment`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Asustainment) in the source repository.
+These sustaining activities are issues identified by the label [`sustainment`](https://github.com/orgs/NASA-AMMOS/projects/12/views/7?sliceBy%5Bvalue%5D=sustainment) in the source repository.
+
+The following are issues for the v1.1.0 milestone.
+
+Issue ID|Description|Status
+--:|--|:-:
+24| Remove block count limit in mock BPA | Completed
+36| bsl_mock_encode_bundle() should not be sorting blocks | Completed
+67| SHA Variant should be uint64_t, not size_t | Completed
+125| RPM packaging discrepancies | Completed
+130| Move test keys out of source tree | Completed
+152| BCB source should set sec block number in sec oper (backend sec ctx) | Completed
+153| Update MockBPA tests to send to overlayer socket; update test policy to appin loc | Completed
+164| Move JSON policy parsing out of Mock BPA to Sample PP | Completed
+
+The following are issues for the v1.1.2 milestone.
+
+Issue ID|Description|Status
+--:|--|:-:
+337| Compiler error due to OPLIST inconsistencies in Mock BPA | Completed
+
+The following are issues for the v2.0.0 milestone.
 
 Issue ID|Description|Status
 --:|--|:-:
