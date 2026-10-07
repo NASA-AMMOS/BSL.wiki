@@ -187,7 +187,6 @@ Specific issues with `documentation` label (and `documentation` label only):
 | Ticket | Customer | Security-related | Release | Deviation
 |--|--|--|--|--|
 | [#146 Update SRD](../issues/146) |  | no | v2.0.0
-| [#147 Update User Guide](../issues/147) |  | no | v2.0.0
 | [#256 Fix in-source documentation for Sample Policy Provider](../issues/256) |  | no | v2.0.0 | new
 | [#288 Define a schema for Sample PP config syntax](../issues/288) |  | no | v2.0.0 | new
 | [#300 Reconcile SECURITY.md and CONTRIBUTING.md about advisory submission](../issues/300) |  | no | v2.0.0 | new
@@ -218,8 +217,9 @@ The following RLIs were de-scoped as of DDR:
 | [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](../issues/54) |  | no | v2.0 | enhancement |
 | [#66 Move function headers from Private.h to respective .h](../issues/66) |  | no | v2.0 | enhancement |
 | [#122 Better handling of Valgrind false-positive](../issues/122) |  | no | v1.1 | sustainment
+| [#147 Update User Guide](../issues/147) |  | no | v2.0.0 | documentation
 
-Total: 6
+Total: 7
 
 Aside from #37 and #122 which were closed as OBE/Not Planned, these RLIs were determined to be unnecessary for either release, and none were needed by any customer or user.
 
@@ -265,4 +265,4 @@ Total: 29
 | First Approval (MGSSAITS-1665) | 0 | 18 | 3 | 8 | 3 | 0
 | Second Approval | 0 | 13 | 5 | 12 | 3 | 0
 | TRR | 0 | 13 | 5 | 12 | 3 | 0
-| DDR | 0 | 16 | 22 | 28 | 6 | 0
+| DDR | 0 | 16 | 22 | 28 | 5 | 0
