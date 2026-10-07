@@ -171,7 +171,21 @@ BSL-ADP-4-0|The BSL crypto function interface shall be stateless.|BSL_87 (Statel
 
 # 5. Improvements
 
-These improvements are issues identified by the label [`enhancement`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Aenhancement) in the source repository.
+These improvements are issues identified by the label [`enhancement`](https://github.com/orgs/NASA-AMMOS/projects/12/views/7?sliceBy%5Bvalue%5D=enhancement) in the source repository.
+
+The following are issues for the v1.1.0 milestone.
+
+Issue ID|Description|Verification Procedure ID|Test Status
+--:|--|--|:-:
+47| Mock BPA add warnings about transmitted or received bundle constraints | Regression | Pass
+61| get_target_block_id will not work if there are multiple blocks of target type | Regression | Pass
+76| Create Init functions for structs in unit tests | Regression | Pass
+81| BSLP_PolicyProvider_t Should have an Init / API | Regression | Pass
+109| Refactor JSON to only parse file(s) once in MockBPA | Regression | Pass
+110| Better managing of keys in Crypto Library key registry | Regression | Pass
+135| Add option for integration into ION | Regression | Pass
+
+The following are issues for the v2.0.0 milestone.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --:|--|--|:-:
@@ -185,7 +199,32 @@ Issue ID|Description|Verification Procedure ID|Test Status
 
 # 6. Defect Corrections
 
-These defect corrections are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository. Each defect correction was validated against the Regression suite, which includes specific associated verification procedure(s), if applicable.
+These defect corrections are issues identified by the label [`bug`](https://github.com/orgs/NASA-AMMOS/projects/12/views/7?sliceBy%5Bvalue%5D=bug) in the source repository.
+Each defect correction was validated against the Regression suite, which includes specific associated verification procedure(s), if applicable.
+
+The following are issues for the v1.1.0 milestone.
+
+Issue ID|Description|Verification Procedure ID|Test Status
+--:|--|--|:-:
+123| Move log writer thread into host / Mock BPA | Regression | Pass
+133| Support memory management through callbacks | Regression | Pass
+134| Add ifndef checks to CHK* #defines | Regression | Pass
+151| Fix BCB verifier role | BSL_28 | Pass
+
+The following are issues for the v1.1.1 milestone.
+
+Issue ID|Description|Verification Procedure ID|Test Status
+--:|--|--|:-:
+197| Fix finalize call in BCB decrypt | BSL_28 | Pass
+
+The following are issues for the v1.1.2 milestone.
+
+Issue ID|Description|Verification Procedure ID|Test Status
+--:|--|--|:-:
+301| Test too-short and too-long wrapped key cases for SC 1 and 2 | Regression | Pass
+302| Disallow non-parameter IDs from ASB content | Regression | Pass
+
+The following are issues for the v2.0.0 milestone.
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --:|--|--|:-:
