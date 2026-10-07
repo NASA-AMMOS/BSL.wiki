@@ -297,10 +297,11 @@ Issue ID|Description|Status
 
 # 8. Other
 
-These other items are issues identified by the label [`documentation`](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Adocumentation) in the source repository.
+These other items are issues identified by the label [`documentation`](https://github.com/orgs/NASA-AMMOS/projects/12/views/7?sliceBy%5Bvalue%5D=documentation) in the source repository.
 
 Issue ID|Description|Status
 --:|--|:-:
+146 | Update SRD | Completed
 256 | Fix in-source documentation for Sample Policy Provider | Completed
 288 | Define a schema for Sample PP config syntax | Completed
 300 | Reconcile SECURITY.md and CONTRIBUTING.md about advisory submission | Completed
