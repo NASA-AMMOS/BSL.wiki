@@ -1,4 +1,4 @@
-The associated repository milestones are [BSL v1.1.0](https://github.com/NASA-AMMOS/BSL/milestone/3), [BSL v1.1.1](https://github.com/NASA-AMMOS/BSL/milestone/5), [BSL v1.1.2](https://github.com/NASA-AMMOS/BSL/milestone/6), and [BSL v2.0.0](https://github.com/NASA-AMMOS/BSL/milestone/4).
+The associated repository milestones are [BSL v1.1.0](../milestone/3), [BSL v1.1.1](../milestone/5), [BSL v1.1.2](../milestone/6), and [BSL v2.0.0](../milestone/4).
 
 # Identification of Products
 
@@ -89,22 +89,22 @@ Specific issues with `enhancement` label:
 
 | Ticket | Customer | Security-related | Release | Deviation
 |--|--|--|--|--|
-| [#47 Mock BPA add warnings about transmitted or received bundle constraints](https://github.com/NASA-AMMOS/BSL/issues/47) |  | no | v1.1.0
-| [#49 Optimize SecOps to combine into single Sec Blocks when possible](https://github.com/NASA-AMMOS/BSL/issues/49) |  | no | v2.0.0 |
-| [#61 get_target_block_id will not work if there are multiple blocks of target type](https://github.com/NASA-AMMOS/BSL/issues/61) |  | no | v1.1.0
-| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](https://github.com/NASA-AMMOS/BSL/issues/68) |  | no | v2.0.0 |
-| [#69 Separate notions of "Param" vs "Options"](https://github.com/NASA-AMMOS/BSL/issues/69) |  | no | v2.0.0
-| [#71 Clean up / Remove "ResponseSet"](https://github.com/NASA-AMMOS/BSL/issues/71) |  | no | v2.0.0
-| [#75 Clean up initializer lists in unit tests](https://github.com/NASA-AMMOS/BSL/issues/75) |  | no | v2.0.0
-| [#76 Create Init functions for structs in unit tests](https://github.com/NASA-AMMOS/BSL/issues/76) |  | no | v1.1.0
-| [#81 BSLP_PolicyProvider_t Should have an Init/API](https://github.com/NASA-AMMOS/BSL/issues/81) |  | no | v1.1.0
-| [#109 Refactor JSON to only parse file(s) once in MockBPA](https://github.com/NASA-AMMOS/BSL/issues/109) | ION | no | v1.1.0
-| [#110 Better managing of keys in Crypto Library key registry](https://github.com/NASA-AMMOS/BSL/issues/110) |  | no | v1.1.0
-| [#132 Support for BPSec COSE context](https://github.com/NASA-AMMOS/BSL/issues/132) |  | no | v2.0.0
-| [#135 Add option for integration into ION](https://github.com/NASA-AMMOS/BSL/issues/135) | ION | no | v1.1.0
-| [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0.0 | new
-| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0.0 | new
-| [#315 Change policy config mutex to rwlock](https://github.com/NASA-AMMOS/BSL/issues/315) |  | no | v2.0.0 | new
+| [#47 Mock BPA add warnings about transmitted or received bundle constraints](../issues/47) |  | no | v1.1.0
+| [#49 Optimize SecOps to combine into single Sec Blocks when possible](../issues/49) |  | no | v2.0.0 |
+| [#61 get_target_block_id will not work if there are multiple blocks of target type](../issues/61) |  | no | v1.1.0
+| [#68 Index "Realized" SecOps & Existing Bundle SecOps in policy provider](../issues/68) |  | no | v2.0.0 |
+| [#69 Separate notions of "Param" vs "Options"](../issues/69) |  | no | v2.0.0
+| [#71 Clean up / Remove "ResponseSet"](../issues/71) |  | no | v2.0.0
+| [#75 Clean up initializer lists in unit tests](../issues/75) |  | no | v2.0.0
+| [#76 Create Init functions for structs in unit tests](../issues/76) |  | no | v1.1.0
+| [#81 BSLP_PolicyProvider_t Should have an Init/API](../issues/81) |  | no | v1.1.0
+| [#109 Refactor JSON to only parse file(s) once in MockBPA](../issues/109) | ION | no | v1.1.0
+| [#110 Better managing of keys in Crypto Library key registry](../issues/110) |  | no | v1.1.0
+| [#132 Support for BPSec COSE context](../issues/132) |  | no | v2.0.0
+| [#135 Add option for integration into ION](../issues/135) | ION | no | v1.1.0
+| [#184 Call security context validate functions in backend security context implementation](../issues/184) |  | no | v2.0.0 | new
+| [#201 Add pkg-config file to support version detection](../issues/201) | ION | no | v2.0.0 | new
+| [#315 Change policy config mutex to rwlock](../issues/315) |  | no | v2.0.0 | new
 
 Total: 16
 
@@ -116,28 +116,28 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Security-related | Criticality | Release | Deviation |
 |--|--|--|--|--|--|
-| [#123 Move log writer thread into host/Mock BPA](https://github.com/NASA-AMMOS/BSL/issues/123) | ION | no | CRIT-3 | v1.1.0 | 
-| [#133 Support memory management through callbacks](https://github.com/NASA-AMMOS/BSL/issues/133) | ION | no | CRIT-3 | v1.1.0 |
-| [#134 Add ifndef checks to CHK* #defines](https://github.com/NASA-AMMOS/BSL/issues/134) | ION | no | CRIT-3 | v1.1.0 |
-| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | CRIT-2 | v1.1.0 | new
-| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | CRIT-2 | v1.1.1 | new
-| [#209 Logging at DEBUG level always filtered out](https://github.com/NASA-AMMOS/BSL/issues/209) |  | no | CRIT-4 | v2.0.0 | new
-| [#212 Security operation option injection susceptibility](https://github.com/NASA-AMMOS/BSL/issues/212) |  | yes | CRIT-4 | v2.0.0 | new
-| [#221 BSL does not cleanly handle unknown context ID](https://github.com/NASA-AMMOS/BSL/issues/221) |  | no | CRIT-4 | v2.0.0 | new
-| [#230 Crypto key handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) |  | no | CRIT-4 | v2.0.0 | new
-| [#243 Casting in `BSL_Crypto_UnwrapKey()` is unsafe on Solaris SPARC](https://github.com/NASA-AMMOS/BSL/issues/243) |  | yes | CRIT-3 | v2.0.0 | new
-| [#248 Install public headers with fine-grained selection](https://github.com/NASA-AMMOS/BSL/issues/248) |  | no | CRIT-4 | v2.0.0 | new
-| [#253 Security blocks cannot target bundles if 'bundle is a fragment' flag (bit 0) is set](https://github.com/NASA-AMMOS/BSL/issues/253) |  | no | CRIT-4 | v2.0.0 | new
-| [#270 Uninitialized `BSL_Data_t btsd_copy` used when a block's `btsd_len` is 0](https://github.com/NASA-AMMOS/BSL/issues/270) |  | no | CRIT-3 | v2.0.0 | new
-| [#283 Policy options ignored for default contexts variant and IPPT/AAD scope](https://github.com/NASA-AMMOS/BSL/issues/283) |  | yes | CRIT-4 | v2.0.0 | new
-| [#295 Sample PP rule_id and desc are being conflated](https://github.com/NASA-AMMOS/BSL/issues/295) |  | no | CRIT-4 | v2.0.0 | new
-| [#296 Sample PP unsafe unchecked uses of c-string pointers](https://github.com/NASA-AMMOS/BSL/issues/296) |  | no | CRIT-4 | v2.0.0 | new
-| [#301 Test too-short and too-long wrapped key cases for SC 1 and 2](https://github.com/NASA-AMMOS/BSL/issues/301) |  | yes | CRIT-3 | v1.1.2 | new
-| [#302 Disallow non-parameter IDs from ASB content](https://github.com/NASA-AMMOS/BSL/issues/302) |  | yes | CRIT-3 | v1.1.2 | new
-| [#313 Remove unused error counter](https://github.com/NASA-AMMOS/BSL/issues/313) |  | no | CRIT-4 | v2.0.0 | new
-| [#323 Support authtag appended to ciphertext at verify/accept](https://github.com/NASA-AMMOS/BSL/issues/323) |  | no | CRIT-4 | v2.0.0 | new
-| [#333 BSL was not using block processing flags to determine reaction to invalid ASB](https://github.com/NASA-AMMOS/BSL/issues/333) |  | no | CRIT-4 | v2.0.0 | new
-| [#335 Security context registration cannot handle negative IDs](https://github.com/NASA-AMMOS/BSL/issues/335) |  | no | CRIT-3 | v2.0.0 | new
+| [#123 Move log writer thread into host/Mock BPA](../issues/123) | ION | no | CRIT-3 | v1.1.0 | 
+| [#133 Support memory management through callbacks](../issues/133) | ION | no | CRIT-3 | v1.1.0 |
+| [#134 Add ifndef checks to CHK* #defines](../issues/134) | ION | no | CRIT-3 | v1.1.0 |
+| [#151 Fix BCB verifier role](../issues/151) |  | yes | CRIT-2 | v1.1.0 | new
+| [#197 Fix finalize call in BCB decrypt](../issues/197) |  | yes | CRIT-2 | v1.1.1 | new
+| [#209 Logging at DEBUG level always filtered out](../issues/209) |  | no | CRIT-4 | v2.0.0 | new
+| [#212 Security operation option injection susceptibility](../issues/212) |  | yes | CRIT-4 | v2.0.0 | new
+| [#221 BSL does not cleanly handle unknown context ID](../issues/221) |  | no | CRIT-4 | v2.0.0 | new
+| [#230 Crypto key handles need to be reference counted](../issues/230) |  | no | CRIT-4 | v2.0.0 | new
+| [#243 Casting in `BSL_Crypto_UnwrapKey()` is unsafe on Solaris SPARC](../issues/243) |  | yes | CRIT-3 | v2.0.0 | new
+| [#248 Install public headers with fine-grained selection](../issues/248) |  | no | CRIT-4 | v2.0.0 | new
+| [#253 Security blocks cannot target bundles if 'bundle is a fragment' flag (bit 0) is set](../issues/253) |  | no | CRIT-4 | v2.0.0 | new
+| [#270 Uninitialized `BSL_Data_t btsd_copy` used when a block's `btsd_len` is 0](../issues/270) |  | no | CRIT-3 | v2.0.0 | new
+| [#283 Policy options ignored for default contexts variant and IPPT/AAD scope](../issues/283) |  | yes | CRIT-4 | v2.0.0 | new
+| [#295 Sample PP rule_id and desc are being conflated](../issues/295) |  | no | CRIT-4 | v2.0.0 | new
+| [#296 Sample PP unsafe unchecked uses of c-string pointers](../issues/296) |  | no | CRIT-4 | v2.0.0 | new
+| [#301 Test too-short and too-long wrapped key cases for SC 1 and 2](../issues/301) |  | yes | CRIT-3 | v1.1.2 | new
+| [#302 Disallow non-parameter IDs from ASB content](../issues/302) |  | yes | CRIT-3 | v1.1.2 | new
+| [#313 Remove unused error counter](../issues/313) |  | no | CRIT-4 | v2.0.0 | new
+| [#323 Support authtag appended to ciphertext at verify/accept](../issues/323) |  | no | CRIT-4 | v2.0.0 | new
+| [#333 BSL was not using block processing flags to determine reaction to invalid ASB](../issues/333) |  | no | CRIT-4 | v2.0.0 | new
+| [#335 Security context registration cannot handle negative IDs](../issues/335) |  | no | CRIT-3 | v2.0.0 | new
 
 Total: 22
 
@@ -148,34 +148,34 @@ Specific issues with `sustainment` label:
 
 | Ticket | Customer | Security-related | Release | Deviation |
 |--|--|--|--|--|
-| [#24 Remove block count limit in mock BPA](https://github.com/NASA-AMMOS/BSL/issues/24) |  | no | v1.1.0 |
-| [#36 bsl_mock_encode_bundle() should not be sorting blocks](https://github.com/NASA-AMMOS/BSL/issues/36) |  | no | v1.1.0 |
-| [#67 SHA Variant should be uint64_t, not size_t](https://github.com/NASA-AMMOS/BSL/issues/67) |  | no | v1.1.0 |
-| [#87 The BSL decodes the ASB multiple times for the same security block]() |  | no | v2.0.0 | new
-| [#125 RPM packaging discrepancies](https://github.com/NASA-AMMOS/BSL/issues/125) |  | no | v1.1.0 |
-| [#126 Improve format consistency](https://github.com/NASA-AMMOS/BSL/issues/126) |  | no | v2.0.0 |
-| [#130 Move test keys out of source tree](https://github.com/NASA-AMMOS/BSL/issues/130) |  | no | v1.1.0 |
-| [#152 BCB source should set sec block number in sec oper](https://github.com/NASA-AMMOS/BSL/issues/152) |  | no | v1.1.0 | new 
-| [#153 Update MockBPA tests to send to overlayer socket; update test policy to appin loc](https://github.com/NASA-AMMOS/BSL/issues/153) |  | no | v1.1.0 | new 
-| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](https://github.com/NASA-AMMOS/BSL/issues/164) |  | no | v1.1.0 | new 
-| [#176 Tidying and Housekeeping of CryptoInterface.h](https://github.com/NASA-AMMOS/BSL/issues/176) |  | no | v2.0.0 | new
-| [#170 Refactor internal structure to organize sec results by target]() |  | no | v2.0.0 | new
-| [#171 Refactor abs sec block target list as array rather than m-list]() |  | no | v2.0.0 | new
-| [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0.0 | new
-| [#181 Consider if block should be created by inspect function or backend security context](https://github.com/NASA-AMMOS/BSL/issues/181) |  | no | v2.0.0 | new
-| [#191 Share CMake args with dependency builds]() | COR | no | v2.0.0 | new
-| [#192 Remove DESTDIR from qcbor and unity -DCMAKE_INSTALL_PREFIX flag]() | COR | no | v2.0.0 | new
-| [#205 Constrain Mock BPA for QCBOR issue 379]() |  | no | v2.0.0 | new
-| [#207 SecOutcome allocation serves no purpose and wastes memory]() |  | no | v2.0.0 | new
-| [#222 All headers should have C++ extern block]() | COR | no | v2.0.0 | new
-| [#223 JSON policy provider: event_set parsed from "root" rather than "policyrule_set"]() |  | no | v2.0.0 | new
-| [#228 pkg-config related suggestions]() | ION | no | v2.0.0 | new
-| [#245 Need a SW-crypto key store interface to allow persistence]() | ION | no | v2.0.0 | new
-| [#290 BIB attempts to verify encrypted target]() |  | no | v2.0.0 | new
-| [#291 MockBPA block indexing list invalid after removal]() |  | no | v2.0.0 | new
-| [#318 All uses of SeqReader need to be guarded]() |  | no | v2.0.0 | new
-| [#319 Move bundle ref state into backend]() |  | no | v2.0.0 | new
-| [#337 Compiler error due to OPLIST inconsistencies in Mock BPA]() | Unibo-BP | no | v1.1.2 | new
+| [#24 Remove block count limit in mock BPA](../issues/24) |  | no | v1.1.0 |
+| [#36 bsl_mock_encode_bundle() should not be sorting blocks](../issues/36) |  | no | v1.1.0 |
+| [#67 SHA Variant should be uint64_t, not size_t](../issues/67) |  | no | v1.1.0 |
+| [#87 The BSL decodes the ASB multiple times for the same security block](../issues/87) |  | no | v2.0.0 | new
+| [#125 RPM packaging discrepancies](../issues/125) |  | no | v1.1.0 |
+| [#126 Improve format consistency](../issues/126) |  | no | v2.0.0 |
+| [#130 Move test keys out of source tree](../issues/130) |  | no | v1.1.0 |
+| [#152 BCB source should set sec block number in sec oper](../issues/152) |  | no | v1.1.0 | new 
+| [#153 Update MockBPA tests to send to overlayer socket; update test policy to appin loc](../issues/153) |  | no | v1.1.0 | new 
+| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) |  | no | v1.1.0 | new 
+| [#176 Tidying and Housekeeping of CryptoInterface.h](../issues/176) |  | no | v2.0.0 | new
+| [#170 Refactor internal structure to organize sec results by target](../issues/170) |  | no | v2.0.0 | new
+| [#171 Refactor abs sec block target list as array rather than m-list](../issues/171) |  | no | v2.0.0 | new
+| [#178 Replace Mock BPA crc16 and crc32 functions](../issues/178) |  | no | v2.0.0 | new
+| [#181 Consider if block should be created by inspect function or backend security context](../issues/181) |  | no | v2.0.0 | new
+| [#191 Share CMake args with dependency builds](../issues/191) | COR | no | v2.0.0 | new
+| [#192 Remove DESTDIR from qcbor and unity -DCMAKE_INSTALL_PREFIX flag](../issues/192) | COR | no | v2.0.0 | new
+| [#205 Constrain Mock BPA for QCBOR issue 379](../issues/205) |  | no | v2.0.0 | new
+| [#207 SecOutcome allocation serves no purpose and wastes memory](../issues/207) |  | no | v2.0.0 | new
+| [#222 All headers should have C++ extern block](../issues/222) | COR | no | v2.0.0 | new
+| [#223 JSON policy provider: event_set parsed from "root" rather than "policyrule_set"](../issues/223) |  | no | v2.0.0 | new
+| [#228 pkg-config related suggestions](../issues/228) | ION | no | v2.0.0 | new
+| [#245 Need a SW-crypto key store interface to allow persistence](../issues/245) | ION | no | v2.0.0 | new
+| [#290 BIB attempts to verify encrypted target](../issues/290) |  | no | v2.0.0 | new
+| [#291 MockBPA block indexing list invalid after removal](../issues/291) |  | no | v2.0.0 | new
+| [#318 All uses of SeqReader need to be guarded](../issues/318) |  | no | v2.0.0 | new
+| [#319 Move bundle ref state into backend](../issues/319) |  | no | v2.0.0 | new
+| [#337 Compiler error due to OPLIST inconsistencies in Mock BPA](../issues/337) | Unibo-BP | no | v1.1.2 | new
 
 Total: 28
 
@@ -186,12 +186,12 @@ Specific issues with `documentation` label (and `documentation` label only):
 
 | Ticket | Customer | Security-related | Release | Deviation
 |--|--|--|--|--|
-| [#146 Update SRD](https://github.com/NASA-AMMOS/BSL/issues/146) |  | no | v2.0.0
-| [#147 Update User Guide](https://github.com/NASA-AMMOS/BSL/issues/147) |  | no | v2.0.0
-| [#256 Fix in-source documentation for Sample Policy Provider]() |  | no | v2.0.0 | new
-| [#288 Define a schema for Sample PP config syntax]() |  | no | v2.0.0 | new
-| [#300 Reconcile SECURITY.md and CONTRIBUTING.md about advisory submission]() |  | no | v2.0.0 | new
-| [#342 Add Doc ID to the BSL SIS]() |  | no | v2.0.0 | new
+| [#146 Update SRD](../issues/146) |  | no | v2.0.0
+| [#147 Update User Guide](../issues/147) |  | no | v2.0.0
+| [#256 Fix in-source documentation for Sample Policy Provider](../issues/256) |  | no | v2.0.0 | new
+| [#288 Define a schema for Sample PP config syntax](../issues/288) |  | no | v2.0.0 | new
+| [#300 Reconcile SECURITY.md and CONTRIBUTING.md about advisory submission](../issues/300) |  | no | v2.0.0 | new
+| [#342 Add Doc ID to the BSL SIS](../issues/342) |  | no | v2.0.0 | new
 
 Total: 6
 
@@ -212,12 +212,12 @@ The following RLIs were de-scoped as of DDR:
 
 | Ticket | Customer | Security-related | (Intended) Release | Type |
 |--|--|--|--|--|
-| [#33 Bind BPA HostDescriptors to a BSL Context](https://github.com/NASA-AMMOS/BSL/issues/33) |  | no | v2.0 | enhancement |
-| [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](https://github.com/NASA-AMMOS/BSL/issues/35) |  | no | v2.0 | enhancement |
-| [#37 Many index-based walking of linked lists](https://github.com/NASA-AMMOS/BSL/issues/37) |  | no | v2.0 | enhancement|
-| [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](https://github.com/NASA-AMMOS/BSL/issues/54) |  | no | v2.0 | enhancement |
-| [#66 Move function headers from Private.h to respective .h](https://github.com/NASA-AMMOS/BSL/issues/66) |  | no | v2.0 | enhancement |
-| [#122 Better handling of Valgrind false-positive](https://github.com/NASA-AMMOS/BSL/issues/122) |  | no | v1.1 | sustainment
+| [#33 Bind BPA HostDescriptors to a BSL Context](../issues/33) |  | no | v2.0 | enhancement |
+| [#35 QCBOR FinishGetSize does not set needed encoding size on small buffers](../issues/35) |  | no | v2.0 | enhancement |
+| [#37 Many index-based walking of linked lists](../issues/37) |  | no | v2.0 | enhancement|
+| [#54 Sample Policy Provider SecOp ordering creates intermediate list before appending to Action](../issues/54) |  | no | v2.0 | enhancement |
+| [#66 Move function headers from Private.h to respective .h](../issues/66) |  | no | v2.0 | enhancement |
+| [#122 Better handling of Valgrind false-positive](../issues/122) |  | no | v1.1 | sustainment
 
 Total: 6
 
@@ -227,34 +227,34 @@ Likewise, the following table contains the RLIs that were **added** to the revis
 
 | Ticket | Customer | Security-related | Release | Type |
 |--|--|--|--|--|
-| [#151 Fix BCB verifier role](https://github.com/NASA-AMMOS/BSL/issues/151) |  | yes | v1.1 | bug (CRIT-2) |
-| [#152 BCB source should set sec block number in sec oper](https://github.com/NASA-AMMOS/BSL/issues/152) |  | no | v1.1 | sustainment
-| [#153 Update MockBPA tests to send to overlayer socket; update test policy to appin loc](https://github.com/NASA-AMMOS/BSL/issues/153) |  | no | v1.1 | sustainment 
-| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](https://github.com/NASA-AMMOS/BSL/issues/164) |  | no | v1.1 | sustainment 
-| [#176 Tidying and Housekeeping of CryptoInterface.h](https://github.com/NASA-AMMOS/BSL/issues/176) |  | no | v2.0 | sustainment
-| [#178 Replace Mock BPA crc16 and crc32 functions](https://github.com/NASA-AMMOS/BSL/issues/178) |  | no | v2.0 | sustainment
-| [#181 Consider if block should be created by inspect function or backend security context](https://github.com/NASA-AMMOS/BSL/issues/181) |  | no | v2.0 | sustainment
-| [#184 Call security context validate functions in backend security context implementation](https://github.com/NASA-AMMOS/BSL/issues/184) |  | no | v2.0 | enhancement
-| [#197 Fix finalize call in BCB decrypt](https://github.com/NASA-AMMOS/BSL/issues/197) |  | yes | v1.1 | bug (CRIT-2)
-| [#201 Add pkg-config file to support version detection](https://github.com/NASA-AMMOS/BSL/issues/201) | ION | no | v2.0 | enhancement
-| [#209 Logging at DEBUG level always filtered out](https://github.com/NASA-AMMOS/BSL/issues/209) |  | no | v2.0.0 | bug
-| [#212 Security operation option injection susceptibility](https://github.com/NASA-AMMOS/BSL/issues/212) |  | yes | v2.0.0 | bug
-| [#221 BSL does not cleanly handle unknown context ID](https://github.com/NASA-AMMOS/BSL/issues/221) |  | no | v2.0.0 | bug
-| [#230 Crypto key handles need to be reference counted](https://github.com/NASA-AMMOS/BSL/issues/230) |  | no | v2.0.0 | bug
-| [#243 Casting in `BSL_Crypto_UnwrapKey()` is unsafe on Solaris SPARC](https://github.com/NASA-AMMOS/BSL/issues/243) |  | yes | v2.0.0 | bug
-| [#248 Install public headers with fine-grained selection](https://github.com/NASA-AMMOS/BSL/issues/248) |  | no | v2.0.0 | bug
-| [#253 Security blocks cannot target bundles if 'bundle is a fragment' flag (bit 0) is set](https://github.com/NASA-AMMOS/BSL/issues/253) |  | no | v2.0.0 | bug
-| [#270 Uninitialized `BSL_Data_t btsd_copy` used when a block's `btsd_len` is 0](https://github.com/NASA-AMMOS/BSL/issues/270) |  | no | v2.0.0 | bug
-| [#283 Policy options ignored for default contexts variant and IPPT/AAD scope](https://github.com/NASA-AMMOS/BSL/issues/283) |  | yes | v2.0.0 | bug
-| [#295 Sample PP rule_id and desc are being conflated](https://github.com/NASA-AMMOS/BSL/issues/295) |  | no | v2.0.0 | bug
-| [#296 Sample PP unsafe unchecked uses of c-string pointers](https://github.com/NASA-AMMOS/BSL/issues/296) |  | no | v2.0.0 | bug
-| [#301 Test too-short and too-long wrapped key cases for SC 1 and 2](https://github.com/NASA-AMMOS/BSL/issues/301) |  | yes | v1.1.2 | bug
-| [#302 Disallow non-parameter IDs from ASB content](https://github.com/NASA-AMMOS/BSL/issues/302) |  | yes | v1.1.2 | bug
-| [#313 Remove unused error counter](https://github.com/NASA-AMMOS/BSL/issues/313) |  | no | v2.0.0 | bug
-| [#315 Change policy config mutex to rwlock](https://github.com/NASA-AMMOS/BSL/issues/315) |  | no | v2.0.0 | enhancement
-| [#323 Support authtag appended to ciphertext at verify/accept](https://github.com/NASA-AMMOS/BSL/issues/323) |  | no | v2.0.0 | bug
-| [#333 BSL was not using block processing flags to determine reaction to invalid ASB](https://github.com/NASA-AMMOS/BSL/issues/333) |  | no | v2.0.0 | bug
-| [#335 Security context registration cannot handle negative IDs](https://github.com/NASA-AMMOS/BSL/issues/335) |  | no | v2.0.0 | bug
+| [#151 Fix BCB verifier role](../issues/151) |  | yes | v1.1 | bug (CRIT-2) |
+| [#152 BCB source should set sec block number in sec oper](../issues/152) |  | no | v1.1 | sustainment
+| [#153 Update MockBPA tests to send to overlayer socket; update test policy to appin loc](../issues/153) |  | no | v1.1 | sustainment 
+| [#164 Move JSON policy parsing out of Mock BPA to Sample PP](../issues/164) |  | no | v1.1 | sustainment 
+| [#176 Tidying and Housekeeping of CryptoInterface.h](../issues/176) |  | no | v2.0 | sustainment
+| [#178 Replace Mock BPA crc16 and crc32 functions](../issues/178) |  | no | v2.0 | sustainment
+| [#181 Consider if block should be created by inspect function or backend security context](../issues/181) |  | no | v2.0 | sustainment
+| [#184 Call security context validate functions in backend security context implementation](../issues/184) |  | no | v2.0 | enhancement
+| [#197 Fix finalize call in BCB decrypt](../issues/197) |  | yes | v1.1 | bug (CRIT-2)
+| [#201 Add pkg-config file to support version detection](../issues/201) | ION | no | v2.0 | enhancement
+| [#209 Logging at DEBUG level always filtered out](../issues/209) |  | no | v2.0.0 | bug
+| [#212 Security operation option injection susceptibility](../issues/212) |  | yes | v2.0.0 | bug
+| [#221 BSL does not cleanly handle unknown context ID](../issues/221) |  | no | v2.0.0 | bug
+| [#230 Crypto key handles need to be reference counted](../issues/230) |  | no | v2.0.0 | bug
+| [#243 Casting in `BSL_Crypto_UnwrapKey()` is unsafe on Solaris SPARC](../issues/243) |  | yes | v2.0.0 | bug
+| [#248 Install public headers with fine-grained selection](../issues/248) |  | no | v2.0.0 | bug
+| [#253 Security blocks cannot target bundles if 'bundle is a fragment' flag (bit 0) is set](../issues/253) |  | no | v2.0.0 | bug
+| [#270 Uninitialized `BSL_Data_t btsd_copy` used when a block's `btsd_len` is 0](../issues/270) |  | no | v2.0.0 | bug
+| [#283 Policy options ignored for default contexts variant and IPPT/AAD scope](../issues/283) |  | yes | v2.0.0 | bug
+| [#295 Sample PP rule_id and desc are being conflated](../issues/295) |  | no | v2.0.0 | bug
+| [#296 Sample PP unsafe unchecked uses of c-string pointers](../issues/296) |  | no | v2.0.0 | bug
+| [#301 Test too-short and too-long wrapped key cases for SC 1 and 2](../issues/301) |  | yes | v1.1.2 | bug
+| [#302 Disallow non-parameter IDs from ASB content](../issues/302) |  | yes | v1.1.2 | bug
+| [#313 Remove unused error counter](../issues/313) |  | no | v2.0.0 | bug
+| [#315 Change policy config mutex to rwlock](../issues/315) |  | no | v2.0.0 | enhancement
+| [#323 Support authtag appended to ciphertext at verify/accept](../issues/323) |  | no | v2.0.0 | bug
+| [#333 BSL was not using block processing flags to determine reaction to invalid ASB](../issues/333) |  | no | v2.0.0 | bug
+| [#335 Security context registration cannot handle negative IDs](../issues/335) |  | no | v2.0.0 | bug
 
 Total: 29
 
