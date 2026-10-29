@@ -17,7 +17,7 @@ data = diag2cbor("""\
   <<{ / protected /
     1: 6
   }>>,
-  <<
+  << / external_aad /
     [1, "//src/"], / security source /
     {0:0b1, -1:0b1}, / AAD-scope /
     [7, 0, 2, [1, "//dst/svc"], [1, "//src/svc"], [1, "//src/"],
