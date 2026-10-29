@@ -10,13 +10,11 @@ The associated repository milestones is [BSL v2.1.0](../milestone/7).
 
 This release includes the following categories of changes:
 
-* Updates to support integration into ION 4.2.0-a.1 ?  
-* Updates to support integration into Unibo-BP
 * Address received security advisories
-* CRIT-2 and CRIT-3 bug fixes
+* CRIT-3 bug fixes
 * MockBPA test fixture updates for testing purposes
-* Addition of the BPSec COSE context
-* Align with CCSDS test vectors
+* Integrate CCSDS BPSec test vectors into test environment, including new CCSDS COSE test vectors
+* Addition of COSE_Sign1 support within the COSE context
 
 # Release Customers
 
@@ -95,7 +93,7 @@ Specific issues with `bug` label:
 | Ticket | Customer | Security-related | Criticality |
 |--|--|--|--|
 | [#254 Do not accept/validate BIB if a different BCB is targeting that BIB](https://github.com/NASA-AMMOS/BSL/issues/254) |  | yes | CRIT-3 | 
-| [#351 Provide ION-config-compatible incremental policy updates](https://github.com/NASA-AMMOS/BSL/issues/351) | ION | no | CRIT-3 | 
+| [#351 Provide ION-config-compatible incremental policy updates](https://github.com/NASA-AMMOS/BSL/issues/351) |  | no | CRIT-3 | 
 
 Total: 2
 
