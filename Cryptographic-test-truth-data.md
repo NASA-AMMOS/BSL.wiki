@@ -18,6 +18,17 @@ from cbor_diag import cbor2diag
 print(cbor2diag(pycose.keys.EC2Key.generate_key(crv=pycose.keys.curves.P384).encode()))
 ```
 
+One example of generating a ML-DSA-44 key data for COSE parameters pub (-1) and priv (-2) is:
+```py
+from cryptography.hazmat.primitives.asymmetric import mldsa
+from cryptography.hazmat.primitives.serialization import PrivateFormat, PublicFormat, Encoding, NoEncryption
+import base64
+
+key = mldsa.MLDSA44PrivateKey.generate()
+print("pub -1: b64'%s'" % base64.urlsafe_b64encode(key.public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)).rstrip(b"=").decode("utf8"))
+print("priv -2: h'%s'" % key.private_bytes(Encoding.Raw, PrivateFormat.Raw, NoEncryption()).hex())
+```
+
 ## Manual Processing
 
 Other test cases can be reproduced outside of BSL by using a combination of Python libraries and shell tools, similar to how the documentation truth data was produced. They python library [`cryptography`](https://pypi.org/project/cryptography/) can perform cryptographic processing, and the libraries [`cbor2`](https://pypi.org/project/cbor2/) and [`cbor-diag`](https://pypi.org/project/cbor-diag/) act as CBOR codecs as well as the shell tools provided by Ruby gem [`cbor-diag`](https://rubygems.org/gems/cbor-diag).
