@@ -1,10 +1,28 @@
 Some sources of test truth are from the BPSec COSE draft itself in [Appendix A](https://www.ietf.org/archive/id/draft-ietf-dtn-bpsec-cose-17.html#appendix-A), which are produced from automated scripts from the [document source repository](https://github.com/BrianSipos/dtn-bpsec-cose/tree/main/src). Other sources are from CCSDS test data which is maintained for a draft BPSec blue book, which is not yet published.
 
+## Random Key Generation
+
+To generate a random symmetric key using CLI tools, one option is the `openssl rand` command.
+To generate 256 bits of random data (for a symmetric key) run:
+```sh
+openssl rand -hex $((256 / 8))
+```
+
+The Pycose library also allows random generation of asymmetric keys.
+One example of generating a P384 COSE key is:
+```py
+import pycose.keys
+import pycose.keys.curves
+from cbor_diag import cbor2diag
+
+print(cbor2diag(pycose.keys.EC2Key.generate_key(crv=pycose.keys.curves.P384).encode()))
+```
+
 ## Manual Processing
 
 Other test cases can be reproduced outside of BSL by using a combination of Python libraries and shell tools, similar to how the documentation truth data was produced. They python library [`cryptography`](https://pypi.org/project/cryptography/) can perform cryptographic processing, and the libraries [`cbor2`](https://pypi.org/project/cbor2/) and [`cbor-diag`](https://pypi.org/project/cbor-diag/) act as CBOR codecs as well as the shell tools provided by Ruby gem [`cbor-diag`](https://rubygems.org/gems/cbor-diag).
 
-## Example COSE_Mac0 Targeting Payload Block
+### Example COSE_Mac0 Targeting Payload Block
 
 An example python script which can process a COSE_Mac0 operation to reproduce the example in [Appendix A.1](https://www.ietf.org/archive/id/draft-ietf-dtn-bpsec-cose-17.html#appendix-A.1) is the following.
 This script contains assertions which compare against the appendix values, but for a fresh test case there would be no expected data to compare with.
@@ -41,7 +59,7 @@ print('MAC tag:', tag.hex())
 assert tag.hex() == 'ec8260a38a1a00fef2cd4aae063f50f01c5645e84c6c4893ca895eed44ef60a5f50f9adf5cc5654499b881e589637805'
 ```
 
-## Example COSE_Mac0 Targeting Primary Block
+### Example COSE_Mac0 Targeting Primary Block
 
 Another example to produce a COSE_Mac0 operation targeting the primary block with default AAD scope in a BIB with block number 3.
 
