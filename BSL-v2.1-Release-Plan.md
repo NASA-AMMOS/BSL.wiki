@@ -11,7 +11,7 @@ The associated repository milestones is [BSL v2.1.0](../milestone/7).
 This release includes the following categories of changes:
 
 * Updates to address received security advisories
-* CRIT-3 bug fixes
+* CRIT-3 and CRIT-4 bug fixes
 * MockBPA test fixture updates for testing purposes
 * Integrating CCSDS BPSec test vectors into test environment, including new CCSDS COSE test vectors
 * Addition of COSE_Sign1 support within the COSE context
