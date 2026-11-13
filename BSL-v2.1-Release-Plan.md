@@ -79,9 +79,9 @@ Specific issues with `enhancement` label:
 
 | Ticket | Customer | Security-related |
 |--|--|--|
-| [#358 Handle asymmetric key material](https://github.com/NASA-AMMOS/BSL/issues/358) |  | no |
 | [#346 Implement COSE_Sign1 use](https://github.com/NASA-AMMOS/BSL/issues/346) |  | no |
 | [#352 Provide public API to remove registered policy providers](https://github.com/NASA-AMMOS/BSL/issues/352) |  | no |
+| [#358 Handle asymmetric key material](https://github.com/NASA-AMMOS/BSL/issues/358) |  | no |
 
 Total: 3
 
@@ -92,10 +92,11 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Security-related | Criticality |
 |--|--|--|--|
-| [#254 Do not accept/validate BIB if a different BCB is targeting that BIB](https://github.com/NASA-AMMOS/BSL/issues/254) |  | yes | CRIT-3 | 
-| [#351 Provide ION-config-compatible incremental policy updates](https://github.com/NASA-AMMOS/BSL/issues/351) |  | no | CRIT-3 | 
+| [#254 Do not accept/validate BIB if a different BCB is targeting that BIB](https://github.com/NASA-AMMOS/BSL/issues/254) |  | no | CRIT-3 | 
+| [#330 Support authtag concatenation to ciphertext at source](https://github.com/NASA-AMMOS/BSL/issues/330) |  | no | CRIT-4 |
+| [#351 Provide ION-config-compatible incremental policy updates](https://github.com/NASA-AMMOS/BSL/issues/351) |  | no | CRIT-3 |  
 
-Total: 2
+Total: 3
 
 ## Sustaining Activities
 
@@ -103,15 +104,15 @@ Specific issues with `sustainment` label:
 
 | Ticket | Customer | Security-related | 
 |--|--|--|
-| [#154 Get CCSDS Test vectors in working state](https://github.com/NASA-AMMOS/BSL/issues/154) |  | no |  
+| [#154 Get CCSDS Test vectors in working state](https://github.com/NASA-AMMOS/BSL/issues/154) |  | no | 
+| [#177 Verify validity of requirements test vectors BSL_17 and BSL_45](https://github.com/NASA-AMMOS/BSL/issues/177) |  | no |
+| [#208 Assert macro used on external supplied data](https://github.com/NASA-AMMOS/BSL/issues/208) |  | no | 
+| [#282 CMake warnings about deprecated behaviors](https://github.com/NASA-AMMOS/BSL/issues/282) |  | no | 
+| [#294 Current secop member leaks sample policy implementation details](https://github.com/NASA-AMMOS/BSL/issues/294) |  | no |  
+| [#344 Move RFC9172 checks out of SC to Backend](https://github.com/NASA-AMMOS/BSL/issues/344) |  | no | 
 | [#359 Improve coverage on bsl_front and bsl_dynamic libraries](https://github.com/NASA-AMMOS/BSL/issues/359) |  | no |  
-| [#360 Improve coverage on bsl_crypto library](https://github.com/NASA-AMMOS/BSL/issues/360) |  | yes | 
-| [#361 Improve coverage on bsl_sample_pp library](https://github.com/NASA-AMMOS/BSL/issues/361) |  | no | 
-| [#294 Current secop member leaks sample policy implementation details](https://github.com/NASA-AMMOS/BSL/issues/294) |  | yes | 
-| [#282 CMake warnings about deprecated behaviors](https://github.com/NASA-AMMOS/BSL/issues/282) |  | no |  
-| [#180 Unit test TODOs/FIXMEs](https://github.com/NASA-AMMOS/BSL/issues/180) |  | no |  
-| [#365 Explicitly Label Unit Tests with Requirement IDs](https://github.com/NASA-AMMOS/BSL/issues/365) |  | no |  
-| [#177 Verify validity of requirements test vectors BSL_17 and BSL_45](https://github.com/NASA-AMMOS/BSL/issues/177) |  | no | 
+| [#360 Improve coverage on bsl_crypto library](https://github.com/NASA-AMMOS/BSL/issues/360) |  | no | 
+| [#361 Improve coverage on bsl_sample_pp library](https://github.com/NASA-AMMOS/BSL/issues/361) |  | no |  
 
 Total: 9
 
@@ -129,7 +130,12 @@ There are additional BSL documents that will be updated this release cycle that 
 
 ## Other
 
-None.
+
+| Ticket | Customer | Security-related | 
+|--|--|--|
+| [#180 Unit test TODOs/FIXMEs](https://github.com/NASA-AMMOS/BSL/issues/180) |  | no |  
+| [#365 Explicitly Label Unit Tests with Requirement IDs](https://github.com/NASA-AMMOS/BSL/issues/365) |  | no |  
+| [#372 Add unit testing of Sample PP config fragments](https://github.com/NASA-AMMOS/BSL/issues/372) |  | no | 
 
 ## Deviations
 
@@ -139,7 +145,7 @@ None.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 0 | 3 | 2 | 9 | 0 | 0 |
+| First Approval (MGSSAITS-1665) | 0 | 3 | 3 | 9 | 0 | 3 |
 | Second Approval | - | - | - | - | - | -
 | TRR | - | - | - | - | - | -
 | DDR | - | - | - | - | - | -
