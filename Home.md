@@ -6,6 +6,8 @@ The [[Steps for Releasing New Version]] page contains short procedures for new v
 
 The current and past versions of BSL and their planning/review material are:
 
+* BSL v2.1
+  * [[BSL v2.1 Release Plan]]
 * BSL v2.0
   * [[BSL v2.0 Release Plan]]
   * [[BSL v2.0 Test Readiness Review]]
