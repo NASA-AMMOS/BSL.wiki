@@ -16,6 +16,8 @@ This release includes the following categories of changes:
 * Integrating CCSDS BPSec test vectors into test environment, including new CCSDS COSE test vectors
 * Addition of COSE_Sign1 support within the COSE context
 
+This release will include a change in the formal documentation review process, marking a shift from doing doc review within the internal JPL system to using the [BSL-docs](https://github.com/NASA-AMMOS/BSL-docs) repo, to keep doc review as open source as possible. The review process will be documented in detail *prior* to the start of the review so that all reviewers will know how to perform the review and so the MGSS IMSE will know how to obtain the final documents (so they can be archived).
+
 # Release Customers
 
 This will affect the APL COR (Common Overlay Router) project, the NASA-JPL ION project, and the Unibo-BP project by the DTN research group (DEI/ARCES) at the University of Bologna who all wish to use the v2.1 release of BSL. 
